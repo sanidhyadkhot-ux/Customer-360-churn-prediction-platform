@@ -1,0 +1,24 @@
+{
+  "latest_test_metrics": {
+    "model_name": "XGBoost-ready workflow with lightweight GradientBoosting demo output",
+    "note": "The script in src/train_xgboost_churn_model.py uses XGBoost when installed and falls back to GradientBoosting.",
+    "roc_auc": 0.975,
+    "accuracy": 0.9,
+    "precision": 0.908,
+    "recall": 0.85,
+    "f1": 0.878
+  },
+  "monthly_checks": [
+    "ROC AUC trend",
+    "Precision and recall trend",
+    "Feature drift",
+    "Churn rate drift",
+    "Top churn driver changes",
+    "Campaign conversion feedback"
+  ],
+  "alerts": [
+    "Review if ROC AUC drops below 0.70",
+    "Review if high-risk customer count increases by more than 15%",
+    "Review features flagged for drift"
+  ]
+}

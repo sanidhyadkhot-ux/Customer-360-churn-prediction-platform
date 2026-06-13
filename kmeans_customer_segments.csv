@@ -1,0 +1,1201 @@
+customer_id,kmeans_segment,kmeans_segment_name,clv_proxy,churn_probability,churn_risk_band
+C000001,0,Inactive / Win Back,430.65,0.473,Medium
+C000002,1,Standard Growth,446.74,0.493,Medium
+C000003,1,Standard Growth,1050.21,0.277,Low
+C000004,1,Standard Growth,91.65,0.784,High
+C000005,2,Loyal High Value,1358.0,0.036,Low
+C000006,1,Standard Growth,510.02,0.355,Medium
+C000007,4,Inactive / Win Back,111.38,1.0,High
+C000008,1,Standard Growth,539.75,0.301,Low
+C000009,1,Standard Growth,705.77,0.407,Medium
+C000010,3,Loyal High Value,917.86,0.26,Low
+C000011,2,Loyal High Value,2898.61,0.07,Low
+C000012,1,Standard Growth,556.96,0.461,Medium
+C000013,1,Standard Growth,388.48,0.624,Medium
+C000014,2,Loyal High Value,1685.19,0.165,Low
+C000015,3,Loyal High Value,1003.34,0.166,Low
+C000016,2,Loyal High Value,2021.39,0.0,Low
+C000017,0,Inactive / Win Back,958.28,0.394,Medium
+C000018,1,Standard Growth,328.58,0.512,Medium
+C000019,1,Standard Growth,538.25,0.354,Medium
+C000020,3,Loyal High Value,554.51,0.681,High
+C000021,1,Standard Growth,558.47,0.689,High
+C000022,3,Loyal High Value,1570.31,0.124,Low
+C000023,1,Standard Growth,770.3,0.272,Low
+C000024,4,Inactive / Win Back,630.24,0.986,High
+C000025,1,Standard Growth,369.54,0.762,High
+C000026,1,Standard Growth,401.44,0.56,Medium
+C000027,2,Loyal High Value,3189.2,0.041,Low
+C000028,4,Inactive / Win Back,191.13,0.869,High
+C000029,0,Inactive / Win Back,86.23,0.865,High
+C000030,1,Standard Growth,242.17,0.465,Medium
+C000031,1,Standard Growth,378.48,0.473,Medium
+C000032,3,Loyal High Value,971.08,0.21,Low
+C000033,1,Standard Growth,573.4,0.497,Medium
+C000034,2,Loyal High Value,2718.43,0.075,Low
+C000035,2,Loyal High Value,1435.97,0.206,Low
+C000036,1,Standard Growth,592.22,0.625,Medium
+C000037,4,Inactive / Win Back,361.44,0.92,High
+C000038,0,Inactive / Win Back,706.08,0.281,Low
+C000039,1,Standard Growth,68.42,0.618,Medium
+C000040,2,Loyal High Value,2346.83,0.0,Low
+C000041,1,Standard Growth,662.78,0.608,Medium
+C000042,1,Standard Growth,178.72,0.801,High
+C000043,1,Standard Growth,302.65,0.587,Medium
+C000044,1,Standard Growth,213.13,0.761,High
+C000045,1,Standard Growth,269.28,0.521,Medium
+C000046,1,Standard Growth,299.11,0.697,High
+C000047,2,Loyal High Value,2471.93,0.077,Low
+C000048,3,Loyal High Value,849.65,0.54,Medium
+C000049,3,Loyal High Value,358.32,0.417,Medium
+C000050,4,Inactive / Win Back,682.7,1.0,High
+C000051,0,Inactive / Win Back,611.9,0.522,Medium
+C000052,1,Standard Growth,164.14,0.529,Medium
+C000053,4,Inactive / Win Back,77.67,1.0,High
+C000054,1,Standard Growth,551.74,0.274,Low
+C000055,3,Loyal High Value,1788.33,0.267,Low
+C000056,1,Standard Growth,38.24,0.643,Medium
+C000057,1,Standard Growth,510.85,0.674,High
+C000058,1,Standard Growth,374.06,0.599,Medium
+C000059,1,Standard Growth,455.49,0.336,Low
+C000060,1,Standard Growth,210.88,0.492,Medium
+C000061,4,Inactive / Win Back,615.26,0.853,High
+C000062,1,Standard Growth,424.88,0.464,Medium
+C000063,1,Standard Growth,485.58,0.303,Low
+C000064,1,Standard Growth,376.0,0.701,High
+C000065,1,Standard Growth,502.76,0.555,Medium
+C000066,4,Inactive / Win Back,232.03,0.858,High
+C000067,3,Loyal High Value,1386.32,0.122,Low
+C000068,1,Standard Growth,755.69,0.497,Medium
+C000069,2,Loyal High Value,2209.49,0.045,Low
+C000070,1,Standard Growth,419.76,0.673,High
+C000071,3,Loyal High Value,516.0,0.388,Medium
+C000072,2,Loyal High Value,3808.87,0.0,Low
+C000073,1,Standard Growth,246.08,0.669,High
+C000074,4,Inactive / Win Back,462.5,0.939,High
+C000075,3,Loyal High Value,967.09,0.143,Low
+C000076,1,Standard Growth,441.79,0.575,Medium
+C000077,1,Standard Growth,52.56,0.603,Medium
+C000078,3,Loyal High Value,1216.6,0.357,Medium
+C000079,3,Loyal High Value,1244.71,0.159,Low
+C000080,1,Standard Growth,335.02,0.436,Medium
+C000081,1,Standard Growth,480.97,0.628,Medium
+C000082,4,Inactive / Win Back,454.52,0.889,High
+C000083,0,Inactive / Win Back,962.36,0.34,Low
+C000084,2,Loyal High Value,2536.87,0.0,Low
+C000085,3,Loyal High Value,1261.83,0.202,Low
+C000086,1,Standard Growth,383.68,0.377,Medium
+C000087,3,Loyal High Value,1311.19,0.353,Medium
+C000088,2,Loyal High Value,3316.67,0.0,Low
+C000089,4,Inactive / Win Back,401.81,1.0,High
+C000090,0,Inactive / Win Back,325.16,0.713,High
+C000091,4,Inactive / Win Back,279.48,0.805,High
+C000092,1,Standard Growth,369.29,0.83,High
+C000093,3,Loyal High Value,683.28,0.482,Medium
+C000094,1,Standard Growth,321.42,0.454,Medium
+C000095,1,Standard Growth,130.61,0.51,Medium
+C000096,1,Standard Growth,560.03,0.495,Medium
+C000097,4,Inactive / Win Back,190.76,0.845,High
+C000098,1,Standard Growth,200.55,0.457,Medium
+C000099,4,Inactive / Win Back,91.48,0.972,High
+C000100,3,Loyal High Value,990.32,0.17,Low
+C000101,3,Loyal High Value,679.55,0.431,Medium
+C000102,3,Loyal High Value,847.77,0.335,Low
+C000103,1,Standard Growth,270.33,0.754,High
+C000104,3,Loyal High Value,1206.97,0.679,High
+C000105,3,Loyal High Value,1028.66,0.403,Medium
+C000106,1,Standard Growth,276.96,0.645,Medium
+C000107,3,Loyal High Value,801.23,0.292,Low
+C000108,1,Standard Growth,779.45,0.687,High
+C000109,4,Inactive / Win Back,257.55,0.843,High
+C000110,1,Standard Growth,452.89,0.733,High
+C000111,1,Standard Growth,229.4,0.715,High
+C000112,1,Standard Growth,1085.11,0.338,Low
+C000113,4,Inactive / Win Back,287.5,0.897,High
+C000114,1,Standard Growth,520.6,0.381,Medium
+C000115,3,Loyal High Value,513.88,0.414,Medium
+C000116,1,Standard Growth,231.68,0.387,Medium
+C000117,4,Inactive / Win Back,93.21,1.0,High
+C000118,3,Loyal High Value,737.19,0.341,Low
+C000119,4,Inactive / Win Back,164.4,0.985,High
+C000120,4,Inactive / Win Back,234.96,0.884,High
+C000121,2,Loyal High Value,1555.43,0.165,Low
+C000122,4,Inactive / Win Back,132.69,0.875,High
+C000123,1,Standard Growth,97.59,0.804,High
+C000124,4,Inactive / Win Back,327.75,1.0,High
+C000125,2,Loyal High Value,2701.2,0.069,Low
+C000126,2,Loyal High Value,5101.78,0.0,Low
+C000127,3,Loyal High Value,631.15,0.476,Medium
+C000128,1,Standard Growth,315.53,0.774,High
+C000129,3,Loyal High Value,624.75,0.536,Medium
+C000130,1,Standard Growth,575.03,0.746,High
+C000131,1,Standard Growth,565.22,0.576,Medium
+C000132,3,Loyal High Value,664.41,0.226,Low
+C000133,0,Inactive / Win Back,341.24,0.552,Medium
+C000134,1,Standard Growth,689.42,0.353,Medium
+C000135,3,Loyal High Value,1193.98,0.189,Low
+C000136,3,Loyal High Value,741.48,0.32,Low
+C000137,2,Loyal High Value,1919.83,0.092,Low
+C000138,1,Standard Growth,663.61,0.298,Low
+C000139,1,Standard Growth,55.02,0.512,Medium
+C000140,0,Inactive / Win Back,774.87,0.276,Low
+C000141,3,Loyal High Value,610.57,0.405,Medium
+C000142,3,Loyal High Value,913.41,0.361,Medium
+C000143,4,Inactive / Win Back,323.92,1.0,High
+C000144,1,Standard Growth,319.2,0.569,Medium
+C000145,3,Loyal High Value,915.6,0.311,Low
+C000146,4,Inactive / Win Back,205.68,0.816,High
+C000147,3,Loyal High Value,816.8,0.264,Low
+C000148,1,Standard Growth,259.15,0.588,Medium
+C000149,4,Inactive / Win Back,261.52,0.979,High
+C000150,1,Standard Growth,438.2,0.758,High
+C000151,1,Standard Growth,266.78,0.694,High
+C000152,1,Standard Growth,312.81,0.381,Medium
+C000153,4,Inactive / Win Back,73.12,1.0,High
+C000154,4,Inactive / Win Back,228.34,0.99,High
+C000155,1,Standard Growth,489.79,0.602,Medium
+C000156,4,Inactive / Win Back,150.06,0.85,High
+C000157,3,Loyal High Value,1287.08,0.308,Low
+C000158,1,Standard Growth,137.63,0.836,High
+C000159,3,Loyal High Value,1084.01,0.282,Low
+C000160,1,Standard Growth,417.64,0.443,Medium
+C000161,1,Standard Growth,23.13,0.707,High
+C000162,2,Loyal High Value,4620.3,0.029,Low
+C000163,4,Inactive / Win Back,58.84,0.981,High
+C000164,3,Loyal High Value,1167.9,0.254,Low
+C000165,2,Loyal High Value,2248.34,0.072,Low
+C000166,2,Loyal High Value,3947.26,0.0,Low
+C000167,3,Loyal High Value,1167.93,0.198,Low
+C000168,1,Standard Growth,86.87,0.479,Medium
+C000169,4,Inactive / Win Back,117.84,1.0,High
+C000170,1,Standard Growth,290.77,0.872,High
+C000171,1,Standard Growth,379.07,0.339,Low
+C000172,3,Loyal High Value,1237.19,0.362,Medium
+C000173,1,Standard Growth,731.05,0.461,Medium
+C000174,4,Inactive / Win Back,403.47,0.925,High
+C000175,4,Inactive / Win Back,242.95,1.0,High
+C000176,3,Loyal High Value,458.46,0.522,Medium
+C000177,3,Loyal High Value,536.56,0.815,High
+C000178,1,Standard Growth,627.08,0.285,Low
+C000179,4,Inactive / Win Back,104.1,0.948,High
+C000180,1,Standard Growth,288.18,0.469,Medium
+C000181,3,Loyal High Value,1203.17,0.342,Low
+C000182,1,Standard Growth,142.32,0.507,Medium
+C000183,1,Standard Growth,359.03,0.817,High
+C000184,0,Inactive / Win Back,590.03,0.727,High
+C000185,3,Loyal High Value,298.62,0.469,Medium
+C000186,1,Standard Growth,443.54,0.418,Medium
+C000187,3,Loyal High Value,394.05,0.376,Medium
+C000188,1,Standard Growth,672.34,0.286,Low
+C000189,0,Inactive / Win Back,262.27,0.727,High
+C000190,4,Inactive / Win Back,267.69,0.846,High
+C000191,3,Loyal High Value,1540.2,0.185,Low
+C000192,2,Loyal High Value,2263.82,0.068,Low
+C000193,0,Inactive / Win Back,352.75,0.322,Low
+C000194,1,Standard Growth,713.17,0.446,Medium
+C000195,3,Loyal High Value,364.95,0.434,Medium
+C000196,1,Standard Growth,264.18,0.514,Medium
+C000197,1,Standard Growth,633.1,0.289,Low
+C000198,3,Loyal High Value,655.92,0.454,Medium
+C000199,1,Standard Growth,576.33,0.396,Medium
+C000200,4,Inactive / Win Back,43.96,1.0,High
+C000201,1,Standard Growth,496.76,0.384,Medium
+C000202,2,Loyal High Value,1815.88,0.183,Low
+C000203,1,Standard Growth,423.31,0.508,Medium
+C000204,1,Standard Growth,743.65,0.198,Low
+C000205,3,Loyal High Value,718.58,0.564,Medium
+C000206,3,Loyal High Value,424.32,0.549,Medium
+C000207,2,Loyal High Value,2416.18,0.075,Low
+C000208,3,Loyal High Value,1757.07,0.026,Low
+C000209,4,Inactive / Win Back,19.82,0.887,High
+C000210,2,Loyal High Value,4215.85,0.0,Low
+C000211,1,Standard Growth,209.91,0.857,High
+C000212,1,Standard Growth,179.58,0.735,High
+C000213,3,Loyal High Value,1363.12,0.275,Low
+C000214,0,Inactive / Win Back,452.26,0.882,High
+C000215,0,Inactive / Win Back,163.59,0.604,Medium
+C000216,3,Loyal High Value,618.61,0.366,Medium
+C000217,3,Loyal High Value,432.18,0.467,Medium
+C000218,0,Inactive / Win Back,328.51,0.432,Medium
+C000219,2,Loyal High Value,1762.94,0.148,Low
+C000220,1,Standard Growth,254.9,0.463,Medium
+C000221,0,Inactive / Win Back,690.88,0.429,Medium
+C000222,3,Loyal High Value,328.19,0.498,Medium
+C000223,1,Standard Growth,120.11,0.835,High
+C000224,4,Inactive / Win Back,103.38,0.824,High
+C000225,1,Standard Growth,672.22,0.338,Low
+C000226,3,Loyal High Value,496.13,0.36,Medium
+C000227,3,Loyal High Value,899.22,0.314,Low
+C000228,3,Loyal High Value,543.61,0.271,Low
+C000229,4,Inactive / Win Back,389.51,0.855,High
+C000230,0,Inactive / Win Back,289.45,0.558,Medium
+C000231,1,Standard Growth,554.67,0.609,Medium
+C000232,3,Loyal High Value,551.89,0.617,Medium
+C000233,1,Standard Growth,1196.74,0.286,Low
+C000234,1,Standard Growth,174.0,0.657,High
+C000235,0,Inactive / Win Back,338.58,0.865,High
+C000236,1,Standard Growth,709.63,0.452,Medium
+C000237,0,Inactive / Win Back,743.18,0.68,High
+C000238,1,Standard Growth,341.96,0.478,Medium
+C000239,0,Inactive / Win Back,176.36,0.771,High
+C000240,3,Loyal High Value,745.93,0.273,Low
+C000241,0,Inactive / Win Back,917.14,0.236,Low
+C000242,0,Inactive / Win Back,1462.27,0.452,Medium
+C000243,3,Loyal High Value,826.44,0.25,Low
+C000244,1,Standard Growth,24.17,0.693,High
+C000245,1,Standard Growth,388.27,0.371,Medium
+C000246,1,Standard Growth,242.5,0.824,High
+C000247,2,Loyal High Value,3132.83,0.018,Low
+C000248,1,Standard Growth,438.28,0.396,Medium
+C000249,1,Standard Growth,380.34,0.841,High
+C000250,3,Loyal High Value,958.88,0.157,Low
+C000251,1,Standard Growth,84.37,0.51,Medium
+C000252,1,Standard Growth,441.02,0.425,Medium
+C000253,2,Loyal High Value,3603.49,0.001,Low
+C000254,4,Inactive / Win Back,100.72,0.835,High
+C000255,3,Loyal High Value,708.24,0.296,Low
+C000256,3,Loyal High Value,698.71,0.275,Low
+C000257,0,Inactive / Win Back,277.96,0.701,High
+C000258,0,Inactive / Win Back,206.51,0.947,High
+C000259,4,Inactive / Win Back,281.92,0.841,High
+C000260,4,Inactive / Win Back,351.39,1.0,High
+C000261,1,Standard Growth,361.11,0.69,High
+C000262,1,Standard Growth,233.38,0.489,Medium
+C000263,1,Standard Growth,468.64,0.644,Medium
+C000264,4,Inactive / Win Back,46.47,1.0,High
+C000265,0,Inactive / Win Back,961.38,0.39,Medium
+C000266,0,Inactive / Win Back,377.59,0.621,Medium
+C000267,1,Standard Growth,145.89,0.447,Medium
+C000268,3,Loyal High Value,993.02,0.199,Low
+C000269,3,Loyal High Value,1063.1,0.278,Low
+C000270,2,Loyal High Value,2042.34,0.061,Low
+C000271,4,Inactive / Win Back,196.04,0.928,High
+C000272,1,Standard Growth,146.38,0.781,High
+C000273,4,Inactive / Win Back,141.89,0.881,High
+C000274,1,Standard Growth,173.11,0.594,Medium
+C000275,1,Standard Growth,785.9,0.246,Low
+C000276,1,Standard Growth,694.07,0.351,Medium
+C000277,1,Standard Growth,483.74,0.308,Low
+C000278,1,Standard Growth,956.39,0.317,Low
+C000279,3,Loyal High Value,887.33,0.3,Low
+C000280,1,Standard Growth,289.1,0.685,High
+C000281,1,Standard Growth,65.54,0.748,High
+C000282,3,Loyal High Value,481.89,0.555,Medium
+C000283,3,Loyal High Value,1688.5,0.116,Low
+C000284,0,Inactive / Win Back,493.25,0.567,Medium
+C000285,2,Loyal High Value,3560.08,0.025,Low
+C000286,1,Standard Growth,581.61,0.607,Medium
+C000287,1,Standard Growth,432.65,0.496,Medium
+C000288,3,Loyal High Value,327.7,0.375,Medium
+C000289,4,Inactive / Win Back,66.46,0.868,High
+C000290,1,Standard Growth,80.77,0.685,High
+C000291,0,Inactive / Win Back,200.33,0.595,Medium
+C000292,1,Standard Growth,190.57,0.657,High
+C000293,1,Standard Growth,510.48,0.539,Medium
+C000294,2,Loyal High Value,2473.86,0.108,Low
+C000295,1,Standard Growth,262.89,0.717,High
+C000296,1,Standard Growth,481.8,0.754,High
+C000297,4,Inactive / Win Back,51.4,1.0,High
+C000298,3,Loyal High Value,568.84,0.621,Medium
+C000299,1,Standard Growth,280.84,0.706,High
+C000300,1,Standard Growth,940.04,0.51,Medium
+C000301,3,Loyal High Value,336.01,0.512,Medium
+C000302,3,Loyal High Value,1570.9,0.107,Low
+C000303,1,Standard Growth,485.23,0.496,Medium
+C000304,3,Loyal High Value,1447.32,0.621,Medium
+C000305,3,Loyal High Value,1442.56,0.166,Low
+C000306,3,Loyal High Value,696.19,0.285,Low
+C000307,3,Loyal High Value,381.48,0.461,Medium
+C000308,1,Standard Growth,713.64,0.336,Low
+C000309,4,Inactive / Win Back,106.91,0.921,High
+C000310,3,Loyal High Value,699.85,0.319,Low
+C000311,3,Loyal High Value,1084.54,0.419,Medium
+C000312,4,Inactive / Win Back,281.79,0.894,High
+C000313,1,Standard Growth,249.45,0.537,Medium
+C000314,1,Standard Growth,603.82,0.385,Medium
+C000315,2,Loyal High Value,2223.02,0.01,Low
+C000316,0,Inactive / Win Back,257.61,0.542,Medium
+C000317,2,Loyal High Value,3171.1,0.086,Low
+C000318,3,Loyal High Value,1278.0,0.261,Low
+C000319,3,Loyal High Value,609.46,0.365,Medium
+C000320,3,Loyal High Value,606.61,0.27,Low
+C000321,4,Inactive / Win Back,80.98,0.915,High
+C000322,1,Standard Growth,572.88,0.418,Medium
+C000323,3,Loyal High Value,877.56,0.363,Medium
+C000324,1,Standard Growth,209.76,0.468,Medium
+C000325,3,Loyal High Value,1400.13,0.14,Low
+C000326,2,Loyal High Value,3201.15,0.025,Low
+C000327,4,Inactive / Win Back,441.49,0.995,High
+C000328,1,Standard Growth,209.45,0.536,Medium
+C000329,3,Loyal High Value,381.83,0.46,Medium
+C000330,1,Standard Growth,303.05,0.723,High
+C000331,3,Loyal High Value,498.61,0.289,Low
+C000332,3,Loyal High Value,1457.58,0.137,Low
+C000333,3,Loyal High Value,655.4,0.3,Low
+C000334,1,Standard Growth,542.15,0.5,Medium
+C000335,4,Inactive / Win Back,296.85,0.875,High
+C000336,1,Standard Growth,79.36,0.664,High
+C000337,1,Standard Growth,232.19,0.649,Medium
+C000338,1,Standard Growth,275.64,0.578,Medium
+C000339,3,Loyal High Value,287.74,0.359,Medium
+C000340,1,Standard Growth,251.63,0.746,High
+C000341,2,Loyal High Value,2307.48,0.027,Low
+C000342,3,Loyal High Value,1125.0,0.396,Medium
+C000343,0,Inactive / Win Back,221.1,0.764,High
+C000344,4,Inactive / Win Back,180.53,0.94,High
+C000345,3,Loyal High Value,590.16,0.688,High
+C000346,2,Loyal High Value,3295.39,0.001,Low
+C000347,4,Inactive / Win Back,272.41,0.92,High
+C000348,3,Loyal High Value,992.39,0.208,Low
+C000349,1,Standard Growth,604.34,0.445,Medium
+C000350,2,Loyal High Value,2608.34,0.002,Low
+C000351,0,Inactive / Win Back,148.42,0.719,High
+C000352,0,Inactive / Win Back,89.24,0.598,Medium
+C000353,0,Inactive / Win Back,82.03,0.737,High
+C000354,1,Standard Growth,207.05,0.46,Medium
+C000355,1,Standard Growth,622.98,0.465,Medium
+C000356,0,Inactive / Win Back,615.46,0.413,Medium
+C000357,4,Inactive / Win Back,441.3,0.986,High
+C000358,3,Loyal High Value,979.31,0.236,Low
+C000359,3,Loyal High Value,903.18,0.247,Low
+C000360,1,Standard Growth,392.8,0.654,High
+C000361,3,Loyal High Value,284.0,0.426,Medium
+C000362,4,Inactive / Win Back,48.74,0.999,High
+C000363,4,Inactive / Win Back,717.82,0.962,High
+C000364,1,Standard Growth,387.35,0.49,Medium
+C000365,2,Loyal High Value,3023.44,0.162,Low
+C000366,0,Inactive / Win Back,1554.31,0.116,Low
+C000367,0,Inactive / Win Back,704.85,0.806,High
+C000368,3,Loyal High Value,784.13,0.301,Low
+C000369,2,Loyal High Value,4317.42,0.0,Low
+C000370,1,Standard Growth,350.9,0.431,Medium
+C000371,3,Loyal High Value,611.6,0.441,Medium
+C000372,1,Standard Growth,738.82,0.257,Low
+C000373,1,Standard Growth,578.76,0.653,High
+C000374,2,Loyal High Value,2275.38,0.105,Low
+C000375,1,Standard Growth,818.8,0.761,High
+C000376,3,Loyal High Value,852.81,0.332,Low
+C000377,4,Inactive / Win Back,179.68,0.875,High
+C000378,1,Standard Growth,684.17,0.415,Medium
+C000379,4,Inactive / Win Back,242.79,1.0,High
+C000380,3,Loyal High Value,662.71,0.49,Medium
+C000381,1,Standard Growth,840.86,0.272,Low
+C000382,1,Standard Growth,351.48,0.495,Medium
+C000383,1,Standard Growth,543.4,0.527,Medium
+C000384,0,Inactive / Win Back,561.9,0.545,Medium
+C000385,2,Loyal High Value,2088.35,0.163,Low
+C000386,2,Loyal High Value,1703.31,0.097,Low
+C000387,1,Standard Growth,601.7,0.484,Medium
+C000388,1,Standard Growth,570.85,0.536,Medium
+C000389,4,Inactive / Win Back,656.29,0.943,High
+C000390,3,Loyal High Value,77.6,0.488,Medium
+C000391,2,Loyal High Value,1492.19,0.121,Low
+C000392,1,Standard Growth,159.28,0.579,Medium
+C000393,4,Inactive / Win Back,440.92,0.862,High
+C000394,3,Loyal High Value,906.12,0.195,Low
+C000395,2,Loyal High Value,4486.42,0.109,Low
+C000396,4,Inactive / Win Back,188.24,0.936,High
+C000397,3,Loyal High Value,718.52,0.518,Medium
+C000398,1,Standard Growth,677.43,0.502,Medium
+C000399,1,Standard Growth,1031.63,0.405,Medium
+C000400,4,Inactive / Win Back,484.79,0.951,High
+C000401,0,Inactive / Win Back,142.84,0.904,High
+C000402,3,Loyal High Value,1204.9,0.197,Low
+C000403,4,Inactive / Win Back,203.04,0.949,High
+C000404,3,Loyal High Value,209.48,0.544,Medium
+C000405,2,Loyal High Value,2178.12,0.12,Low
+C000406,2,Loyal High Value,2108.31,0.033,Low
+C000407,3,Loyal High Value,345.86,0.435,Medium
+C000408,2,Loyal High Value,4537.47,0.024,Low
+C000409,1,Standard Growth,168.41,0.636,Medium
+C000410,0,Inactive / Win Back,370.81,0.585,Medium
+C000411,3,Loyal High Value,1286.37,0.377,Medium
+C000412,3,Loyal High Value,813.79,0.339,Low
+C000413,3,Loyal High Value,607.56,0.665,High
+C000414,1,Standard Growth,236.7,0.546,Medium
+C000415,2,Loyal High Value,2396.18,0.0,Low
+C000416,1,Standard Growth,381.19,0.726,High
+C000417,1,Standard Growth,651.43,0.24,Low
+C000418,1,Standard Growth,568.11,0.507,Medium
+C000419,3,Loyal High Value,750.65,0.7,High
+C000420,1,Standard Growth,400.03,0.613,Medium
+C000421,2,Loyal High Value,2413.56,0.0,Low
+C000422,0,Inactive / Win Back,888.23,0.493,Medium
+C000423,4,Inactive / Win Back,306.65,0.93,High
+C000424,1,Standard Growth,136.0,0.672,High
+C000425,4,Inactive / Win Back,1274.56,0.638,Medium
+C000426,3,Loyal High Value,949.27,0.178,Low
+C000427,3,Loyal High Value,742.57,0.262,Low
+C000428,3,Loyal High Value,908.59,0.306,Low
+C000429,3,Loyal High Value,602.36,0.676,High
+C000430,2,Loyal High Value,4121.91,0.008,Low
+C000431,3,Loyal High Value,751.97,0.537,Medium
+C000432,1,Standard Growth,149.97,0.642,Medium
+C000433,1,Standard Growth,605.7,0.305,Low
+C000434,4,Inactive / Win Back,270.28,1.0,High
+C000435,2,Loyal High Value,1974.74,0.139,Low
+C000436,1,Standard Growth,118.3,0.681,High
+C000437,3,Loyal High Value,1031.62,0.139,Low
+C000438,1,Standard Growth,230.3,0.693,High
+C000439,1,Standard Growth,505.44,0.46,Medium
+C000440,4,Inactive / Win Back,300.34,0.936,High
+C000441,0,Inactive / Win Back,743.85,0.667,High
+C000442,0,Inactive / Win Back,496.39,0.417,Medium
+C000443,1,Standard Growth,900.32,0.27,Low
+C000444,4,Inactive / Win Back,201.33,0.83,High
+C000445,1,Standard Growth,230.2,0.544,Medium
+C000446,1,Standard Growth,351.08,0.6,Medium
+C000447,2,Loyal High Value,4250.63,0.0,Low
+C000448,3,Loyal High Value,955.96,0.173,Low
+C000449,1,Standard Growth,448.02,0.718,High
+C000450,1,Standard Growth,322.82,0.518,Medium
+C000451,2,Loyal High Value,1422.53,0.151,Low
+C000452,4,Inactive / Win Back,319.47,0.897,High
+C000453,1,Standard Growth,229.13,0.437,Medium
+C000454,1,Standard Growth,207.3,0.642,Medium
+C000455,1,Standard Growth,239.64,0.477,Medium
+C000456,1,Standard Growth,199.42,0.565,Medium
+C000457,4,Inactive / Win Back,294.79,0.895,High
+C000458,1,Standard Growth,925.48,0.257,Low
+C000459,3,Loyal High Value,1145.48,0.209,Low
+C000460,4,Inactive / Win Back,597.08,0.971,High
+C000461,3,Loyal High Value,1535.48,0.194,Low
+C000462,1,Standard Growth,233.13,0.532,Medium
+C000463,0,Inactive / Win Back,642.59,0.403,Medium
+C000464,4,Inactive / Win Back,150.03,0.857,High
+C000465,3,Loyal High Value,1883.53,0.12,Low
+C000466,1,Standard Growth,1399.56,0.209,Low
+C000467,3,Loyal High Value,646.7,0.285,Low
+C000468,4,Inactive / Win Back,311.52,1.0,High
+C000469,3,Loyal High Value,1606.53,0.173,Low
+C000470,1,Standard Growth,449.09,0.532,Medium
+C000471,1,Standard Growth,381.76,0.608,Medium
+C000472,2,Loyal High Value,1786.65,0.133,Low
+C000473,2,Loyal High Value,1246.69,0.181,Low
+C000474,1,Standard Growth,794.47,0.401,Medium
+C000475,2,Loyal High Value,2873.04,0.011,Low
+C000476,0,Inactive / Win Back,690.96,0.275,Low
+C000477,3,Loyal High Value,370.03,0.461,Medium
+C000478,1,Standard Growth,888.6,0.326,Low
+C000479,3,Loyal High Value,563.72,0.447,Medium
+C000480,2,Loyal High Value,3083.53,0.086,Low
+C000481,3,Loyal High Value,774.27,0.361,Medium
+C000482,2,Loyal High Value,2939.67,0.103,Low
+C000483,3,Loyal High Value,480.43,0.262,Low
+C000484,1,Standard Growth,491.1,0.427,Medium
+C000485,4,Inactive / Win Back,306.43,0.931,High
+C000486,1,Standard Growth,909.5,0.08,Low
+C000487,1,Standard Growth,585.94,0.47,Medium
+C000488,2,Loyal High Value,2383.34,0.0,Low
+C000489,1,Standard Growth,260.21,0.551,Medium
+C000490,3,Loyal High Value,1321.44,0.16,Low
+C000491,3,Loyal High Value,719.37,0.436,Medium
+C000492,1,Standard Growth,512.47,0.293,Low
+C000493,1,Standard Growth,95.78,0.771,High
+C000494,3,Loyal High Value,697.71,0.724,High
+C000495,1,Standard Growth,315.92,0.774,High
+C000496,1,Standard Growth,418.36,0.809,High
+C000497,4,Inactive / Win Back,12.6,0.932,High
+C000498,3,Loyal High Value,465.2,0.304,Low
+C000499,4,Inactive / Win Back,139.9,0.889,High
+C000500,0,Inactive / Win Back,803.37,0.182,Low
+C000501,3,Loyal High Value,1360.84,0.106,Low
+C000502,1,Standard Growth,304.22,0.531,Medium
+C000503,1,Standard Growth,444.76,0.674,High
+C000504,1,Standard Growth,944.86,0.368,Medium
+C000505,0,Inactive / Win Back,379.05,0.567,Medium
+C000506,2,Loyal High Value,3803.63,0.0,Low
+C000507,2,Loyal High Value,1657.74,0.055,Low
+C000508,3,Loyal High Value,1182.83,0.269,Low
+C000509,1,Standard Growth,1232.98,0.428,Medium
+C000510,1,Standard Growth,504.11,0.339,Low
+C000511,4,Inactive / Win Back,144.83,1.0,High
+C000512,4,Inactive / Win Back,39.67,1.0,High
+C000513,4,Inactive / Win Back,413.28,0.899,High
+C000514,0,Inactive / Win Back,1202.35,0.21,Low
+C000515,1,Standard Growth,119.81,0.645,Medium
+C000516,3,Loyal High Value,155.03,0.591,Medium
+C000517,1,Standard Growth,436.33,0.348,Low
+C000518,3,Loyal High Value,116.13,0.466,Medium
+C000519,1,Standard Growth,267.06,0.606,Medium
+C000520,3,Loyal High Value,559.39,0.526,Medium
+C000521,4,Inactive / Win Back,145.28,0.87,High
+C000522,1,Standard Growth,196.98,0.527,Medium
+C000523,3,Loyal High Value,949.24,0.27,Low
+C000524,1,Standard Growth,186.73,0.627,Medium
+C000525,2,Loyal High Value,1739.67,0.17,Low
+C000526,1,Standard Growth,570.4,0.422,Medium
+C000527,1,Standard Growth,701.96,0.305,Low
+C000528,2,Loyal High Value,1065.31,0.162,Low
+C000529,1,Standard Growth,276.68,0.502,Medium
+C000530,2,Loyal High Value,2231.78,0.036,Low
+C000531,3,Loyal High Value,1900.57,0.275,Low
+C000532,3,Loyal High Value,425.77,0.561,Medium
+C000533,1,Standard Growth,1070.01,0.283,Low
+C000534,3,Loyal High Value,532.4,0.503,Medium
+C000535,4,Inactive / Win Back,558.49,0.904,High
+C000536,3,Loyal High Value,948.6,0.184,Low
+C000537,1,Standard Growth,444.92,0.482,Medium
+C000538,0,Inactive / Win Back,709.18,0.335,Low
+C000539,1,Standard Growth,743.58,0.438,Medium
+C000540,1,Standard Growth,712.18,0.273,Low
+C000541,3,Loyal High Value,1443.75,0.114,Low
+C000542,4,Inactive / Win Back,323.2,0.854,High
+C000543,1,Standard Growth,149.17,0.742,High
+C000544,4,Inactive / Win Back,400.02,0.916,High
+C000545,4,Inactive / Win Back,321.26,0.983,High
+C000546,1,Standard Growth,704.77,0.594,Medium
+C000547,0,Inactive / Win Back,53.09,0.636,Medium
+C000548,4,Inactive / Win Back,209.7,0.916,High
+C000549,3,Loyal High Value,1119.3,0.141,Low
+C000550,4,Inactive / Win Back,44.1,0.866,High
+C000551,4,Inactive / Win Back,42.05,0.959,High
+C000552,4,Inactive / Win Back,467.84,0.857,High
+C000553,3,Loyal High Value,931.23,0.633,Medium
+C000554,1,Standard Growth,363.51,0.411,Medium
+C000555,0,Inactive / Win Back,556.19,0.549,Medium
+C000556,1,Standard Growth,263.21,0.52,Medium
+C000557,1,Standard Growth,409.25,0.599,Medium
+C000558,4,Inactive / Win Back,305.22,0.916,High
+C000559,3,Loyal High Value,1284.61,0.168,Low
+C000560,1,Standard Growth,139.13,0.48,Medium
+C000561,2,Loyal High Value,3081.85,0.066,Low
+C000562,3,Loyal High Value,644.8,0.322,Low
+C000563,3,Loyal High Value,1495.85,0.133,Low
+C000564,1,Standard Growth,67.78,0.737,High
+C000565,1,Standard Growth,282.58,0.57,Medium
+C000566,3,Loyal High Value,588.74,0.293,Low
+C000567,3,Loyal High Value,1053.3,0.198,Low
+C000568,3,Loyal High Value,300.14,0.609,Medium
+C000569,1,Standard Growth,371.71,0.568,Medium
+C000570,3,Loyal High Value,575.17,0.383,Medium
+C000571,2,Loyal High Value,2924.16,0.042,Low
+C000572,0,Inactive / Win Back,112.06,0.671,High
+C000573,2,Loyal High Value,3111.76,0.0,Low
+C000574,1,Standard Growth,606.57,0.764,High
+C000575,0,Inactive / Win Back,249.67,0.621,Medium
+C000576,1,Standard Growth,362.04,0.603,Medium
+C000577,3,Loyal High Value,224.51,0.69,High
+C000578,2,Loyal High Value,2163.75,0.284,Low
+C000579,2,Loyal High Value,3171.37,0.0,Low
+C000580,1,Standard Growth,350.52,0.443,Medium
+C000581,1,Standard Growth,582.98,0.26,Low
+C000582,1,Standard Growth,250.16,0.529,Medium
+C000583,0,Inactive / Win Back,1018.23,0.384,Medium
+C000584,4,Inactive / Win Back,149.41,0.892,High
+C000585,1,Standard Growth,361.82,0.403,Medium
+C000586,3,Loyal High Value,1412.12,0.051,Low
+C000587,1,Standard Growth,208.78,0.68,High
+C000588,1,Standard Growth,283.22,0.449,Medium
+C000589,3,Loyal High Value,532.32,0.274,Low
+C000590,0,Inactive / Win Back,1011.63,0.387,Medium
+C000591,4,Inactive / Win Back,344.54,0.822,High
+C000592,3,Loyal High Value,805.42,0.283,Low
+C000593,2,Loyal High Value,3964.23,0.011,Low
+C000594,3,Loyal High Value,597.01,0.324,Low
+C000595,1,Standard Growth,210.33,0.714,High
+C000596,0,Inactive / Win Back,832.03,0.474,Medium
+C000597,3,Loyal High Value,835.37,0.37,Medium
+C000598,2,Loyal High Value,2501.31,0.066,Low
+C000599,1,Standard Growth,688.96,0.446,Medium
+C000600,3,Loyal High Value,873.68,0.233,Low
+C000601,1,Standard Growth,645.54,0.334,Low
+C000602,0,Inactive / Win Back,356.32,0.504,Medium
+C000603,2,Loyal High Value,2912.67,0.0,Low
+C000604,4,Inactive / Win Back,120.36,0.905,High
+C000605,2,Loyal High Value,3206.14,0.042,Low
+C000606,4,Inactive / Win Back,332.66,0.825,High
+C000607,4,Inactive / Win Back,99.66,0.973,High
+C000608,3,Loyal High Value,1145.83,0.323,Low
+C000609,4,Inactive / Win Back,111.94,0.892,High
+C000610,1,Standard Growth,514.38,0.655,High
+C000611,1,Standard Growth,801.88,0.435,Medium
+C000612,3,Loyal High Value,479.86,0.422,Medium
+C000613,2,Loyal High Value,1102.83,0.168,Low
+C000614,3,Loyal High Value,927.72,0.381,Medium
+C000615,2,Loyal High Value,2821.77,0.035,Low
+C000616,3,Loyal High Value,705.43,0.307,Low
+C000617,3,Loyal High Value,957.91,0.217,Low
+C000618,1,Standard Growth,851.76,0.332,Low
+C000619,1,Standard Growth,402.84,0.56,Medium
+C000620,1,Standard Growth,190.15,0.656,High
+C000621,3,Loyal High Value,1323.69,0.13,Low
+C000622,1,Standard Growth,537.04,0.374,Medium
+C000623,3,Loyal High Value,78.14,0.502,Medium
+C000624,0,Inactive / Win Back,328.5,0.778,High
+C000625,2,Loyal High Value,1607.89,0.186,Low
+C000626,1,Standard Growth,322.61,0.402,Medium
+C000627,4,Inactive / Win Back,261.85,0.915,High
+C000628,1,Standard Growth,975.84,0.473,Medium
+C000629,3,Loyal High Value,1560.59,0.068,Low
+C000630,4,Inactive / Win Back,186.99,0.869,High
+C000631,1,Standard Growth,406.02,0.34,Low
+C000632,1,Standard Growth,650.03,0.312,Low
+C000633,4,Inactive / Win Back,160.59,1.0,High
+C000634,4,Inactive / Win Back,324.02,0.959,High
+C000635,2,Loyal High Value,1347.23,0.155,Low
+C000636,2,Loyal High Value,2273.9,0.0,Low
+C000637,1,Standard Growth,703.13,0.577,Medium
+C000638,1,Standard Growth,419.26,0.471,Medium
+C000639,4,Inactive / Win Back,232.44,0.838,High
+C000640,4,Inactive / Win Back,468.55,0.98,High
+C000641,1,Standard Growth,980.89,0.256,Low
+C000642,4,Inactive / Win Back,146.4,0.954,High
+C000643,1,Standard Growth,321.23,0.531,Medium
+C000644,1,Standard Growth,377.23,0.596,Medium
+C000645,4,Inactive / Win Back,145.19,0.992,High
+C000646,1,Standard Growth,332.18,0.557,Medium
+C000647,1,Standard Growth,664.74,0.426,Medium
+C000648,0,Inactive / Win Back,584.55,0.795,High
+C000649,1,Standard Growth,302.48,0.735,High
+C000650,0,Inactive / Win Back,180.01,0.827,High
+C000651,3,Loyal High Value,1075.97,0.277,Low
+C000652,1,Standard Growth,903.31,0.228,Low
+C000653,4,Inactive / Win Back,99.21,0.924,High
+C000654,1,Standard Growth,1058.18,0.286,Low
+C000655,0,Inactive / Win Back,811.57,0.366,Medium
+C000656,1,Standard Growth,320.75,0.549,Medium
+C000657,1,Standard Growth,356.66,0.727,High
+C000658,3,Loyal High Value,569.26,0.352,Medium
+C000659,3,Loyal High Value,1118.15,0.325,Low
+C000660,1,Standard Growth,521.66,0.191,Low
+C000661,1,Standard Growth,700.85,0.302,Low
+C000662,3,Loyal High Value,136.49,0.683,High
+C000663,3,Loyal High Value,730.04,0.329,Low
+C000664,4,Inactive / Win Back,75.66,0.943,High
+C000665,3,Loyal High Value,1306.72,0.138,Low
+C000666,4,Inactive / Win Back,427.26,0.976,High
+C000667,1,Standard Growth,656.29,0.436,Medium
+C000668,1,Standard Growth,380.72,0.572,Medium
+C000669,4,Inactive / Win Back,1040.18,0.734,High
+C000670,1,Standard Growth,249.94,0.732,High
+C000671,1,Standard Growth,321.43,0.729,High
+C000672,4,Inactive / Win Back,31.08,1.0,High
+C000673,3,Loyal High Value,909.86,0.225,Low
+C000674,4,Inactive / Win Back,206.48,0.795,High
+C000675,1,Standard Growth,375.39,0.631,Medium
+C000676,4,Inactive / Win Back,280.98,0.851,High
+C000677,1,Standard Growth,106.85,0.669,High
+C000678,3,Loyal High Value,411.28,0.339,Low
+C000679,0,Inactive / Win Back,885.76,0.595,Medium
+C000680,3,Loyal High Value,463.9,0.616,Medium
+C000681,1,Standard Growth,252.38,0.588,Medium
+C000682,1,Standard Growth,605.05,0.763,High
+C000683,4,Inactive / Win Back,257.99,0.949,High
+C000684,4,Inactive / Win Back,55.96,0.857,High
+C000685,3,Loyal High Value,122.61,0.46,Medium
+C000686,2,Loyal High Value,2038.22,0.0,Low
+C000687,3,Loyal High Value,216.74,0.398,Medium
+C000688,3,Loyal High Value,653.03,0.414,Medium
+C000689,3,Loyal High Value,933.39,0.266,Low
+C000690,4,Inactive / Win Back,2041.05,0.911,High
+C000691,3,Loyal High Value,1074.91,0.398,Medium
+C000692,4,Inactive / Win Back,1415.73,0.652,High
+C000693,4,Inactive / Win Back,73.84,1.0,High
+C000694,4,Inactive / Win Back,349.62,0.969,High
+C000695,4,Inactive / Win Back,521.66,1.0,High
+C000696,2,Loyal High Value,1465.9,0.291,Low
+C000697,4,Inactive / Win Back,240.74,0.87,High
+C000698,3,Loyal High Value,472.26,0.279,Low
+C000699,1,Standard Growth,222.61,0.642,Medium
+C000700,1,Standard Growth,729.0,0.556,Medium
+C000701,0,Inactive / Win Back,663.75,0.706,High
+C000702,3,Loyal High Value,1016.75,0.175,Low
+C000703,1,Standard Growth,638.95,0.623,Medium
+C000704,0,Inactive / Win Back,241.96,0.819,High
+C000705,1,Standard Growth,395.18,0.579,Medium
+C000706,1,Standard Growth,219.32,0.752,High
+C000707,1,Standard Growth,461.45,0.385,Medium
+C000708,2,Loyal High Value,2265.83,0.172,Low
+C000709,1,Standard Growth,527.96,0.35,Low
+C000710,1,Standard Growth,905.45,0.206,Low
+C000711,3,Loyal High Value,964.6,0.197,Low
+C000712,1,Standard Growth,213.7,0.539,Medium
+C000713,1,Standard Growth,120.55,0.779,High
+C000714,0,Inactive / Win Back,1151.11,0.498,Medium
+C000715,1,Standard Growth,132.57,0.61,Medium
+C000716,3,Loyal High Value,1106.12,0.281,Low
+C000717,2,Loyal High Value,2361.76,0.041,Low
+C000718,3,Loyal High Value,386.06,0.476,Medium
+C000719,2,Loyal High Value,2980.38,0.0,Low
+C000720,2,Loyal High Value,3629.92,0.0,Low
+C000721,3,Loyal High Value,1397.38,0.149,Low
+C000722,4,Inactive / Win Back,889.24,0.819,High
+C000723,1,Standard Growth,197.19,0.655,High
+C000724,2,Loyal High Value,1443.9,0.057,Low
+C000725,4,Inactive / Win Back,139.74,0.971,High
+C000726,3,Loyal High Value,648.66,0.297,Low
+C000727,2,Loyal High Value,2972.65,0.0,Low
+C000728,1,Standard Growth,150.27,0.729,High
+C000729,1,Standard Growth,520.45,0.55,Medium
+C000730,1,Standard Growth,944.58,0.192,Low
+C000731,2,Loyal High Value,1681.65,0.018,Low
+C000732,1,Standard Growth,551.14,0.448,Medium
+C000733,1,Standard Growth,487.57,0.58,Medium
+C000734,1,Standard Growth,357.94,0.449,Medium
+C000735,1,Standard Growth,334.49,0.647,Medium
+C000736,1,Standard Growth,732.21,0.578,Medium
+C000737,1,Standard Growth,612.58,0.414,Medium
+C000738,1,Standard Growth,513.08,0.512,Medium
+C000739,0,Inactive / Win Back,131.44,0.858,High
+C000740,4,Inactive / Win Back,161.28,0.893,High
+C000741,1,Standard Growth,442.95,0.389,Medium
+C000742,4,Inactive / Win Back,75.43,0.815,High
+C000743,1,Standard Growth,619.75,0.521,Medium
+C000744,3,Loyal High Value,231.08,0.506,Medium
+C000745,0,Inactive / Win Back,1032.05,0.362,Medium
+C000746,4,Inactive / Win Back,27.11,1.0,High
+C000747,1,Standard Growth,997.39,0.351,Medium
+C000748,4,Inactive / Win Back,911.82,0.938,High
+C000749,2,Loyal High Value,1217.34,0.129,Low
+C000750,3,Loyal High Value,151.91,0.742,High
+C000751,4,Inactive / Win Back,69.17,0.955,High
+C000752,4,Inactive / Win Back,849.36,0.818,High
+C000753,1,Standard Growth,495.68,0.559,Medium
+C000754,1,Standard Growth,172.06,0.734,High
+C000755,4,Inactive / Win Back,298.88,0.846,High
+C000756,1,Standard Growth,408.02,0.533,Medium
+C000757,3,Loyal High Value,1511.96,0.152,Low
+C000758,1,Standard Growth,268.12,0.568,Medium
+C000759,1,Standard Growth,285.12,0.62,Medium
+C000760,4,Inactive / Win Back,63.46,0.996,High
+C000761,3,Loyal High Value,802.52,0.615,Medium
+C000762,2,Loyal High Value,1265.73,0.114,Low
+C000763,3,Loyal High Value,221.62,0.52,Medium
+C000764,3,Loyal High Value,1162.57,0.183,Low
+C000765,1,Standard Growth,130.94,0.433,Medium
+C000766,1,Standard Growth,354.18,0.426,Medium
+C000767,4,Inactive / Win Back,215.93,0.994,High
+C000768,0,Inactive / Win Back,715.47,0.327,Low
+C000769,2,Loyal High Value,2147.86,0.141,Low
+C000770,1,Standard Growth,679.73,0.311,Low
+C000771,2,Loyal High Value,1645.62,0.14,Low
+C000772,3,Loyal High Value,644.78,0.279,Low
+C000773,4,Inactive / Win Back,37.81,0.934,High
+C000774,4,Inactive / Win Back,633.46,1.0,High
+C000775,4,Inactive / Win Back,72.14,0.846,High
+C000776,1,Standard Growth,265.16,0.656,High
+C000777,3,Loyal High Value,467.95,0.358,Medium
+C000778,2,Loyal High Value,2449.98,0.0,Low
+C000779,4,Inactive / Win Back,366.5,0.926,High
+C000780,1,Standard Growth,262.19,0.679,High
+C000781,1,Standard Growth,492.26,0.667,High
+C000782,0,Inactive / Win Back,353.77,0.783,High
+C000783,1,Standard Growth,260.47,0.459,Medium
+C000784,4,Inactive / Win Back,178.2,0.904,High
+C000785,1,Standard Growth,316.91,0.606,Medium
+C000786,1,Standard Growth,636.54,0.213,Low
+C000787,3,Loyal High Value,707.55,0.37,Medium
+C000788,2,Loyal High Value,3046.06,0.032,Low
+C000789,1,Standard Growth,539.86,0.458,Medium
+C000790,1,Standard Growth,268.12,0.667,High
+C000791,2,Loyal High Value,1539.42,0.115,Low
+C000792,0,Inactive / Win Back,359.45,0.5,Medium
+C000793,3,Loyal High Value,994.42,0.208,Low
+C000794,3,Loyal High Value,1013.46,0.235,Low
+C000795,2,Loyal High Value,2895.98,0.0,Low
+C000796,3,Loyal High Value,365.66,0.523,Medium
+C000797,4,Inactive / Win Back,366.49,0.892,High
+C000798,2,Loyal High Value,3656.47,0.093,Low
+C000799,1,Standard Growth,72.18,0.648,Medium
+C000800,1,Standard Growth,336.41,0.496,Medium
+C000801,4,Inactive / Win Back,359.4,0.847,High
+C000802,1,Standard Growth,359.79,0.651,High
+C000803,3,Loyal High Value,598.34,0.307,Low
+C000804,3,Loyal High Value,1010.76,0.28,Low
+C000805,0,Inactive / Win Back,283.29,0.684,High
+C000806,1,Standard Growth,362.05,0.506,Medium
+C000807,1,Standard Growth,218.09,0.603,Medium
+C000808,3,Loyal High Value,1451.1,0.372,Medium
+C000809,1,Standard Growth,319.38,0.49,Medium
+C000810,4,Inactive / Win Back,181.55,0.921,High
+C000811,2,Loyal High Value,1947.02,0.063,Low
+C000812,0,Inactive / Win Back,823.52,0.451,Medium
+C000813,1,Standard Growth,761.64,0.272,Low
+C000814,0,Inactive / Win Back,488.16,0.52,Medium
+C000815,1,Standard Growth,359.54,0.582,Medium
+C000816,1,Standard Growth,200.45,0.415,Medium
+C000817,2,Loyal High Value,2725.58,0.029,Low
+C000818,1,Standard Growth,393.39,0.53,Medium
+C000819,2,Loyal High Value,1935.35,0.155,Low
+C000820,1,Standard Growth,520.76,0.665,High
+C000821,1,Standard Growth,548.11,0.56,Medium
+C000822,4,Inactive / Win Back,194.44,1.0,High
+C000823,0,Inactive / Win Back,906.11,0.35,Low
+C000824,2,Loyal High Value,4039.55,0.013,Low
+C000825,3,Loyal High Value,1017.06,0.478,Medium
+C000826,2,Loyal High Value,1869.48,0.084,Low
+C000827,3,Loyal High Value,769.68,0.52,Medium
+C000828,3,Loyal High Value,510.76,0.43,Medium
+C000829,1,Standard Growth,333.08,0.38,Medium
+C000830,3,Loyal High Value,986.31,0.247,Low
+C000831,2,Loyal High Value,3136.37,0.129,Low
+C000832,4,Inactive / Win Back,149.9,0.792,High
+C000833,0,Inactive / Win Back,1491.55,0.324,Low
+C000834,3,Loyal High Value,743.19,0.212,Low
+C000835,1,Standard Growth,569.0,0.499,Medium
+C000836,3,Loyal High Value,794.83,0.308,Low
+C000837,3,Loyal High Value,791.19,0.389,Medium
+C000838,3,Loyal High Value,952.21,0.28,Low
+C000839,4,Inactive / Win Back,79.68,0.894,High
+C000840,0,Inactive / Win Back,483.17,0.72,High
+C000841,3,Loyal High Value,1024.91,0.232,Low
+C000842,3,Loyal High Value,785.03,0.358,Medium
+C000843,2,Loyal High Value,1953.79,0.185,Low
+C000844,3,Loyal High Value,766.51,0.481,Medium
+C000845,3,Loyal High Value,1186.7,0.346,Low
+C000846,0,Inactive / Win Back,287.4,0.429,Medium
+C000847,2,Loyal High Value,3973.51,0.0,Low
+C000848,4,Inactive / Win Back,564.22,0.976,High
+C000849,4,Inactive / Win Back,374.54,0.827,High
+C000850,2,Loyal High Value,3117.34,0.0,Low
+C000851,3,Loyal High Value,648.38,0.539,Medium
+C000852,4,Inactive / Win Back,448.64,0.995,High
+C000853,2,Loyal High Value,3743.32,0.0,Low
+C000854,2,Loyal High Value,2181.52,0.026,Low
+C000855,4,Inactive / Win Back,539.0,0.805,High
+C000856,3,Loyal High Value,723.51,0.314,Low
+C000857,1,Standard Growth,45.49,0.615,Medium
+C000858,1,Standard Growth,238.34,0.503,Medium
+C000859,2,Loyal High Value,2350.45,0.082,Low
+C000860,1,Standard Growth,202.45,0.561,Medium
+C000861,4,Inactive / Win Back,72.42,0.905,High
+C000862,2,Loyal High Value,2060.58,0.239,Low
+C000863,1,Standard Growth,318.61,0.566,Medium
+C000864,3,Loyal High Value,871.36,0.432,Medium
+C000865,1,Standard Growth,338.68,0.445,Medium
+C000866,2,Loyal High Value,2401.32,0.0,Low
+C000867,1,Standard Growth,547.29,0.482,Medium
+C000868,3,Loyal High Value,480.88,0.342,Low
+C000869,0,Inactive / Win Back,188.07,0.63,Medium
+C000870,2,Loyal High Value,3276.16,0.04,Low
+C000871,3,Loyal High Value,1102.1,0.154,Low
+C000872,1,Standard Growth,393.39,0.519,Medium
+C000873,1,Standard Growth,568.17,0.458,Medium
+C000874,3,Loyal High Value,455.65,0.304,Low
+C000875,1,Standard Growth,743.26,0.276,Low
+C000876,1,Standard Growth,281.98,0.673,High
+C000877,1,Standard Growth,479.53,0.433,Medium
+C000878,3,Loyal High Value,575.05,0.365,Medium
+C000879,1,Standard Growth,535.72,0.398,Medium
+C000880,0,Inactive / Win Back,372.0,0.687,High
+C000881,1,Standard Growth,276.38,0.643,Medium
+C000882,0,Inactive / Win Back,593.31,0.533,Medium
+C000883,3,Loyal High Value,858.87,0.304,Low
+C000884,2,Loyal High Value,1570.62,0.12,Low
+C000885,0,Inactive / Win Back,473.16,0.746,High
+C000886,4,Inactive / Win Back,157.6,1.0,High
+C000887,3,Loyal High Value,1052.8,0.261,Low
+C000888,3,Loyal High Value,1031.07,0.412,Medium
+C000889,4,Inactive / Win Back,22.11,0.932,High
+C000890,3,Loyal High Value,1023.08,0.25,Low
+C000891,1,Standard Growth,352.81,0.492,Medium
+C000892,3,Loyal High Value,558.94,0.476,Medium
+C000893,1,Standard Growth,551.51,0.64,Medium
+C000894,1,Standard Growth,540.45,0.599,Medium
+C000895,1,Standard Growth,215.12,0.832,High
+C000896,3,Loyal High Value,1833.88,0.156,Low
+C000897,4,Inactive / Win Back,364.57,0.892,High
+C000898,1,Standard Growth,417.59,0.714,High
+C000899,2,Loyal High Value,1685.98,0.059,Low
+C000900,0,Inactive / Win Back,887.58,0.681,High
+C000901,4,Inactive / Win Back,310.3,0.888,High
+C000902,4,Inactive / Win Back,328.46,0.83,High
+C000903,1,Standard Growth,165.1,0.683,High
+C000904,1,Standard Growth,239.44,0.439,Medium
+C000905,1,Standard Growth,435.05,0.7,High
+C000906,3,Loyal High Value,984.36,0.156,Low
+C000907,1,Standard Growth,270.42,0.609,Medium
+C000908,2,Loyal High Value,1776.31,0.054,Low
+C000909,1,Standard Growth,240.31,0.412,Medium
+C000910,3,Loyal High Value,567.29,0.467,Medium
+C000911,3,Loyal High Value,1101.88,0.133,Low
+C000912,2,Loyal High Value,1448.82,0.13,Low
+C000913,1,Standard Growth,152.46,0.613,Medium
+C000914,1,Standard Growth,732.87,0.338,Low
+C000915,3,Loyal High Value,764.82,0.243,Low
+C000916,4,Inactive / Win Back,62.5,0.948,High
+C000917,0,Inactive / Win Back,1057.63,0.229,Low
+C000918,4,Inactive / Win Back,1092.53,0.885,High
+C000919,2,Loyal High Value,2819.6,0.0,Low
+C000920,3,Loyal High Value,778.83,0.339,Low
+C000921,4,Inactive / Win Back,41.27,0.974,High
+C000922,4,Inactive / Win Back,295.9,0.797,High
+C000923,3,Loyal High Value,1067.24,0.176,Low
+C000924,1,Standard Growth,1103.68,0.229,Low
+C000925,0,Inactive / Win Back,530.49,0.599,Medium
+C000926,0,Inactive / Win Back,193.41,0.668,High
+C000927,3,Loyal High Value,426.84,0.619,Medium
+C000928,1,Standard Growth,301.28,0.371,Medium
+C000929,3,Loyal High Value,838.36,0.288,Low
+C000930,0,Inactive / Win Back,223.68,0.747,High
+C000931,0,Inactive / Win Back,142.26,0.692,High
+C000932,3,Loyal High Value,609.79,0.296,Low
+C000933,3,Loyal High Value,967.53,0.456,Medium
+C000934,1,Standard Growth,601.75,0.468,Medium
+C000935,3,Loyal High Value,881.64,0.271,Low
+C000936,1,Standard Growth,54.5,0.707,High
+C000937,1,Standard Growth,308.74,0.649,Medium
+C000938,4,Inactive / Win Back,61.1,1.0,High
+C000939,2,Loyal High Value,2760.08,0.043,Low
+C000940,4,Inactive / Win Back,605.75,0.886,High
+C000941,3,Loyal High Value,1045.04,0.392,Medium
+C000942,2,Loyal High Value,1758.72,0.155,Low
+C000943,4,Inactive / Win Back,129.48,0.815,High
+C000944,1,Standard Growth,978.11,0.729,High
+C000945,2,Loyal High Value,2829.65,0.052,Low
+C000946,3,Loyal High Value,1098.86,0.242,Low
+C000947,3,Loyal High Value,592.74,0.406,Medium
+C000948,3,Loyal High Value,884.53,0.289,Low
+C000949,4,Inactive / Win Back,31.86,1.0,High
+C000950,1,Standard Growth,850.39,0.238,Low
+C000951,1,Standard Growth,221.12,0.491,Medium
+C000952,1,Standard Growth,133.12,0.644,Medium
+C000953,3,Loyal High Value,1600.93,0.132,Low
+C000954,2,Loyal High Value,1663.49,0.185,Low
+C000955,4,Inactive / Win Back,399.42,0.905,High
+C000956,4,Inactive / Win Back,319.95,0.87,High
+C000957,4,Inactive / Win Back,272.72,1.0,High
+C000958,4,Inactive / Win Back,127.21,0.954,High
+C000959,3,Loyal High Value,597.51,0.425,Medium
+C000960,4,Inactive / Win Back,696.64,0.967,High
+C000961,1,Standard Growth,728.25,0.483,Medium
+C000962,2,Loyal High Value,3443.78,0.091,Low
+C000963,4,Inactive / Win Back,252.67,0.938,High
+C000964,1,Standard Growth,421.45,0.708,High
+C000965,1,Standard Growth,250.6,0.752,High
+C000966,1,Standard Growth,555.34,0.583,Medium
+C000967,4,Inactive / Win Back,38.57,0.931,High
+C000968,1,Standard Growth,279.86,0.471,Medium
+C000969,1,Standard Growth,424.71,0.353,Medium
+C000970,3,Loyal High Value,1276.52,0.201,Low
+C000971,2,Loyal High Value,2237.96,0.014,Low
+C000972,4,Inactive / Win Back,743.45,0.928,High
+C000973,3,Loyal High Value,581.53,0.511,Medium
+C000974,4,Inactive / Win Back,335.15,0.998,High
+C000975,1,Standard Growth,938.94,0.317,Low
+C000976,2,Loyal High Value,4494.78,0.0,Low
+C000977,1,Standard Growth,562.9,0.5,Medium
+C000978,3,Loyal High Value,385.99,0.49,Medium
+C000979,3,Loyal High Value,1601.05,0.106,Low
+C000980,4,Inactive / Win Back,103.33,0.79,High
+C000981,2,Loyal High Value,2354.97,0.049,Low
+C000982,2,Loyal High Value,1321.44,0.273,Low
+C000983,3,Loyal High Value,456.16,0.463,Medium
+C000984,4,Inactive / Win Back,392.76,1.0,High
+C000985,3,Loyal High Value,231.99,0.505,Medium
+C000986,4,Inactive / Win Back,151.22,0.974,High
+C000987,3,Loyal High Value,401.5,0.566,Medium
+C000988,1,Standard Growth,381.63,0.459,Medium
+C000989,1,Standard Growth,587.82,0.255,Low
+C000990,0,Inactive / Win Back,272.22,0.359,Medium
+C000991,1,Standard Growth,1045.33,0.299,Low
+C000992,1,Standard Growth,217.58,0.624,Medium
+C000993,1,Standard Growth,78.06,0.607,Medium
+C000994,4,Inactive / Win Back,226.62,0.963,High
+C000995,3,Loyal High Value,369.18,0.399,Medium
+C000996,4,Inactive / Win Back,1409.17,0.671,High
+C000997,2,Loyal High Value,3186.46,0.017,Low
+C000998,0,Inactive / Win Back,416.01,0.515,Medium
+C000999,1,Standard Growth,799.53,0.621,Medium
+C001000,1,Standard Growth,241.1,0.433,Medium
+C001001,3,Loyal High Value,554.21,0.509,Medium
+C001002,3,Loyal High Value,945.24,0.53,Medium
+C001003,2,Loyal High Value,2422.5,0.0,Low
+C001004,4,Inactive / Win Back,358.3,0.927,High
+C001005,4,Inactive / Win Back,50.4,1.0,High
+C001006,1,Standard Growth,306.05,0.559,Medium
+C001007,4,Inactive / Win Back,619.21,0.977,High
+C001008,0,Inactive / Win Back,157.82,0.528,Medium
+C001009,1,Standard Growth,131.37,0.437,Medium
+C001010,3,Loyal High Value,505.71,0.384,Medium
+C001011,0,Inactive / Win Back,232.87,0.849,High
+C001012,1,Standard Growth,21.12,0.641,Medium
+C001013,1,Standard Growth,79.26,0.668,High
+C001014,1,Standard Growth,125.82,0.613,Medium
+C001015,1,Standard Growth,310.12,0.668,High
+C001016,4,Inactive / Win Back,460.46,0.904,High
+C001017,3,Loyal High Value,510.8,0.34,Low
+C001018,3,Loyal High Value,1405.11,0.073,Low
+C001019,4,Inactive / Win Back,279.11,0.796,High
+C001020,4,Inactive / Win Back,318.13,0.99,High
+C001021,1,Standard Growth,427.4,0.6,Medium
+C001022,1,Standard Growth,279.0,0.534,Medium
+C001023,4,Inactive / Win Back,506.14,0.901,High
+C001024,0,Inactive / Win Back,719.67,0.316,Low
+C001025,2,Loyal High Value,1907.26,0.084,Low
+C001026,1,Standard Growth,694.43,0.578,Medium
+C001027,3,Loyal High Value,795.56,0.216,Low
+C001028,1,Standard Growth,629.44,0.28,Low
+C001029,0,Inactive / Win Back,1325.8,0.275,Low
+C001030,1,Standard Growth,369.45,0.346,Low
+C001031,3,Loyal High Value,620.41,0.328,Low
+C001032,3,Loyal High Value,472.41,0.418,Medium
+C001033,2,Loyal High Value,1632.32,0.147,Low
+C001034,2,Loyal High Value,4766.02,0.011,Low
+C001035,2,Loyal High Value,1889.45,0.073,Low
+C001036,4,Inactive / Win Back,540.14,0.962,High
+C001037,1,Standard Growth,508.76,0.56,Medium
+C001038,3,Loyal High Value,696.15,0.202,Low
+C001039,3,Loyal High Value,621.1,0.337,Low
+C001040,1,Standard Growth,598.08,0.56,Medium
+C001041,1,Standard Growth,436.42,0.467,Medium
+C001042,3,Loyal High Value,558.35,0.291,Low
+C001043,1,Standard Growth,544.41,0.56,Medium
+C001044,1,Standard Growth,289.0,0.526,Medium
+C001045,4,Inactive / Win Back,101.98,0.982,High
+C001046,1,Standard Growth,246.26,0.599,Medium
+C001047,0,Inactive / Win Back,495.23,0.846,High
+C001048,4,Inactive / Win Back,128.04,1.0,High
+C001049,0,Inactive / Win Back,288.93,0.337,Low
+C001050,4,Inactive / Win Back,62.67,0.992,High
+C001051,2,Loyal High Value,2544.21,0.0,Low
+C001052,1,Standard Growth,737.3,0.331,Low
+C001053,3,Loyal High Value,817.3,0.281,Low
+C001054,4,Inactive / Win Back,466.42,0.76,High
+C001055,3,Loyal High Value,962.49,0.313,Low
+C001056,3,Loyal High Value,1147.41,0.282,Low
+C001057,3,Loyal High Value,845.07,0.298,Low
+C001058,1,Standard Growth,336.55,0.492,Medium
+C001059,1,Standard Growth,162.89,0.605,Medium
+C001060,1,Standard Growth,505.15,0.326,Low
+C001061,1,Standard Growth,340.16,0.61,Medium
+C001062,3,Loyal High Value,878.44,0.419,Medium
+C001063,3,Loyal High Value,869.19,0.549,Medium
+C001064,2,Loyal High Value,1808.22,0.104,Low
+C001065,3,Loyal High Value,774.58,0.415,Medium
+C001066,4,Inactive / Win Back,446.86,0.857,High
+C001067,0,Inactive / Win Back,332.78,0.846,High
+C001068,2,Loyal High Value,2966.03,0.0,Low
+C001069,4,Inactive / Win Back,587.79,0.927,High
+C001070,4,Inactive / Win Back,389.5,0.914,High
+C001071,3,Loyal High Value,481.23,0.673,High
+C001072,1,Standard Growth,360.89,0.48,Medium
+C001073,1,Standard Growth,458.1,0.381,Medium
+C001074,3,Loyal High Value,992.82,0.187,Low
+C001075,1,Standard Growth,380.89,0.402,Medium
+C001076,3,Loyal High Value,615.37,0.383,Medium
+C001077,2,Loyal High Value,3156.39,0.038,Low
+C001078,2,Loyal High Value,1597.63,0.165,Low
+C001079,1,Standard Growth,285.13,0.582,Medium
+C001080,3,Loyal High Value,724.98,0.384,Medium
+C001081,4,Inactive / Win Back,170.5,0.818,High
+C001082,0,Inactive / Win Back,50.61,0.702,High
+C001083,0,Inactive / Win Back,691.04,0.902,High
+C001084,0,Inactive / Win Back,260.98,0.669,High
+C001085,3,Loyal High Value,487.26,0.422,Medium
+C001086,4,Inactive / Win Back,187.98,1.0,High
+C001087,1,Standard Growth,75.76,0.75,High
+C001088,3,Loyal High Value,1167.44,0.118,Low
+C001089,4,Inactive / Win Back,637.82,0.807,High
+C001090,3,Loyal High Value,910.24,0.125,Low
+C001091,4,Inactive / Win Back,29.42,0.889,High
+C001092,1,Standard Growth,40.91,0.489,Medium
+C001093,2,Loyal High Value,1935.22,0.125,Low
+C001094,0,Inactive / Win Back,161.64,0.697,High
+C001095,1,Standard Growth,22.38,0.765,High
+C001096,2,Loyal High Value,1967.29,0.037,Low
+C001097,1,Standard Growth,420.05,0.431,Medium
+C001098,3,Loyal High Value,280.2,0.606,Medium
+C001099,2,Loyal High Value,1601.61,0.227,Low
+C001100,1,Standard Growth,271.16,0.5,Medium
+C001101,1,Standard Growth,472.91,0.476,Medium
+C001102,2,Loyal High Value,4653.43,0.027,Low
+C001103,4,Inactive / Win Back,128.77,0.956,High
+C001104,0,Inactive / Win Back,815.38,0.339,Low
+C001105,3,Loyal High Value,1837.14,0.096,Low
+C001106,3,Loyal High Value,72.86,0.747,High
+C001107,1,Standard Growth,212.24,0.586,Medium
+C001108,1,Standard Growth,500.45,0.623,Medium
+C001109,1,Standard Growth,571.42,0.788,High
+C001110,1,Standard Growth,159.58,0.805,High
+C001111,1,Standard Growth,569.65,0.549,Medium
+C001112,1,Standard Growth,736.37,0.207,Low
+C001113,1,Standard Growth,331.11,0.69,High
+C001114,1,Standard Growth,97.35,0.822,High
+C001115,3,Loyal High Value,483.46,0.535,Medium
+C001116,3,Loyal High Value,1049.6,0.568,Medium
+C001117,3,Loyal High Value,860.08,0.363,Medium
+C001118,4,Inactive / Win Back,382.23,1.0,High
+C001119,1,Standard Growth,113.23,0.449,Medium
+C001120,3,Loyal High Value,660.8,0.52,Medium
+C001121,1,Standard Growth,119.08,0.633,Medium
+C001122,3,Loyal High Value,205.07,0.642,Medium
+C001123,1,Standard Growth,231.14,0.437,Medium
+C001124,0,Inactive / Win Back,728.01,0.306,Low
+C001125,1,Standard Growth,502.56,0.764,High
+C001126,1,Standard Growth,457.12,0.402,Medium
+C001127,1,Standard Growth,689.95,0.183,Low
+C001128,3,Loyal High Value,205.67,0.528,Medium
+C001129,0,Inactive / Win Back,431.44,0.562,Medium
+C001130,1,Standard Growth,133.38,0.727,High
+C001131,3,Loyal High Value,625.52,0.426,Medium
+C001132,1,Standard Growth,634.24,0.359,Medium
+C001133,2,Loyal High Value,1927.53,0.105,Low
+C001134,1,Standard Growth,789.61,0.377,Medium
+C001135,4,Inactive / Win Back,100.72,0.999,High
+C001136,4,Inactive / Win Back,810.56,0.82,High
+C001137,3,Loyal High Value,740.46,0.456,Medium
+C001138,0,Inactive / Win Back,554.08,0.429,Medium
+C001139,1,Standard Growth,222.2,0.648,Medium
+C001140,0,Inactive / Win Back,796.46,0.792,High
+C001141,2,Loyal High Value,1732.53,0.157,Low
+C001142,0,Inactive / Win Back,379.59,0.926,High
+C001143,1,Standard Growth,292.36,0.821,High
+C001144,3,Loyal High Value,1359.19,0.086,Low
+C001145,1,Standard Growth,1249.01,0.453,Medium
+C001146,4,Inactive / Win Back,353.39,1.0,High
+C001147,1,Standard Growth,561.28,0.488,Medium
+C001148,4,Inactive / Win Back,274.43,0.947,High
+C001149,2,Loyal High Value,2754.16,0.086,Low
+C001150,1,Standard Growth,507.21,0.662,High
+C001151,0,Inactive / Win Back,396.09,0.465,Medium
+C001152,1,Standard Growth,214.56,0.688,High
+C001153,3,Loyal High Value,597.32,0.276,Low
+C001154,1,Standard Growth,320.99,0.4,Medium
+C001155,1,Standard Growth,655.84,0.355,Medium
+C001156,1,Standard Growth,315.8,0.56,Medium
+C001157,3,Loyal High Value,1505.26,0.0,Low
+C001158,3,Loyal High Value,386.14,0.399,Medium
+C001159,3,Loyal High Value,1475.38,0.074,Low
+C001160,2,Loyal High Value,1093.88,0.188,Low
+C001161,4,Inactive / Win Back,479.39,0.867,High
+C001162,4,Inactive / Win Back,40.34,0.989,High
+C001163,2,Loyal High Value,1518.19,0.105,Low
+C001164,3,Loyal High Value,434.57,0.55,Medium
+C001165,0,Inactive / Win Back,214.35,0.824,High
+C001166,1,Standard Growth,335.34,0.349,Low
+C001167,4,Inactive / Win Back,164.68,1.0,High
+C001168,1,Standard Growth,383.24,0.404,Medium
+C001169,1,Standard Growth,467.47,0.402,Medium
+C001170,3,Loyal High Value,838.62,0.152,Low
+C001171,3,Loyal High Value,745.84,0.326,Low
+C001172,2,Loyal High Value,4372.36,0.0,Low
+C001173,1,Standard Growth,331.49,0.597,Medium
+C001174,3,Loyal High Value,574.16,0.613,Medium
+C001175,1,Standard Growth,183.81,0.629,Medium
+C001176,4,Inactive / Win Back,370.38,0.967,High
+C001177,2,Loyal High Value,2486.88,0.001,Low
+C001178,3,Loyal High Value,811.82,0.208,Low
+C001179,3,Loyal High Value,707.59,0.296,Low
+C001180,2,Loyal High Value,3985.14,0.028,Low
+C001181,4,Inactive / Win Back,48.67,1.0,High
+C001182,3,Loyal High Value,1160.69,0.369,Medium
+C001183,1,Standard Growth,269.8,0.784,High
+C001184,2,Loyal High Value,2085.01,0.0,Low
+C001185,1,Standard Growth,579.94,0.283,Low
+C001186,1,Standard Growth,285.6,0.622,Medium
+C001187,3,Loyal High Value,892.19,0.215,Low
+C001188,3,Loyal High Value,842.12,0.291,Low
+C001189,1,Standard Growth,70.18,0.534,Medium
+C001190,4,Inactive / Win Back,310.9,0.813,High
+C001191,4,Inactive / Win Back,385.43,0.829,High
+C001192,0,Inactive / Win Back,263.45,0.705,High
+C001193,4,Inactive / Win Back,465.14,1.0,High
+C001194,0,Inactive / Win Back,133.77,0.681,High
+C001195,4,Inactive / Win Back,395.75,0.783,High
+C001196,1,Standard Growth,400.1,0.703,High
+C001197,4,Inactive / Win Back,379.97,0.768,High
+C001198,1,Standard Growth,45.72,0.611,Medium
+C001199,1,Standard Growth,1082.3,0.608,Medium
+C001200,4,Inactive / Win Back,377.86,0.955,High

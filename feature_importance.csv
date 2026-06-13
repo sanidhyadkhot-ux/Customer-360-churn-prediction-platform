@@ -1,0 +1,9 @@
+feature,importance
+total_orders,0.7429244213049945
+days_since_last_order,0.7113185638290122
+clv_proxy,0.7095763612275023
+days_since_last_session,0.250410714388716
+support_tickets,0.09507444398863193
+negative_tickets,0.0694665374220176
+email_opt_in,0.03645548709404309
+loyalty_member,0.030169003697137736

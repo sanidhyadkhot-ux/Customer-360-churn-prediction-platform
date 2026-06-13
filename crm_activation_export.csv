@@ -1,0 +1,1201 @@
+customer_id,state,acquisition_channel,initial_segment,kmeans_segment_name,churn_probability,churn_risk_band,clv_proxy,email_opt_in,loyalty_member,recommended_action,campaign_name,channel_recommendation,offer_type,priority
+C000001,NSW,Paid Search,Discount Seeker,Inactive / Win Back,0.473,Medium,430.65,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000002,VIC,Referral,At Risk,Standard Growth,0.493,Medium,446.74,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000003,QLD,Paid Search,Discount Seeker,Standard Growth,0.277,Low,1050.21,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000004,VIC,Email,New,Standard Growth,0.784,High,91.65,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000005,VIC,Paid Search,Growth,Loyal High Value,0.036,Low,1358.0,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000006,NSW,Referral,New,Standard Growth,0.355,Medium,510.02,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000007,WA,Paid Search,New,Inactive / Win Back,1.0,High,111.38,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000008,VIC,Email,Discount Seeker,Standard Growth,0.301,Low,539.75,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000009,VIC,Organic,At Risk,Standard Growth,0.407,Medium,705.77,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000010,NSW,Referral,High Value,Loyal High Value,0.26,Low,917.86,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000011,NSW,Organic,High Value,Loyal High Value,0.07,Low,2898.61,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000012,VIC,Organic,New,Standard Growth,0.461,Medium,556.96,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000013,VIC,Organic,New,Standard Growth,0.624,Medium,388.48,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000014,VIC,Social,High Value,Loyal High Value,0.165,Low,1685.19,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000015,VIC,Direct,Growth,Loyal High Value,0.166,Low,1003.34,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000016,VIC,Social,High Value,Loyal High Value,0.0,Low,2021.39,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000017,QLD,Direct,Growth,Inactive / Win Back,0.394,Medium,958.28,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000018,WA,Organic,New,Standard Growth,0.512,Medium,328.58,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000019,QLD,Referral,Discount Seeker,Standard Growth,0.354,Medium,538.25,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000020,SA,Direct,Growth,Loyal High Value,0.681,High,554.51,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000021,NSW,Email,Growth,Standard Growth,0.689,High,558.47,0,0,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000022,NSW,Email,High Value,Loyal High Value,0.124,Low,1570.31,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000023,NSW,Paid Search,Growth,Standard Growth,0.272,Low,770.3,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000024,QLD,Direct,New,Inactive / Win Back,0.986,High,630.24,0,1,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000025,SA,Referral,At Risk,Standard Growth,0.762,High,369.54,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000026,NSW,Social,At Risk,Standard Growth,0.56,Medium,401.44,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000027,SA,Organic,High Value,Loyal High Value,0.041,Low,3189.2,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000028,NSW,Paid Search,At Risk,Inactive / Win Back,0.869,High,191.13,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000029,SA,Email,New,Inactive / Win Back,0.865,High,86.23,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000030,NSW,Social,New,Standard Growth,0.465,Medium,242.17,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000031,NSW,Social,Discount Seeker,Standard Growth,0.473,Medium,378.48,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000032,VIC,Organic,Growth,Loyal High Value,0.21,Low,971.08,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000033,NSW,Direct,Growth,Standard Growth,0.497,Medium,573.4,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000034,NSW,Email,High Value,Loyal High Value,0.075,Low,2718.43,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000035,NSW,Referral,Growth,Loyal High Value,0.206,Low,1435.97,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000036,QLD,Social,Growth,Standard Growth,0.625,Medium,592.22,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000037,VIC,Organic,Discount Seeker,Inactive / Win Back,0.92,High,361.44,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000038,NSW,Referral,New,Inactive / Win Back,0.281,Low,706.08,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000039,VIC,Direct,Discount Seeker,Standard Growth,0.618,Medium,68.42,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000040,QLD,Email,High Value,Loyal High Value,0.0,Low,2346.83,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000041,NSW,Direct,At Risk,Standard Growth,0.608,Medium,662.78,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000042,VIC,Social,At Risk,Standard Growth,0.801,High,178.72,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000043,NSW,Referral,New,Standard Growth,0.587,Medium,302.65,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000044,NSW,Referral,At Risk,Standard Growth,0.761,High,213.13,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000045,QLD,Referral,Discount Seeker,Standard Growth,0.521,Medium,269.28,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000046,NSW,Social,At Risk,Standard Growth,0.697,High,299.11,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000047,VIC,Social,High Value,Loyal High Value,0.077,Low,2471.93,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000048,QLD,Direct,Growth,Loyal High Value,0.54,Medium,849.65,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000049,NSW,Paid Search,Growth,Loyal High Value,0.417,Medium,358.32,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000050,VIC,Direct,Growth,Inactive / Win Back,1.0,High,682.7,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000051,NSW,Email,High Value,Inactive / Win Back,0.522,Medium,611.9,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000052,SA,Organic,Discount Seeker,Standard Growth,0.529,Medium,164.14,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000053,VIC,Referral,New,Inactive / Win Back,1.0,High,77.67,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000054,QLD,Paid Search,Discount Seeker,Standard Growth,0.274,Low,551.74,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000055,VIC,Organic,High Value,Loyal High Value,0.267,Low,1788.33,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000056,NSW,Paid Search,New,Standard Growth,0.643,Medium,38.24,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000057,QLD,Direct,Discount Seeker,Standard Growth,0.674,High,510.85,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000058,SA,Social,Growth,Standard Growth,0.599,Medium,374.06,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000059,VIC,Referral,New,Standard Growth,0.336,Low,455.49,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000060,WA,Direct,Growth,Standard Growth,0.492,Medium,210.88,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000061,WA,Organic,Growth,Inactive / Win Back,0.853,High,615.26,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000062,NSW,Organic,At Risk,Standard Growth,0.464,Medium,424.88,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000063,NSW,Organic,Growth,Standard Growth,0.303,Low,485.58,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000064,VIC,Organic,Discount Seeker,Standard Growth,0.701,High,376.0,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000065,VIC,Organic,At Risk,Standard Growth,0.555,Medium,502.76,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000066,WA,Paid Search,New,Inactive / Win Back,0.858,High,232.03,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000067,SA,Direct,High Value,Loyal High Value,0.122,Low,1386.32,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000068,NSW,Referral,High Value,Standard Growth,0.497,Medium,755.69,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000069,NSW,Social,High Value,Loyal High Value,0.045,Low,2209.49,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000070,QLD,Social,Discount Seeker,Standard Growth,0.673,High,419.76,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000071,NSW,Direct,Discount Seeker,Loyal High Value,0.388,Medium,516.0,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000072,WA,Direct,High Value,Loyal High Value,0.0,Low,3808.87,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000073,VIC,Social,At Risk,Standard Growth,0.669,High,246.08,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000074,QLD,Social,Discount Seeker,Inactive / Win Back,0.939,High,462.5,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000075,NSW,Paid Search,Growth,Loyal High Value,0.143,Low,967.09,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000076,VIC,Email,Discount Seeker,Standard Growth,0.575,Medium,441.79,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000077,VIC,Referral,New,Standard Growth,0.603,Medium,52.56,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000078,VIC,Organic,High Value,Loyal High Value,0.357,Medium,1216.6,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000079,NSW,Email,Growth,Loyal High Value,0.159,Low,1244.71,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000080,QLD,Direct,New,Standard Growth,0.436,Medium,335.02,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000081,WA,Social,Discount Seeker,Standard Growth,0.628,Medium,480.97,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000082,NSW,Email,Discount Seeker,Inactive / Win Back,0.889,High,454.52,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000083,NSW,Referral,Growth,Inactive / Win Back,0.34,Low,962.36,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000084,NSW,Direct,High Value,Loyal High Value,0.0,Low,2536.87,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000085,QLD,Organic,Growth,Loyal High Value,0.202,Low,1261.83,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000086,VIC,Organic,Discount Seeker,Standard Growth,0.377,Medium,383.68,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000087,VIC,Referral,Growth,Loyal High Value,0.353,Medium,1311.19,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000088,NSW,Referral,High Value,Loyal High Value,0.0,Low,3316.67,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000089,VIC,Social,At Risk,Inactive / Win Back,1.0,High,401.81,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000090,VIC,Organic,At Risk,Inactive / Win Back,0.713,High,325.16,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000091,VIC,Direct,New,Inactive / Win Back,0.805,High,279.48,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000092,ACT,Email,At Risk,Standard Growth,0.83,High,369.29,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000093,NSW,Direct,Growth,Loyal High Value,0.482,Medium,683.28,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000094,QLD,Paid Search,At Risk,Standard Growth,0.454,Medium,321.42,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000095,VIC,Paid Search,Growth,Standard Growth,0.51,Medium,130.61,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000096,VIC,Referral,At Risk,Standard Growth,0.495,Medium,560.03,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000097,QLD,Social,At Risk,Inactive / Win Back,0.845,High,190.76,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000098,QLD,Paid Search,New,Standard Growth,0.457,Medium,200.55,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000099,ACT,Organic,At Risk,Inactive / Win Back,0.972,High,91.48,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000100,NSW,Direct,Discount Seeker,Loyal High Value,0.17,Low,990.32,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000101,NSW,Direct,Growth,Loyal High Value,0.431,Medium,679.55,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000102,QLD,Referral,Growth,Loyal High Value,0.335,Low,847.77,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000103,VIC,Email,Discount Seeker,Standard Growth,0.754,High,270.33,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000104,NSW,Referral,High Value,Loyal High Value,0.679,High,1206.97,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000105,NSW,Email,Discount Seeker,Loyal High Value,0.403,Medium,1028.66,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000106,NSW,Referral,At Risk,Standard Growth,0.645,Medium,276.96,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000107,SA,Referral,Growth,Loyal High Value,0.292,Low,801.23,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000108,NSW,Referral,New,Standard Growth,0.687,High,779.45,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000109,NSW,Email,At Risk,Inactive / Win Back,0.843,High,257.55,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000110,NSW,Email,At Risk,Standard Growth,0.733,High,452.89,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000111,NSW,Referral,At Risk,Standard Growth,0.715,High,229.4,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000112,NSW,Paid Search,Discount Seeker,Standard Growth,0.338,Low,1085.11,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000113,VIC,Social,At Risk,Inactive / Win Back,0.897,High,287.5,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000114,NSW,Social,New,Standard Growth,0.381,Medium,520.6,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000115,QLD,Social,Growth,Loyal High Value,0.414,Medium,513.88,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000116,NSW,Email,Discount Seeker,Standard Growth,0.387,Medium,231.68,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000117,VIC,Email,New,Inactive / Win Back,1.0,High,93.21,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000118,WA,Paid Search,Growth,Loyal High Value,0.341,Low,737.19,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000119,QLD,Social,New,Inactive / Win Back,0.985,High,164.4,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000120,VIC,Social,New,Inactive / Win Back,0.884,High,234.96,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000121,NSW,Referral,Growth,Loyal High Value,0.165,Low,1555.43,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000122,NSW,Email,Discount Seeker,Inactive / Win Back,0.875,High,132.69,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000123,QLD,Social,New,Standard Growth,0.804,High,97.59,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000124,ACT,Direct,Discount Seeker,Inactive / Win Back,1.0,High,327.75,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000125,QLD,Paid Search,High Value,Loyal High Value,0.069,Low,2701.2,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000126,VIC,Direct,High Value,Loyal High Value,0.0,Low,5101.78,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000127,QLD,Direct,Growth,Loyal High Value,0.476,Medium,631.15,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000128,VIC,Paid Search,At Risk,Standard Growth,0.774,High,315.53,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000129,NSW,Direct,Growth,Loyal High Value,0.536,Medium,624.75,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000130,VIC,Social,Discount Seeker,Standard Growth,0.746,High,575.03,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000131,SA,Email,Growth,Standard Growth,0.576,Medium,565.22,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000132,NSW,Paid Search,Growth,Loyal High Value,0.226,Low,664.41,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000133,QLD,Referral,At Risk,Inactive / Win Back,0.552,Medium,341.24,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000134,NSW,Direct,New,Standard Growth,0.353,Medium,689.42,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000135,VIC,Paid Search,High Value,Loyal High Value,0.189,Low,1193.98,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000136,NSW,Organic,Growth,Loyal High Value,0.32,Low,741.48,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000137,VIC,Organic,High Value,Loyal High Value,0.092,Low,1919.83,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000138,QLD,Email,Discount Seeker,Standard Growth,0.298,Low,663.61,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000139,NSW,Social,New,Standard Growth,0.512,Medium,55.02,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000140,QLD,Email,High Value,Inactive / Win Back,0.276,Low,774.87,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000141,QLD,Email,Growth,Loyal High Value,0.405,Medium,610.57,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000142,SA,Email,Growth,Loyal High Value,0.361,Medium,913.41,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000143,NSW,Email,At Risk,Inactive / Win Back,1.0,High,323.92,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000144,VIC,Referral,At Risk,Standard Growth,0.569,Medium,319.2,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000145,NSW,Referral,High Value,Loyal High Value,0.311,Low,915.6,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000146,ACT,Paid Search,New,Inactive / Win Back,0.816,High,205.68,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000147,SA,Organic,Growth,Loyal High Value,0.264,Low,816.8,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000148,VIC,Email,Growth,Standard Growth,0.588,Medium,259.15,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000149,WA,Paid Search,New,Inactive / Win Back,0.979,High,261.52,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000150,VIC,Organic,At Risk,Standard Growth,0.758,High,438.2,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000151,VIC,Direct,At Risk,Standard Growth,0.694,High,266.78,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000152,NSW,Social,Discount Seeker,Standard Growth,0.381,Medium,312.81,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000153,QLD,Referral,Growth,Inactive / Win Back,1.0,High,73.12,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000154,NSW,Direct,New,Inactive / Win Back,0.99,High,228.34,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000155,WA,Organic,Growth,Standard Growth,0.602,Medium,489.79,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000156,QLD,Direct,Discount Seeker,Inactive / Win Back,0.85,High,150.06,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000157,QLD,Social,Growth,Loyal High Value,0.308,Low,1287.08,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000158,NSW,Organic,New,Standard Growth,0.836,High,137.63,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000159,NSW,Direct,Growth,Loyal High Value,0.282,Low,1084.01,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000160,NSW,Referral,Growth,Standard Growth,0.443,Medium,417.64,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000161,NSW,Referral,At Risk,Standard Growth,0.707,High,23.13,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000162,NSW,Paid Search,High Value,Loyal High Value,0.029,Low,4620.3,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000163,SA,Direct,Discount Seeker,Inactive / Win Back,0.981,High,58.84,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000164,VIC,Email,Growth,Loyal High Value,0.254,Low,1167.9,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000165,NSW,Direct,High Value,Loyal High Value,0.072,Low,2248.34,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000166,VIC,Organic,High Value,Loyal High Value,0.0,Low,3947.26,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000167,VIC,Organic,Growth,Loyal High Value,0.198,Low,1167.93,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000168,VIC,Direct,At Risk,Standard Growth,0.479,Medium,86.87,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000169,VIC,Social,Growth,Inactive / Win Back,1.0,High,117.84,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000170,SA,Referral,At Risk,Standard Growth,0.872,High,290.77,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000171,VIC,Organic,Discount Seeker,Standard Growth,0.339,Low,379.07,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000172,ACT,Referral,Growth,Loyal High Value,0.362,Medium,1237.19,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000173,WA,Organic,Discount Seeker,Standard Growth,0.461,Medium,731.05,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000174,NSW,Paid Search,Discount Seeker,Inactive / Win Back,0.925,High,403.47,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000175,SA,Email,New,Inactive / Win Back,1.0,High,242.95,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000176,NSW,Organic,Growth,Loyal High Value,0.522,Medium,458.46,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000177,WA,Referral,Growth,Loyal High Value,0.815,High,536.56,0,1,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000178,VIC,Paid Search,At Risk,Standard Growth,0.285,Low,627.08,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000179,WA,Organic,At Risk,Inactive / Win Back,0.948,High,104.1,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000180,WA,Social,At Risk,Standard Growth,0.469,Medium,288.18,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000181,QLD,Email,Growth,Loyal High Value,0.342,Low,1203.17,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000182,QLD,Organic,New,Standard Growth,0.507,Medium,142.32,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000183,NSW,Paid Search,Discount Seeker,Standard Growth,0.817,High,359.03,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000184,NSW,Social,Discount Seeker,Inactive / Win Back,0.727,High,590.03,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000185,VIC,Direct,Growth,Loyal High Value,0.469,Medium,298.62,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000186,NSW,Paid Search,Discount Seeker,Standard Growth,0.418,Medium,443.54,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000187,QLD,Paid Search,Growth,Loyal High Value,0.376,Medium,394.05,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000188,NSW,Social,Growth,Standard Growth,0.286,Low,672.34,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000189,ACT,Paid Search,At Risk,Inactive / Win Back,0.727,High,262.27,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000190,QLD,Social,Growth,Inactive / Win Back,0.846,High,267.69,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000191,WA,Organic,High Value,Loyal High Value,0.185,Low,1540.2,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000192,NSW,Social,High Value,Loyal High Value,0.068,Low,2263.82,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000193,WA,Social,At Risk,Inactive / Win Back,0.322,Low,352.75,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000194,SA,Email,Discount Seeker,Standard Growth,0.446,Medium,713.17,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000195,VIC,Social,Growth,Loyal High Value,0.434,Medium,364.95,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000196,VIC,Social,New,Standard Growth,0.514,Medium,264.18,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000197,QLD,Direct,At Risk,Standard Growth,0.289,Low,633.1,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000198,NSW,Organic,Growth,Loyal High Value,0.454,Medium,655.92,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000199,VIC,Email,New,Standard Growth,0.396,Medium,576.33,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000200,VIC,Direct,New,Inactive / Win Back,1.0,High,43.96,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000201,NSW,Referral,New,Standard Growth,0.384,Medium,496.76,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000202,NSW,Organic,High Value,Loyal High Value,0.183,Low,1815.88,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000203,NSW,Organic,At Risk,Standard Growth,0.508,Medium,423.31,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000204,NSW,Referral,Discount Seeker,Standard Growth,0.198,Low,743.65,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000205,NSW,Social,Growth,Loyal High Value,0.564,Medium,718.58,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000206,SA,Direct,Growth,Loyal High Value,0.549,Medium,424.32,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000207,VIC,Paid Search,High Value,Loyal High Value,0.075,Low,2416.18,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000208,SA,Email,High Value,Loyal High Value,0.026,Low,1757.07,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000209,VIC,Paid Search,New,Inactive / Win Back,0.887,High,19.82,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000210,NSW,Referral,High Value,Loyal High Value,0.0,Low,4215.85,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000211,VIC,Organic,Growth,Standard Growth,0.857,High,209.91,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000212,VIC,Organic,Discount Seeker,Standard Growth,0.735,High,179.58,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000213,NSW,Email,High Value,Loyal High Value,0.275,Low,1363.12,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000214,QLD,Organic,At Risk,Inactive / Win Back,0.882,High,452.26,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000215,NSW,Organic,Growth,Inactive / Win Back,0.604,Medium,163.59,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000216,VIC,Email,Growth,Loyal High Value,0.366,Medium,618.61,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000217,QLD,Direct,Growth,Loyal High Value,0.467,Medium,432.18,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000218,NSW,Direct,Growth,Inactive / Win Back,0.432,Medium,328.51,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000219,NSW,Email,High Value,Loyal High Value,0.148,Low,1762.94,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000220,QLD,Referral,New,Standard Growth,0.463,Medium,254.9,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000221,VIC,Organic,At Risk,Inactive / Win Back,0.429,Medium,690.88,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000222,NSW,Organic,Growth,Loyal High Value,0.498,Medium,328.19,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000223,ACT,Referral,New,Standard Growth,0.835,High,120.11,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000224,NSW,Direct,New,Inactive / Win Back,0.824,High,103.38,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000225,QLD,Social,At Risk,Standard Growth,0.338,Low,672.22,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000226,ACT,Social,Growth,Loyal High Value,0.36,Medium,496.13,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000227,NSW,Social,Growth,Loyal High Value,0.314,Low,899.22,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000228,NSW,Direct,Growth,Loyal High Value,0.271,Low,543.61,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000229,NSW,Direct,New,Inactive / Win Back,0.855,High,389.51,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000230,NSW,Referral,New,Inactive / Win Back,0.558,Medium,289.45,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000231,NSW,Organic,Growth,Standard Growth,0.609,Medium,554.67,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000232,QLD,Referral,Growth,Loyal High Value,0.617,Medium,551.89,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000233,NSW,Referral,At Risk,Standard Growth,0.286,Low,1196.74,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000234,VIC,Direct,New,Standard Growth,0.657,High,174.0,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000235,ACT,Social,At Risk,Inactive / Win Back,0.865,High,338.58,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000236,WA,Paid Search,New,Standard Growth,0.452,Medium,709.63,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000237,VIC,Organic,Growth,Inactive / Win Back,0.68,High,743.18,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000238,NSW,Direct,Discount Seeker,Standard Growth,0.478,Medium,341.96,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000239,VIC,Social,New,Inactive / Win Back,0.771,High,176.36,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000240,VIC,Paid Search,High Value,Loyal High Value,0.273,Low,745.93,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000241,VIC,Paid Search,Discount Seeker,Inactive / Win Back,0.236,Low,917.14,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000242,NSW,Direct,New,Inactive / Win Back,0.452,Medium,1462.27,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000243,WA,Email,Growth,Loyal High Value,0.25,Low,826.44,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000244,VIC,Organic,New,Standard Growth,0.693,High,24.17,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000245,NSW,Paid Search,Discount Seeker,Standard Growth,0.371,Medium,388.27,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000246,NSW,Direct,At Risk,Standard Growth,0.824,High,242.5,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000247,VIC,Direct,High Value,Loyal High Value,0.018,Low,3132.83,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000248,WA,Social,Growth,Standard Growth,0.396,Medium,438.28,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000249,QLD,Email,Discount Seeker,Standard Growth,0.841,High,380.34,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000250,QLD,Organic,Growth,Loyal High Value,0.157,Low,958.88,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000251,NSW,Referral,New,Standard Growth,0.51,Medium,84.37,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000252,VIC,Social,New,Standard Growth,0.425,Medium,441.02,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000253,VIC,Paid Search,High Value,Loyal High Value,0.001,Low,3603.49,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000254,NSW,Paid Search,Discount Seeker,Inactive / Win Back,0.835,High,100.72,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000255,NSW,Social,Discount Seeker,Loyal High Value,0.296,Low,708.24,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000256,QLD,Direct,Growth,Loyal High Value,0.275,Low,698.71,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000257,NSW,Paid Search,At Risk,Inactive / Win Back,0.701,High,277.96,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000258,VIC,Email,At Risk,Inactive / Win Back,0.947,High,206.51,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000259,NSW,Organic,New,Inactive / Win Back,0.841,High,281.92,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000260,NSW,Email,New,Inactive / Win Back,1.0,High,351.39,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000261,NSW,Paid Search,Discount Seeker,Standard Growth,0.69,High,361.11,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000262,ACT,Referral,At Risk,Standard Growth,0.489,Medium,233.38,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000263,QLD,Organic,New,Standard Growth,0.644,Medium,468.64,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000264,SA,Organic,New,Inactive / Win Back,1.0,High,46.47,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000265,VIC,Social,At Risk,Inactive / Win Back,0.39,Medium,961.38,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000266,NSW,Social,Growth,Inactive / Win Back,0.621,Medium,377.59,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000267,VIC,Referral,New,Standard Growth,0.447,Medium,145.89,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000268,VIC,Direct,Growth,Loyal High Value,0.199,Low,993.02,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000269,WA,Organic,Growth,Loyal High Value,0.278,Low,1063.1,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000270,NSW,Referral,Growth,Loyal High Value,0.061,Low,2042.34,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000271,VIC,Social,At Risk,Inactive / Win Back,0.928,High,196.04,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000272,NSW,Social,At Risk,Standard Growth,0.781,High,146.38,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000273,NSW,Organic,New,Inactive / Win Back,0.881,High,141.89,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000274,QLD,Email,New,Standard Growth,0.594,Medium,173.11,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000275,VIC,Paid Search,Discount Seeker,Standard Growth,0.246,Low,785.9,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000276,NSW,Social,At Risk,Standard Growth,0.351,Medium,694.07,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000277,VIC,Direct,Discount Seeker,Standard Growth,0.308,Low,483.74,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000278,VIC,Direct,Growth,Standard Growth,0.317,Low,956.39,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000279,QLD,Social,Growth,Loyal High Value,0.3,Low,887.33,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000280,SA,Email,New,Standard Growth,0.685,High,289.1,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000281,SA,Email,New,Standard Growth,0.748,High,65.54,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000282,QLD,Referral,Growth,Loyal High Value,0.555,Medium,481.89,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000283,NSW,Direct,High Value,Loyal High Value,0.116,Low,1688.5,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000284,QLD,Referral,At Risk,Inactive / Win Back,0.567,Medium,493.25,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000285,VIC,Direct,High Value,Loyal High Value,0.025,Low,3560.08,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000286,NSW,Paid Search,New,Standard Growth,0.607,Medium,581.61,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000287,WA,Paid Search,At Risk,Standard Growth,0.496,Medium,432.65,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000288,NSW,Organic,Growth,Loyal High Value,0.375,Medium,327.7,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000289,SA,Referral,Growth,Inactive / Win Back,0.868,High,66.46,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000290,VIC,Social,New,Standard Growth,0.685,High,80.77,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000291,QLD,Referral,New,Inactive / Win Back,0.595,Medium,200.33,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000292,QLD,Social,Discount Seeker,Standard Growth,0.657,High,190.57,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000293,SA,Email,At Risk,Standard Growth,0.539,Medium,510.48,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000294,QLD,Referral,High Value,Loyal High Value,0.108,Low,2473.86,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000295,VIC,Email,Discount Seeker,Standard Growth,0.717,High,262.89,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000296,NSW,Paid Search,New,Standard Growth,0.754,High,481.8,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000297,VIC,Paid Search,At Risk,Inactive / Win Back,1.0,High,51.4,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000298,NSW,Organic,Growth,Loyal High Value,0.621,Medium,568.84,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000299,QLD,Referral,New,Standard Growth,0.706,High,280.84,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000300,VIC,Email,Discount Seeker,Standard Growth,0.51,Medium,940.04,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000301,QLD,Social,Growth,Loyal High Value,0.512,Medium,336.01,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000302,NSW,Paid Search,High Value,Loyal High Value,0.107,Low,1570.9,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000303,NSW,Paid Search,At Risk,Standard Growth,0.496,Medium,485.23,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000304,QLD,Social,High Value,Loyal High Value,0.621,Medium,1447.32,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000305,NSW,Email,Growth,Loyal High Value,0.166,Low,1442.56,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000306,NSW,Email,Growth,Loyal High Value,0.285,Low,696.19,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000307,NSW,Referral,At Risk,Loyal High Value,0.461,Medium,381.48,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000308,SA,Referral,New,Standard Growth,0.336,Low,713.64,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000309,QLD,Direct,New,Inactive / Win Back,0.921,High,106.91,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000310,NSW,Direct,Growth,Loyal High Value,0.319,Low,699.85,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000311,NSW,Organic,Discount Seeker,Loyal High Value,0.419,Medium,1084.54,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000312,NSW,Paid Search,Discount Seeker,Inactive / Win Back,0.894,High,281.79,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000313,QLD,Referral,At Risk,Standard Growth,0.537,Medium,249.45,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000314,QLD,Email,At Risk,Standard Growth,0.385,Medium,603.82,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000315,NSW,Social,High Value,Loyal High Value,0.01,Low,2223.02,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000316,NSW,Email,New,Inactive / Win Back,0.542,Medium,257.61,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000317,NSW,Paid Search,High Value,Loyal High Value,0.086,Low,3171.1,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000318,QLD,Direct,Discount Seeker,Loyal High Value,0.261,Low,1278.0,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000319,QLD,Email,Growth,Loyal High Value,0.365,Medium,609.46,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000320,NSW,Organic,Growth,Loyal High Value,0.27,Low,606.61,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000321,NSW,Paid Search,Growth,Inactive / Win Back,0.915,High,80.98,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000322,NSW,Direct,Discount Seeker,Standard Growth,0.418,Medium,572.88,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000323,SA,Social,Growth,Loyal High Value,0.363,Medium,877.56,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000324,NSW,Direct,New,Standard Growth,0.468,Medium,209.76,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000325,QLD,Organic,Growth,Loyal High Value,0.14,Low,1400.13,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000326,VIC,Paid Search,High Value,Loyal High Value,0.025,Low,3201.15,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000327,VIC,Social,New,Inactive / Win Back,0.995,High,441.49,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000328,NSW,Organic,Growth,Standard Growth,0.536,Medium,209.45,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000329,NSW,Direct,Growth,Loyal High Value,0.46,Medium,381.83,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000330,VIC,Organic,New,Standard Growth,0.723,High,303.05,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000331,QLD,Paid Search,Growth,Loyal High Value,0.289,Low,498.61,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000332,QLD,Referral,High Value,Loyal High Value,0.137,Low,1457.58,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000333,VIC,Organic,Growth,Loyal High Value,0.3,Low,655.4,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000334,NSW,Organic,At Risk,Standard Growth,0.5,Medium,542.15,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000335,SA,Direct,New,Inactive / Win Back,0.875,High,296.85,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000336,QLD,Direct,New,Standard Growth,0.664,High,79.36,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000337,NSW,Social,Discount Seeker,Standard Growth,0.649,Medium,232.19,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000338,ACT,Direct,Growth,Standard Growth,0.578,Medium,275.64,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000339,VIC,Email,Growth,Loyal High Value,0.359,Medium,287.74,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000340,VIC,Paid Search,New,Standard Growth,0.746,High,251.63,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000341,QLD,Paid Search,High Value,Loyal High Value,0.027,Low,2307.48,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000342,WA,Referral,Growth,Loyal High Value,0.396,Medium,1125.0,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000343,QLD,Referral,Growth,Inactive / Win Back,0.764,High,221.1,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000344,NSW,Paid Search,Growth,Inactive / Win Back,0.94,High,180.53,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000345,NSW,Referral,At Risk,Loyal High Value,0.688,High,590.16,0,0,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000346,SA,Social,High Value,Loyal High Value,0.001,Low,3295.39,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000347,NSW,Direct,Discount Seeker,Inactive / Win Back,0.92,High,272.41,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000348,NSW,Paid Search,Growth,Loyal High Value,0.208,Low,992.39,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000349,VIC,Referral,At Risk,Standard Growth,0.445,Medium,604.34,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000350,VIC,Paid Search,High Value,Loyal High Value,0.002,Low,2608.34,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000351,VIC,Email,Growth,Inactive / Win Back,0.719,High,148.42,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000352,SA,Organic,New,Inactive / Win Back,0.598,Medium,89.24,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000353,NSW,Direct,New,Inactive / Win Back,0.737,High,82.03,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000354,NSW,Paid Search,Growth,Standard Growth,0.46,Medium,207.05,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000355,NSW,Organic,Growth,Standard Growth,0.465,Medium,622.98,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000356,WA,Referral,Growth,Inactive / Win Back,0.413,Medium,615.46,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000357,QLD,Organic,Growth,Inactive / Win Back,0.986,High,441.3,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000358,NSW,Direct,Growth,Loyal High Value,0.236,Low,979.31,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000359,WA,Paid Search,Discount Seeker,Loyal High Value,0.247,Low,903.18,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000360,WA,Email,Growth,Standard Growth,0.654,High,392.8,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000361,WA,Referral,Growth,Loyal High Value,0.426,Medium,284.0,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000362,SA,Paid Search,New,Inactive / Win Back,0.999,High,48.74,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000363,NSW,Direct,At Risk,Inactive / Win Back,0.962,High,717.82,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000364,QLD,Referral,Discount Seeker,Standard Growth,0.49,Medium,387.35,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000365,VIC,Social,High Value,Loyal High Value,0.162,Low,3023.44,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000366,WA,Organic,High Value,Inactive / Win Back,0.116,Low,1554.31,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000367,QLD,Direct,At Risk,Inactive / Win Back,0.806,High,704.85,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000368,QLD,Social,Growth,Loyal High Value,0.301,Low,784.13,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000369,QLD,Paid Search,High Value,Loyal High Value,0.0,Low,4317.42,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000370,NSW,Email,Discount Seeker,Standard Growth,0.431,Medium,350.9,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000371,VIC,Referral,Discount Seeker,Loyal High Value,0.441,Medium,611.6,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000372,ACT,Organic,New,Standard Growth,0.257,Low,738.82,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000373,SA,Referral,Growth,Standard Growth,0.653,High,578.76,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000374,NSW,Paid Search,High Value,Loyal High Value,0.105,Low,2275.38,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000375,NSW,Referral,At Risk,Standard Growth,0.761,High,818.8,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000376,NSW,Organic,Growth,Loyal High Value,0.332,Low,852.81,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000377,QLD,Paid Search,New,Inactive / Win Back,0.875,High,179.68,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000378,WA,Referral,New,Standard Growth,0.415,Medium,684.17,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000379,NSW,Email,Discount Seeker,Inactive / Win Back,1.0,High,242.79,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000380,VIC,Direct,Growth,Loyal High Value,0.49,Medium,662.71,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000381,WA,Paid Search,Growth,Standard Growth,0.272,Low,840.86,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000382,QLD,Direct,Discount Seeker,Standard Growth,0.495,Medium,351.48,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000383,VIC,Paid Search,At Risk,Standard Growth,0.527,Medium,543.4,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000384,VIC,Email,At Risk,Inactive / Win Back,0.545,Medium,561.9,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000385,VIC,Direct,High Value,Loyal High Value,0.163,Low,2088.35,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000386,NSW,Social,High Value,Loyal High Value,0.097,Low,1703.31,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000387,VIC,Organic,At Risk,Standard Growth,0.484,Medium,601.7,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000388,QLD,Social,New,Standard Growth,0.536,Medium,570.85,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000389,WA,Referral,At Risk,Inactive / Win Back,0.943,High,656.29,0,1,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000390,QLD,Email,Growth,Loyal High Value,0.488,Medium,77.6,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000391,QLD,Social,Discount Seeker,Loyal High Value,0.121,Low,1492.19,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000392,NSW,Paid Search,New,Standard Growth,0.579,Medium,159.28,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000393,VIC,Referral,New,Inactive / Win Back,0.862,High,440.92,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000394,NSW,Referral,Growth,Loyal High Value,0.195,Low,906.12,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000395,NSW,Social,High Value,Loyal High Value,0.109,Low,4486.42,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000396,QLD,Social,Discount Seeker,Inactive / Win Back,0.936,High,188.24,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000397,ACT,Email,Growth,Loyal High Value,0.518,Medium,718.52,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000398,NSW,Organic,Discount Seeker,Standard Growth,0.502,Medium,677.43,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000399,VIC,Social,At Risk,Standard Growth,0.405,Medium,1031.63,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000400,QLD,Social,Growth,Inactive / Win Back,0.951,High,484.79,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000401,NSW,Direct,At Risk,Inactive / Win Back,0.904,High,142.84,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000402,VIC,Paid Search,Growth,Loyal High Value,0.197,Low,1204.9,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000403,QLD,Direct,New,Inactive / Win Back,0.949,High,203.04,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000404,VIC,Direct,At Risk,Loyal High Value,0.544,Medium,209.48,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000405,NSW,Referral,High Value,Loyal High Value,0.12,Low,2178.12,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000406,NSW,Organic,High Value,Loyal High Value,0.033,Low,2108.31,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000407,QLD,Paid Search,Growth,Loyal High Value,0.435,Medium,345.86,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000408,VIC,Email,High Value,Loyal High Value,0.024,Low,4537.47,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000409,NSW,Email,New,Standard Growth,0.636,Medium,168.41,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000410,QLD,Social,At Risk,Inactive / Win Back,0.585,Medium,370.81,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000411,NSW,Social,Growth,Loyal High Value,0.377,Medium,1286.37,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000412,QLD,Email,Growth,Loyal High Value,0.339,Low,813.79,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000413,NSW,Social,Growth,Loyal High Value,0.665,High,607.56,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000414,SA,Organic,New,Standard Growth,0.546,Medium,236.7,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000415,NSW,Direct,High Value,Loyal High Value,0.0,Low,2396.18,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000416,NSW,Social,Discount Seeker,Standard Growth,0.726,High,381.19,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000417,NSW,Referral,Discount Seeker,Standard Growth,0.24,Low,651.43,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000418,NSW,Social,Discount Seeker,Standard Growth,0.507,Medium,568.11,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000419,WA,Paid Search,Growth,Loyal High Value,0.7,High,750.65,0,0,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000420,ACT,Organic,New,Standard Growth,0.613,Medium,400.03,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000421,NSW,Paid Search,High Value,Loyal High Value,0.0,Low,2413.56,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000422,VIC,Paid Search,Growth,Inactive / Win Back,0.493,Medium,888.23,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000423,QLD,Referral,At Risk,Inactive / Win Back,0.93,High,306.65,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000424,WA,Organic,New,Standard Growth,0.672,High,136.0,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000425,VIC,Organic,High Value,Inactive / Win Back,0.638,Medium,1274.56,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000426,VIC,Organic,Growth,Loyal High Value,0.178,Low,949.27,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000427,VIC,Organic,Growth,Loyal High Value,0.262,Low,742.57,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000428,QLD,Organic,Growth,Loyal High Value,0.306,Low,908.59,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000429,NSW,Referral,Growth,Loyal High Value,0.676,High,602.36,0,0,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000430,VIC,Social,High Value,Loyal High Value,0.008,Low,4121.91,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000431,NSW,Paid Search,Discount Seeker,Loyal High Value,0.537,Medium,751.97,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000432,QLD,Organic,New,Standard Growth,0.642,Medium,149.97,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000433,NSW,Social,Discount Seeker,Standard Growth,0.305,Low,605.7,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000434,VIC,Social,New,Inactive / Win Back,1.0,High,270.28,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000435,VIC,Paid Search,High Value,Loyal High Value,0.139,Low,1974.74,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000436,QLD,Referral,At Risk,Standard Growth,0.681,High,118.3,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000437,NSW,Email,At Risk,Loyal High Value,0.139,Low,1031.62,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000438,VIC,Email,New,Standard Growth,0.693,High,230.3,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000439,VIC,Social,At Risk,Standard Growth,0.46,Medium,505.44,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000440,VIC,Direct,At Risk,Inactive / Win Back,0.936,High,300.34,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000441,VIC,Direct,Discount Seeker,Inactive / Win Back,0.667,High,743.85,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000442,QLD,Paid Search,Growth,Inactive / Win Back,0.417,Medium,496.39,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000443,QLD,Email,Discount Seeker,Standard Growth,0.27,Low,900.32,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000444,NSW,Social,New,Inactive / Win Back,0.83,High,201.33,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000445,WA,Referral,New,Standard Growth,0.544,Medium,230.2,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000446,VIC,Email,Discount Seeker,Standard Growth,0.6,Medium,351.08,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000447,NSW,Social,High Value,Loyal High Value,0.0,Low,4250.63,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000448,NSW,Social,Growth,Loyal High Value,0.173,Low,955.96,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000449,NSW,Organic,At Risk,Standard Growth,0.718,High,448.02,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000450,QLD,Referral,Discount Seeker,Standard Growth,0.518,Medium,322.82,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000451,QLD,Organic,Discount Seeker,Loyal High Value,0.151,Low,1422.53,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000452,QLD,Paid Search,Growth,Inactive / Win Back,0.897,High,319.47,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000453,VIC,Organic,Growth,Standard Growth,0.437,Medium,229.13,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000454,VIC,Organic,At Risk,Standard Growth,0.642,Medium,207.3,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000455,NSW,Email,New,Standard Growth,0.477,Medium,239.64,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000456,NSW,Direct,New,Standard Growth,0.565,Medium,199.42,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000457,VIC,Social,Discount Seeker,Inactive / Win Back,0.895,High,294.79,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000458,NSW,Referral,Discount Seeker,Standard Growth,0.257,Low,925.48,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000459,NSW,Organic,Growth,Loyal High Value,0.209,Low,1145.48,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000460,VIC,Referral,New,Inactive / Win Back,0.971,High,597.08,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000461,QLD,Direct,Growth,Loyal High Value,0.194,Low,1535.48,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000462,ACT,Direct,Discount Seeker,Standard Growth,0.532,Medium,233.13,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000463,SA,Organic,New,Inactive / Win Back,0.403,Medium,642.59,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000464,QLD,Paid Search,At Risk,Inactive / Win Back,0.857,High,150.03,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000465,VIC,Organic,High Value,Loyal High Value,0.12,Low,1883.53,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000466,QLD,Email,At Risk,Standard Growth,0.209,Low,1399.56,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000467,QLD,Social,Growth,Loyal High Value,0.285,Low,646.7,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000468,NSW,Paid Search,Discount Seeker,Inactive / Win Back,1.0,High,311.52,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000469,VIC,Organic,High Value,Loyal High Value,0.173,Low,1606.53,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000470,WA,Referral,Growth,Standard Growth,0.532,Medium,449.09,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000471,VIC,Paid Search,Discount Seeker,Standard Growth,0.608,Medium,381.76,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000472,VIC,Paid Search,High Value,Loyal High Value,0.133,Low,1786.65,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000473,VIC,Organic,Discount Seeker,Loyal High Value,0.181,Low,1246.69,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000474,NSW,Paid Search,At Risk,Standard Growth,0.401,Medium,794.47,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000475,NSW,Referral,High Value,Loyal High Value,0.011,Low,2873.04,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000476,NSW,Direct,New,Inactive / Win Back,0.275,Low,690.96,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000477,NSW,Paid Search,Growth,Loyal High Value,0.461,Medium,370.03,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000478,NSW,Direct,New,Standard Growth,0.326,Low,888.6,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000479,WA,Referral,Growth,Loyal High Value,0.447,Medium,563.72,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000480,NSW,Organic,High Value,Loyal High Value,0.086,Low,3083.53,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000481,VIC,Social,Growth,Loyal High Value,0.361,Medium,774.27,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000482,NSW,Paid Search,High Value,Loyal High Value,0.103,Low,2939.67,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000483,SA,Social,Growth,Loyal High Value,0.262,Low,480.43,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000484,NSW,Referral,New,Standard Growth,0.427,Medium,491.1,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000485,VIC,Paid Search,At Risk,Inactive / Win Back,0.931,High,306.43,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000486,WA,Direct,New,Standard Growth,0.08,Low,909.5,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000487,WA,Email,New,Standard Growth,0.47,Medium,585.94,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000488,NSW,Social,High Value,Loyal High Value,0.0,Low,2383.34,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000489,QLD,Paid Search,Growth,Standard Growth,0.551,Medium,260.21,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000490,VIC,Social,Growth,Loyal High Value,0.16,Low,1321.44,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000491,VIC,Paid Search,Growth,Loyal High Value,0.436,Medium,719.37,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000492,NSW,Organic,Discount Seeker,Standard Growth,0.293,Low,512.47,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000493,NSW,Direct,Discount Seeker,Standard Growth,0.771,High,95.78,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000494,QLD,Social,Growth,Loyal High Value,0.724,High,697.71,0,1,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000495,VIC,Email,Growth,Standard Growth,0.774,High,315.92,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000496,VIC,Email,At Risk,Standard Growth,0.809,High,418.36,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000497,QLD,Referral,New,Inactive / Win Back,0.932,High,12.6,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000498,QLD,Paid Search,Growth,Loyal High Value,0.304,Low,465.2,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000499,NSW,Social,At Risk,Inactive / Win Back,0.889,High,139.9,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000500,VIC,Referral,At Risk,Inactive / Win Back,0.182,Low,803.37,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000501,NSW,Social,Growth,Loyal High Value,0.106,Low,1360.84,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000502,QLD,Paid Search,Growth,Standard Growth,0.531,Medium,304.22,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000503,QLD,Email,Discount Seeker,Standard Growth,0.674,High,444.76,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000504,SA,Organic,At Risk,Standard Growth,0.368,Medium,944.86,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000505,NSW,Email,At Risk,Inactive / Win Back,0.567,Medium,379.05,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000506,NSW,Referral,High Value,Loyal High Value,0.0,Low,3803.63,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000507,NSW,Direct,Growth,Loyal High Value,0.055,Low,1657.74,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000508,NSW,Organic,Discount Seeker,Loyal High Value,0.269,Low,1182.83,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000509,NSW,Referral,Discount Seeker,Standard Growth,0.428,Medium,1232.98,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000510,SA,Paid Search,Growth,Standard Growth,0.339,Low,504.11,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000511,NSW,Organic,At Risk,Inactive / Win Back,1.0,High,144.83,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000512,NSW,Referral,New,Inactive / Win Back,1.0,High,39.67,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000513,QLD,Paid Search,At Risk,Inactive / Win Back,0.899,High,413.28,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000514,VIC,Email,At Risk,Inactive / Win Back,0.21,Low,1202.35,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000515,QLD,Direct,New,Standard Growth,0.645,Medium,119.81,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000516,NSW,Paid Search,Growth,Loyal High Value,0.591,Medium,155.03,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000517,VIC,Social,Discount Seeker,Standard Growth,0.348,Low,436.33,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000518,NSW,Paid Search,Growth,Loyal High Value,0.466,Medium,116.13,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000519,NSW,Paid Search,New,Standard Growth,0.606,Medium,267.06,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000520,SA,Direct,Growth,Loyal High Value,0.526,Medium,559.39,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000521,NSW,Social,New,Inactive / Win Back,0.87,High,145.28,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000522,VIC,Referral,Growth,Standard Growth,0.527,Medium,196.98,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000523,VIC,Referral,High Value,Loyal High Value,0.27,Low,949.24,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000524,NSW,Paid Search,Growth,Standard Growth,0.627,Medium,186.73,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000525,SA,Social,High Value,Loyal High Value,0.17,Low,1739.67,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000526,NSW,Social,New,Standard Growth,0.422,Medium,570.4,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000527,QLD,Direct,New,Standard Growth,0.305,Low,701.96,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000528,SA,Email,Discount Seeker,Loyal High Value,0.162,Low,1065.31,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000529,VIC,Referral,Growth,Standard Growth,0.502,Medium,276.68,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000530,SA,Direct,High Value,Loyal High Value,0.036,Low,2231.78,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000531,NSW,Organic,High Value,Loyal High Value,0.275,Low,1900.57,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000532,VIC,Referral,Growth,Loyal High Value,0.561,Medium,425.77,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000533,NSW,Direct,At Risk,Standard Growth,0.283,Low,1070.01,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000534,QLD,Referral,Growth,Loyal High Value,0.503,Medium,532.4,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000535,ACT,Email,Growth,Inactive / Win Back,0.904,High,558.49,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000536,NSW,Organic,High Value,Loyal High Value,0.184,Low,948.6,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000537,QLD,Email,Growth,Standard Growth,0.482,Medium,444.92,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000538,NSW,Organic,Discount Seeker,Inactive / Win Back,0.335,Low,709.18,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000539,VIC,Paid Search,Discount Seeker,Standard Growth,0.438,Medium,743.58,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000540,VIC,Direct,Growth,Standard Growth,0.273,Low,712.18,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000541,ACT,Organic,High Value,Loyal High Value,0.114,Low,1443.75,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000542,VIC,Email,Growth,Inactive / Win Back,0.854,High,323.2,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000543,NSW,Referral,Growth,Standard Growth,0.742,High,149.17,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000544,NSW,Organic,Growth,Inactive / Win Back,0.916,High,400.02,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000545,NSW,Direct,At Risk,Inactive / Win Back,0.983,High,321.26,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000546,NSW,Organic,Discount Seeker,Standard Growth,0.594,Medium,704.77,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000547,NSW,Social,Discount Seeker,Inactive / Win Back,0.636,Medium,53.09,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000548,WA,Referral,Growth,Inactive / Win Back,0.916,High,209.7,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000549,VIC,Direct,Growth,Loyal High Value,0.141,Low,1119.3,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000550,VIC,Direct,Discount Seeker,Inactive / Win Back,0.866,High,44.1,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000551,NSW,Paid Search,New,Inactive / Win Back,0.959,High,42.05,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000552,WA,Email,New,Inactive / Win Back,0.857,High,467.84,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000553,QLD,Paid Search,Growth,Loyal High Value,0.633,Medium,931.23,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000554,NSW,Direct,Discount Seeker,Standard Growth,0.411,Medium,363.51,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000555,QLD,Referral,Growth,Inactive / Win Back,0.549,Medium,556.19,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000556,VIC,Organic,At Risk,Standard Growth,0.52,Medium,263.21,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000557,NSW,Organic,Discount Seeker,Standard Growth,0.599,Medium,409.25,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000558,VIC,Referral,Discount Seeker,Inactive / Win Back,0.916,High,305.22,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000559,VIC,Direct,High Value,Loyal High Value,0.168,Low,1284.61,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000560,NSW,Organic,Discount Seeker,Standard Growth,0.48,Medium,139.13,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000561,SA,Organic,High Value,Loyal High Value,0.066,Low,3081.85,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000562,WA,Organic,Growth,Loyal High Value,0.322,Low,644.8,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000563,QLD,Email,High Value,Loyal High Value,0.133,Low,1495.85,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000564,VIC,Email,New,Standard Growth,0.737,High,67.78,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000565,VIC,Social,Growth,Standard Growth,0.57,Medium,282.58,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000566,QLD,Paid Search,Growth,Loyal High Value,0.293,Low,588.74,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000567,VIC,Referral,At Risk,Loyal High Value,0.198,Low,1053.3,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000568,NSW,Referral,Growth,Loyal High Value,0.609,Medium,300.14,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000569,VIC,Referral,Discount Seeker,Standard Growth,0.568,Medium,371.71,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000570,QLD,Social,Growth,Loyal High Value,0.383,Medium,575.17,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000571,VIC,Email,High Value,Loyal High Value,0.042,Low,2924.16,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000572,NSW,Direct,New,Inactive / Win Back,0.671,High,112.06,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000573,QLD,Direct,High Value,Loyal High Value,0.0,Low,3111.76,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000574,NSW,Social,Discount Seeker,Standard Growth,0.764,High,606.57,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000575,NSW,Direct,Discount Seeker,Inactive / Win Back,0.621,Medium,249.67,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000576,NSW,Referral,Discount Seeker,Standard Growth,0.603,Medium,362.04,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000577,NSW,Paid Search,New,Loyal High Value,0.69,High,224.51,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000578,QLD,Organic,Growth,Loyal High Value,0.284,Low,2163.75,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000579,VIC,Email,High Value,Loyal High Value,0.0,Low,3171.37,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000580,NSW,Email,New,Standard Growth,0.443,Medium,350.52,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000581,WA,Social,Discount Seeker,Standard Growth,0.26,Low,582.98,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000582,WA,Email,At Risk,Standard Growth,0.529,Medium,250.16,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000583,WA,Referral,At Risk,Inactive / Win Back,0.384,Medium,1018.23,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000584,NSW,Direct,At Risk,Inactive / Win Back,0.892,High,149.41,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000585,VIC,Referral,Discount Seeker,Standard Growth,0.403,Medium,361.82,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000586,ACT,Social,Growth,Loyal High Value,0.051,Low,1412.12,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000587,QLD,Referral,New,Standard Growth,0.68,High,208.78,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000588,NSW,Direct,Discount Seeker,Standard Growth,0.449,Medium,283.22,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000589,NSW,Paid Search,Growth,Loyal High Value,0.274,Low,532.32,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000590,VIC,Social,At Risk,Inactive / Win Back,0.387,Medium,1011.63,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000591,SA,Paid Search,At Risk,Inactive / Win Back,0.822,High,344.54,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000592,VIC,Organic,Discount Seeker,Loyal High Value,0.283,Low,805.42,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000593,VIC,Paid Search,High Value,Loyal High Value,0.011,Low,3964.23,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000594,NSW,Organic,Growth,Loyal High Value,0.324,Low,597.01,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000595,QLD,Organic,New,Standard Growth,0.714,High,210.33,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000596,WA,Paid Search,At Risk,Inactive / Win Back,0.474,Medium,832.03,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000597,VIC,Social,Growth,Loyal High Value,0.37,Medium,835.37,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000598,QLD,Direct,High Value,Loyal High Value,0.066,Low,2501.31,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000599,SA,Referral,At Risk,Standard Growth,0.446,Medium,688.96,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000600,NSW,Referral,Growth,Loyal High Value,0.233,Low,873.68,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000601,VIC,Direct,Discount Seeker,Standard Growth,0.334,Low,645.54,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000602,NSW,Organic,At Risk,Inactive / Win Back,0.504,Medium,356.32,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000603,QLD,Organic,High Value,Loyal High Value,0.0,Low,2912.67,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000604,VIC,Social,New,Inactive / Win Back,0.905,High,120.36,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000605,QLD,Email,High Value,Loyal High Value,0.042,Low,3206.14,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000606,QLD,Paid Search,Growth,Inactive / Win Back,0.825,High,332.66,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000607,VIC,Organic,New,Inactive / Win Back,0.973,High,99.66,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000608,SA,Referral,Growth,Loyal High Value,0.323,Low,1145.83,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000609,VIC,Social,At Risk,Inactive / Win Back,0.892,High,111.94,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000610,NSW,Paid Search,Discount Seeker,Standard Growth,0.655,High,514.38,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000611,QLD,Social,Growth,Standard Growth,0.435,Medium,801.88,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000612,QLD,Paid Search,Growth,Loyal High Value,0.422,Medium,479.86,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000613,NSW,Paid Search,Growth,Loyal High Value,0.168,Low,1102.83,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000614,WA,Direct,Growth,Loyal High Value,0.381,Medium,927.72,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000615,SA,Organic,High Value,Loyal High Value,0.035,Low,2821.77,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000616,NSW,Social,Growth,Loyal High Value,0.307,Low,705.43,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000617,ACT,Social,Discount Seeker,Loyal High Value,0.217,Low,957.91,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000618,NSW,Direct,New,Standard Growth,0.332,Low,851.76,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000619,NSW,Referral,New,Standard Growth,0.56,Medium,402.84,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000620,NSW,Referral,New,Standard Growth,0.656,High,190.15,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000621,SA,Organic,High Value,Loyal High Value,0.13,Low,1323.69,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000622,QLD,Organic,Growth,Standard Growth,0.374,Medium,537.04,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000623,NSW,Email,New,Loyal High Value,0.502,Medium,78.14,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000624,VIC,Direct,Discount Seeker,Inactive / Win Back,0.778,High,328.5,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000625,VIC,Referral,High Value,Loyal High Value,0.186,Low,1607.89,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000626,NSW,Paid Search,New,Standard Growth,0.402,Medium,322.61,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000627,WA,Social,New,Inactive / Win Back,0.915,High,261.85,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000628,QLD,Organic,Discount Seeker,Standard Growth,0.473,Medium,975.84,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000629,VIC,Social,High Value,Loyal High Value,0.068,Low,1560.59,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000630,SA,Social,New,Inactive / Win Back,0.869,High,186.99,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000631,VIC,Email,Discount Seeker,Standard Growth,0.34,Low,406.02,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000632,ACT,Referral,New,Standard Growth,0.312,Low,650.03,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000633,QLD,Organic,New,Inactive / Win Back,1.0,High,160.59,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000634,QLD,Social,New,Inactive / Win Back,0.959,High,324.02,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000635,NSW,Organic,Discount Seeker,Loyal High Value,0.155,Low,1347.23,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000636,WA,Paid Search,High Value,Loyal High Value,0.0,Low,2273.9,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000637,VIC,Email,New,Standard Growth,0.577,Medium,703.13,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000638,NSW,Paid Search,Discount Seeker,Standard Growth,0.471,Medium,419.26,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000639,NSW,Organic,New,Inactive / Win Back,0.838,High,232.44,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000640,VIC,Organic,Growth,Inactive / Win Back,0.98,High,468.55,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000641,VIC,Referral,Growth,Standard Growth,0.256,Low,980.89,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000642,QLD,Social,At Risk,Inactive / Win Back,0.954,High,146.4,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000643,SA,Social,New,Standard Growth,0.531,Medium,321.23,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000644,NSW,Paid Search,At Risk,Standard Growth,0.596,Medium,377.23,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000645,QLD,Email,New,Inactive / Win Back,0.992,High,145.19,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000646,NSW,Direct,Discount Seeker,Standard Growth,0.557,Medium,332.18,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000647,WA,Social,New,Standard Growth,0.426,Medium,664.74,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000648,WA,Referral,At Risk,Inactive / Win Back,0.795,High,584.55,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000649,VIC,Paid Search,Discount Seeker,Standard Growth,0.735,High,302.48,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000650,QLD,Paid Search,Discount Seeker,Inactive / Win Back,0.827,High,180.01,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000651,NSW,Direct,High Value,Loyal High Value,0.277,Low,1075.97,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000652,VIC,Referral,Discount Seeker,Standard Growth,0.228,Low,903.31,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000653,WA,Email,New,Inactive / Win Back,0.924,High,99.21,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000654,VIC,Referral,Growth,Standard Growth,0.286,Low,1058.18,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000655,NSW,Email,Growth,Inactive / Win Back,0.366,Medium,811.57,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000656,VIC,Referral,Growth,Standard Growth,0.549,Medium,320.75,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000657,WA,Referral,Growth,Standard Growth,0.727,High,356.66,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000658,NSW,Organic,Growth,Loyal High Value,0.352,Medium,569.26,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000659,NSW,Paid Search,Growth,Loyal High Value,0.325,Low,1118.15,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000660,QLD,Referral,At Risk,Standard Growth,0.191,Low,521.66,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000661,WA,Direct,Discount Seeker,Standard Growth,0.302,Low,700.85,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000662,NSW,Referral,Growth,Loyal High Value,0.683,High,136.49,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000663,NSW,Social,High Value,Loyal High Value,0.329,Low,730.04,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000664,NSW,Paid Search,New,Inactive / Win Back,0.943,High,75.66,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000665,NSW,Social,Growth,Loyal High Value,0.138,Low,1306.72,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000666,VIC,Paid Search,At Risk,Inactive / Win Back,0.976,High,427.26,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000667,QLD,Social,New,Standard Growth,0.436,Medium,656.29,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000668,QLD,Referral,New,Standard Growth,0.572,Medium,380.72,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000669,VIC,Referral,Growth,Inactive / Win Back,0.734,High,1040.18,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000670,NSW,Organic,New,Standard Growth,0.732,High,249.94,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000671,WA,Direct,Growth,Standard Growth,0.729,High,321.43,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000672,VIC,Social,At Risk,Inactive / Win Back,1.0,High,31.08,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000673,ACT,Email,Discount Seeker,Loyal High Value,0.225,Low,909.86,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000674,QLD,Organic,Growth,Inactive / Win Back,0.795,High,206.48,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000675,NSW,Social,Growth,Standard Growth,0.631,Medium,375.39,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000676,QLD,Social,Growth,Inactive / Win Back,0.851,High,280.98,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000677,NSW,Organic,New,Standard Growth,0.669,High,106.85,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000678,QLD,Referral,Growth,Loyal High Value,0.339,Low,411.28,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000679,NSW,Social,Discount Seeker,Inactive / Win Back,0.595,Medium,885.76,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000680,NSW,Referral,Growth,Loyal High Value,0.616,Medium,463.9,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000681,WA,Organic,New,Standard Growth,0.588,Medium,252.38,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000682,NSW,Referral,New,Standard Growth,0.763,High,605.05,0,1,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000683,WA,Paid Search,New,Inactive / Win Back,0.949,High,257.99,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000684,NSW,Email,New,Inactive / Win Back,0.857,High,55.96,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000685,QLD,Social,Growth,Loyal High Value,0.46,Medium,122.61,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000686,QLD,Direct,High Value,Loyal High Value,0.0,Low,2038.22,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000687,VIC,Email,New,Loyal High Value,0.398,Medium,216.74,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000688,NSW,Referral,Growth,Loyal High Value,0.414,Medium,653.03,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000689,NSW,Social,Growth,Loyal High Value,0.266,Low,933.39,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000690,NSW,Referral,High Value,Inactive / Win Back,0.911,High,2041.05,0,0,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000691,NSW,Paid Search,Growth,Loyal High Value,0.398,Medium,1074.91,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000692,QLD,Organic,High Value,Inactive / Win Back,0.652,High,1415.73,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000693,SA,Social,At Risk,Inactive / Win Back,1.0,High,73.84,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000694,WA,Paid Search,Growth,Inactive / Win Back,0.969,High,349.62,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000695,QLD,Paid Search,Discount Seeker,Inactive / Win Back,1.0,High,521.66,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000696,QLD,Social,High Value,Loyal High Value,0.291,Low,1465.9,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000697,QLD,Referral,New,Inactive / Win Back,0.87,High,240.74,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000698,NSW,Direct,Growth,Loyal High Value,0.279,Low,472.26,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000699,SA,Paid Search,At Risk,Standard Growth,0.642,Medium,222.61,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000700,QLD,Email,At Risk,Standard Growth,0.556,Medium,729.0,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000701,VIC,Paid Search,Growth,Inactive / Win Back,0.706,High,663.75,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000702,NSW,Direct,At Risk,Loyal High Value,0.175,Low,1016.75,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000703,VIC,Referral,At Risk,Standard Growth,0.623,Medium,638.95,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000704,VIC,Referral,At Risk,Inactive / Win Back,0.819,High,241.96,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000705,WA,Email,At Risk,Standard Growth,0.579,Medium,395.18,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000706,VIC,Paid Search,Growth,Standard Growth,0.752,High,219.32,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000707,VIC,Referral,Discount Seeker,Standard Growth,0.385,Medium,461.45,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000708,ACT,Direct,High Value,Loyal High Value,0.172,Low,2265.83,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000709,NSW,Social,High Value,Standard Growth,0.35,Low,527.96,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000710,VIC,Organic,At Risk,Standard Growth,0.206,Low,905.45,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000711,NSW,Organic,Growth,Loyal High Value,0.197,Low,964.6,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000712,QLD,Organic,New,Standard Growth,0.539,Medium,213.7,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000713,SA,Paid Search,New,Standard Growth,0.779,High,120.55,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000714,NSW,Email,At Risk,Inactive / Win Back,0.498,Medium,1151.11,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000715,WA,Referral,At Risk,Standard Growth,0.61,Medium,132.57,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000716,NSW,Social,Growth,Loyal High Value,0.281,Low,1106.12,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000717,SA,Direct,High Value,Loyal High Value,0.041,Low,2361.76,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000718,QLD,Social,Growth,Loyal High Value,0.476,Medium,386.06,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000719,QLD,Direct,High Value,Loyal High Value,0.0,Low,2980.38,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000720,NSW,Paid Search,High Value,Loyal High Value,0.0,Low,3629.92,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000721,SA,Organic,Growth,Loyal High Value,0.149,Low,1397.38,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000722,QLD,Paid Search,New,Inactive / Win Back,0.819,High,889.24,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000723,NSW,Email,Discount Seeker,Standard Growth,0.655,High,197.19,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000724,WA,Email,Growth,Loyal High Value,0.057,Low,1443.9,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000725,NSW,Direct,New,Inactive / Win Back,0.971,High,139.74,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000726,WA,Referral,Growth,Loyal High Value,0.297,Low,648.66,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000727,NSW,Referral,High Value,Loyal High Value,0.0,Low,2972.65,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000728,QLD,Direct,New,Standard Growth,0.729,High,150.27,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000729,VIC,Email,Discount Seeker,Standard Growth,0.55,Medium,520.45,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000730,NSW,Email,New,Standard Growth,0.192,Low,944.58,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000731,NSW,Email,High Value,Loyal High Value,0.018,Low,1681.65,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000732,NSW,Paid Search,At Risk,Standard Growth,0.448,Medium,551.14,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000733,VIC,Email,Discount Seeker,Standard Growth,0.58,Medium,487.57,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000734,NSW,Social,Discount Seeker,Standard Growth,0.449,Medium,357.94,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000735,VIC,Organic,Discount Seeker,Standard Growth,0.647,Medium,334.49,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000736,NSW,Email,At Risk,Standard Growth,0.578,Medium,732.21,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000737,NSW,Direct,Discount Seeker,Standard Growth,0.414,Medium,612.58,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000738,QLD,Organic,Discount Seeker,Standard Growth,0.512,Medium,513.08,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000739,NSW,Paid Search,At Risk,Inactive / Win Back,0.858,High,131.44,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000740,SA,Direct,New,Inactive / Win Back,0.893,High,161.28,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000741,WA,Organic,Discount Seeker,Standard Growth,0.389,Medium,442.95,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000742,QLD,Direct,New,Inactive / Win Back,0.815,High,75.43,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000743,VIC,Paid Search,Growth,Standard Growth,0.521,Medium,619.75,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000744,SA,Social,Growth,Loyal High Value,0.506,Medium,231.08,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000745,NSW,Paid Search,Discount Seeker,Inactive / Win Back,0.362,Medium,1032.05,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000746,NSW,Paid Search,At Risk,Inactive / Win Back,1.0,High,27.11,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000747,NSW,Direct,At Risk,Standard Growth,0.351,Medium,997.39,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000748,QLD,Referral,Growth,Inactive / Win Back,0.938,High,911.82,0,1,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000749,NSW,Email,Discount Seeker,Loyal High Value,0.129,Low,1217.34,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000750,VIC,Email,Growth,Loyal High Value,0.742,High,151.91,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000751,ACT,Social,At Risk,Inactive / Win Back,0.955,High,69.17,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000752,WA,Social,At Risk,Inactive / Win Back,0.818,High,849.36,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000753,VIC,Email,New,Standard Growth,0.559,Medium,495.68,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000754,NSW,Referral,New,Standard Growth,0.734,High,172.06,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000755,WA,Email,New,Inactive / Win Back,0.846,High,298.88,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000756,VIC,Referral,Discount Seeker,Standard Growth,0.533,Medium,408.02,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000757,NSW,Social,High Value,Loyal High Value,0.152,Low,1511.96,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000758,NSW,Organic,Discount Seeker,Standard Growth,0.568,Medium,268.12,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000759,SA,Direct,New,Standard Growth,0.62,Medium,285.12,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000760,QLD,Social,New,Inactive / Win Back,0.996,High,63.46,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000761,WA,Social,Growth,Loyal High Value,0.615,Medium,802.52,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000762,WA,Paid Search,At Risk,Loyal High Value,0.114,Low,1265.73,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000763,VIC,Paid Search,Growth,Loyal High Value,0.52,Medium,221.62,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000764,VIC,Paid Search,Discount Seeker,Loyal High Value,0.183,Low,1162.57,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000765,VIC,Direct,New,Standard Growth,0.433,Medium,130.94,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000766,NSW,Paid Search,New,Standard Growth,0.426,Medium,354.18,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000767,VIC,Referral,New,Inactive / Win Back,0.994,High,215.93,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000768,QLD,Email,Growth,Inactive / Win Back,0.327,Low,715.47,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000769,VIC,Organic,High Value,Loyal High Value,0.141,Low,2147.86,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000770,SA,Social,Discount Seeker,Standard Growth,0.311,Low,679.73,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000771,VIC,Referral,Discount Seeker,Loyal High Value,0.14,Low,1645.62,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000772,VIC,Organic,Growth,Loyal High Value,0.279,Low,644.78,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000773,QLD,Referral,New,Inactive / Win Back,0.934,High,37.81,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000774,VIC,Referral,Discount Seeker,Inactive / Win Back,1.0,High,633.46,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000775,QLD,Social,New,Inactive / Win Back,0.846,High,72.14,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000776,NSW,Email,At Risk,Standard Growth,0.656,High,265.16,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000777,VIC,Paid Search,Growth,Loyal High Value,0.358,Medium,467.95,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000778,NSW,Direct,High Value,Loyal High Value,0.0,Low,2449.98,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000779,VIC,Email,New,Inactive / Win Back,0.926,High,366.5,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000780,VIC,Direct,Discount Seeker,Standard Growth,0.679,High,262.19,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000781,QLD,Social,New,Standard Growth,0.667,High,492.26,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000782,SA,Social,At Risk,Inactive / Win Back,0.783,High,353.77,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000783,VIC,Social,New,Standard Growth,0.459,Medium,260.47,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000784,QLD,Organic,At Risk,Inactive / Win Back,0.904,High,178.2,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000785,VIC,Direct,Discount Seeker,Standard Growth,0.606,Medium,316.91,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000786,QLD,Email,Discount Seeker,Standard Growth,0.213,Low,636.54,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000787,NSW,Email,Growth,Loyal High Value,0.37,Medium,707.55,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000788,NSW,Referral,High Value,Loyal High Value,0.032,Low,3046.06,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000789,NSW,Referral,Discount Seeker,Standard Growth,0.458,Medium,539.86,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000790,VIC,Referral,Growth,Standard Growth,0.667,High,268.12,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000791,NSW,Social,At Risk,Loyal High Value,0.115,Low,1539.42,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000792,NSW,Email,Discount Seeker,Inactive / Win Back,0.5,Medium,359.45,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000793,NSW,Direct,Discount Seeker,Loyal High Value,0.208,Low,994.42,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000794,ACT,Social,Growth,Loyal High Value,0.235,Low,1013.46,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000795,NSW,Organic,High Value,Loyal High Value,0.0,Low,2895.98,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000796,VIC,Referral,High Value,Loyal High Value,0.523,Medium,365.66,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000797,NSW,Social,Growth,Inactive / Win Back,0.892,High,366.49,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000798,VIC,Social,High Value,Loyal High Value,0.093,Low,3656.47,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000799,NSW,Organic,Discount Seeker,Standard Growth,0.648,Medium,72.18,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000800,NSW,Paid Search,At Risk,Standard Growth,0.496,Medium,336.41,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000801,VIC,Email,At Risk,Inactive / Win Back,0.847,High,359.4,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000802,NSW,Direct,New,Standard Growth,0.651,High,359.79,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000803,NSW,Paid Search,Growth,Loyal High Value,0.307,Low,598.34,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000804,NSW,Referral,At Risk,Loyal High Value,0.28,Low,1010.76,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000805,NSW,Social,At Risk,Inactive / Win Back,0.684,High,283.29,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000806,NSW,Organic,Growth,Standard Growth,0.506,Medium,362.05,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000807,NSW,Organic,New,Standard Growth,0.603,Medium,218.09,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000808,QLD,Email,Growth,Loyal High Value,0.372,Medium,1451.1,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000809,VIC,Paid Search,New,Standard Growth,0.49,Medium,319.38,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000810,VIC,Email,At Risk,Inactive / Win Back,0.921,High,181.55,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000811,NSW,Social,High Value,Loyal High Value,0.063,Low,1947.02,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000812,SA,Email,At Risk,Inactive / Win Back,0.451,Medium,823.52,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000813,VIC,Direct,Discount Seeker,Standard Growth,0.272,Low,761.64,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000814,NSW,Organic,At Risk,Inactive / Win Back,0.52,Medium,488.16,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000815,VIC,Organic,Discount Seeker,Standard Growth,0.582,Medium,359.54,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000816,NSW,Referral,At Risk,Standard Growth,0.415,Medium,200.45,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000817,NSW,Referral,High Value,Loyal High Value,0.029,Low,2725.58,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000818,VIC,Social,Growth,Standard Growth,0.53,Medium,393.39,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000819,WA,Direct,High Value,Loyal High Value,0.155,Low,1935.35,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000820,VIC,Paid Search,At Risk,Standard Growth,0.665,High,520.76,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000821,QLD,Email,New,Standard Growth,0.56,Medium,548.11,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000822,ACT,Social,At Risk,Inactive / Win Back,1.0,High,194.44,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000823,NSW,Referral,At Risk,Inactive / Win Back,0.35,Low,906.11,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000824,NSW,Email,High Value,Loyal High Value,0.013,Low,4039.55,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000825,VIC,Referral,Growth,Loyal High Value,0.478,Medium,1017.06,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000826,VIC,Email,High Value,Loyal High Value,0.084,Low,1869.48,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000827,VIC,Paid Search,Growth,Loyal High Value,0.52,Medium,769.68,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000828,SA,Social,Growth,Loyal High Value,0.43,Medium,510.76,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000829,QLD,Email,Discount Seeker,Standard Growth,0.38,Medium,333.08,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000830,VIC,Direct,Growth,Loyal High Value,0.247,Low,986.31,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000831,NSW,Organic,High Value,Loyal High Value,0.129,Low,3136.37,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000832,WA,Direct,Growth,Inactive / Win Back,0.792,High,149.9,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000833,SA,Direct,High Value,Inactive / Win Back,0.324,Low,1491.55,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000834,WA,Organic,At Risk,Loyal High Value,0.212,Low,743.19,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000835,NSW,Direct,New,Standard Growth,0.499,Medium,569.0,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000836,QLD,Email,At Risk,Loyal High Value,0.308,Low,794.83,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000837,NSW,Email,Growth,Loyal High Value,0.389,Medium,791.19,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000838,NSW,Email,Growth,Loyal High Value,0.28,Low,952.21,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000839,NSW,Organic,New,Inactive / Win Back,0.894,High,79.68,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000840,VIC,Direct,Growth,Inactive / Win Back,0.72,High,483.17,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000841,QLD,Organic,Growth,Loyal High Value,0.232,Low,1024.91,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000842,NSW,Email,Growth,Loyal High Value,0.358,Medium,785.03,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000843,VIC,Direct,High Value,Loyal High Value,0.185,Low,1953.79,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000844,VIC,Direct,Growth,Loyal High Value,0.481,Medium,766.51,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000845,NSW,Referral,Growth,Loyal High Value,0.346,Low,1186.7,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000846,NSW,Referral,New,Inactive / Win Back,0.429,Medium,287.4,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000847,VIC,Paid Search,High Value,Loyal High Value,0.0,Low,3973.51,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000848,QLD,Social,Growth,Inactive / Win Back,0.976,High,564.22,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000849,NSW,Referral,New,Inactive / Win Back,0.827,High,374.54,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000850,NSW,Organic,High Value,Loyal High Value,0.0,Low,3117.34,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000851,NSW,Referral,Growth,Loyal High Value,0.539,Medium,648.38,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000852,SA,Paid Search,At Risk,Inactive / Win Back,0.995,High,448.64,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000853,QLD,Direct,High Value,Loyal High Value,0.0,Low,3743.32,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000854,QLD,Paid Search,High Value,Loyal High Value,0.026,Low,2181.52,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000855,NSW,Direct,Discount Seeker,Inactive / Win Back,0.805,High,539.0,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000856,VIC,Direct,Growth,Loyal High Value,0.314,Low,723.51,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000857,NSW,Social,Discount Seeker,Standard Growth,0.615,Medium,45.49,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000858,QLD,Referral,New,Standard Growth,0.503,Medium,238.34,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000859,SA,Organic,High Value,Loyal High Value,0.082,Low,2350.45,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000860,VIC,Organic,Discount Seeker,Standard Growth,0.561,Medium,202.45,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000861,WA,Email,Discount Seeker,Inactive / Win Back,0.905,High,72.42,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000862,QLD,Direct,High Value,Loyal High Value,0.239,Low,2060.58,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000863,NSW,Organic,Discount Seeker,Standard Growth,0.566,Medium,318.61,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000864,SA,Social,Growth,Loyal High Value,0.432,Medium,871.36,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000865,NSW,Direct,Discount Seeker,Standard Growth,0.445,Medium,338.68,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000866,VIC,Social,High Value,Loyal High Value,0.0,Low,2401.32,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000867,NSW,Organic,Discount Seeker,Standard Growth,0.482,Medium,547.29,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000868,NSW,Organic,Growth,Loyal High Value,0.342,Low,480.88,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000869,VIC,Email,At Risk,Inactive / Win Back,0.63,Medium,188.07,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000870,NSW,Organic,High Value,Loyal High Value,0.04,Low,3276.16,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000871,VIC,Direct,Growth,Loyal High Value,0.154,Low,1102.1,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000872,VIC,Direct,Discount Seeker,Standard Growth,0.519,Medium,393.39,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000873,NSW,Direct,New,Standard Growth,0.458,Medium,568.17,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000874,NSW,Email,Discount Seeker,Loyal High Value,0.304,Low,455.65,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000875,VIC,Email,New,Standard Growth,0.276,Low,743.26,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000876,NSW,Organic,New,Standard Growth,0.673,High,281.98,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000877,QLD,Paid Search,At Risk,Standard Growth,0.433,Medium,479.53,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000878,QLD,Paid Search,Growth,Loyal High Value,0.365,Medium,575.05,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000879,WA,Email,Discount Seeker,Standard Growth,0.398,Medium,535.72,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000880,QLD,Organic,At Risk,Inactive / Win Back,0.687,High,372.0,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000881,VIC,Paid Search,At Risk,Standard Growth,0.643,Medium,276.38,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000882,QLD,Organic,At Risk,Inactive / Win Back,0.533,Medium,593.31,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000883,NSW,Organic,Growth,Loyal High Value,0.304,Low,858.87,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000884,NSW,Organic,Growth,Loyal High Value,0.12,Low,1570.62,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000885,QLD,Referral,Discount Seeker,Inactive / Win Back,0.746,High,473.16,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000886,VIC,Direct,New,Inactive / Win Back,1.0,High,157.6,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000887,QLD,Organic,Discount Seeker,Loyal High Value,0.261,Low,1052.8,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000888,WA,Referral,Discount Seeker,Loyal High Value,0.412,Medium,1031.07,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000889,WA,Email,At Risk,Inactive / Win Back,0.932,High,22.11,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000890,SA,Paid Search,Growth,Loyal High Value,0.25,Low,1023.08,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000891,VIC,Direct,At Risk,Standard Growth,0.492,Medium,352.81,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000892,NSW,Paid Search,Growth,Loyal High Value,0.476,Medium,558.94,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000893,VIC,Direct,Growth,Standard Growth,0.64,Medium,551.51,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000894,NSW,Paid Search,Discount Seeker,Standard Growth,0.599,Medium,540.45,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000895,VIC,Direct,New,Standard Growth,0.832,High,215.12,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000896,QLD,Paid Search,High Value,Loyal High Value,0.156,Low,1833.88,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000897,QLD,Paid Search,Growth,Inactive / Win Back,0.892,High,364.57,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000898,NSW,Paid Search,At Risk,Standard Growth,0.714,High,417.59,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000899,NSW,Paid Search,Growth,Loyal High Value,0.059,Low,1685.98,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000900,VIC,Email,Discount Seeker,Inactive / Win Back,0.681,High,887.58,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000901,NSW,Organic,Discount Seeker,Inactive / Win Back,0.888,High,310.3,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000902,SA,Social,Discount Seeker,Inactive / Win Back,0.83,High,328.46,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000903,NSW,Referral,New,Standard Growth,0.683,High,165.1,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000904,NSW,Social,Growth,Standard Growth,0.439,Medium,239.44,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000905,NSW,Social,Discount Seeker,Standard Growth,0.7,High,435.05,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000906,QLD,Direct,Growth,Loyal High Value,0.156,Low,984.36,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000907,QLD,Organic,New,Standard Growth,0.609,Medium,270.42,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000908,NSW,Direct,High Value,Loyal High Value,0.054,Low,1776.31,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000909,NSW,Organic,Discount Seeker,Standard Growth,0.412,Medium,240.31,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000910,VIC,Organic,Growth,Loyal High Value,0.467,Medium,567.29,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000911,NSW,Paid Search,Growth,Loyal High Value,0.133,Low,1101.88,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000912,QLD,Email,Growth,Loyal High Value,0.13,Low,1448.82,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000913,VIC,Paid Search,Growth,Standard Growth,0.613,Medium,152.46,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000914,NSW,Email,At Risk,Standard Growth,0.338,Low,732.87,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000915,NSW,Direct,Growth,Loyal High Value,0.243,Low,764.82,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000916,ACT,Email,At Risk,Inactive / Win Back,0.948,High,62.5,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000917,VIC,Direct,At Risk,Inactive / Win Back,0.229,Low,1057.63,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000918,QLD,Social,Discount Seeker,Inactive / Win Back,0.885,High,1092.53,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000919,NSW,Social,High Value,Loyal High Value,0.0,Low,2819.6,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000920,VIC,Email,Growth,Loyal High Value,0.339,Low,778.83,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000921,NSW,Email,New,Inactive / Win Back,0.974,High,41.27,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000922,VIC,Direct,Growth,Inactive / Win Back,0.797,High,295.9,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000923,SA,Paid Search,High Value,Loyal High Value,0.176,Low,1067.24,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000924,VIC,Direct,Discount Seeker,Standard Growth,0.229,Low,1103.68,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000925,NSW,Paid Search,At Risk,Inactive / Win Back,0.599,Medium,530.49,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000926,NSW,Social,New,Inactive / Win Back,0.668,High,193.41,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000927,VIC,Organic,Growth,Loyal High Value,0.619,Medium,426.84,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000928,NSW,Email,New,Standard Growth,0.371,Medium,301.28,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000929,NSW,Paid Search,Growth,Loyal High Value,0.288,Low,838.36,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000930,QLD,Direct,Growth,Inactive / Win Back,0.747,High,223.68,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000931,VIC,Social,At Risk,Inactive / Win Back,0.692,High,142.26,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000932,NSW,Paid Search,Growth,Loyal High Value,0.296,Low,609.79,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000933,SA,Direct,Growth,Loyal High Value,0.456,Medium,967.53,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000934,NSW,Email,High Value,Standard Growth,0.468,Medium,601.75,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000935,SA,Email,At Risk,Loyal High Value,0.271,Low,881.64,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000936,NSW,Referral,New,Standard Growth,0.707,High,54.5,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000937,WA,Organic,Discount Seeker,Standard Growth,0.649,Medium,308.74,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000938,VIC,Referral,New,Inactive / Win Back,1.0,High,61.1,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000939,WA,Social,High Value,Loyal High Value,0.043,Low,2760.08,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000940,ACT,Paid Search,Discount Seeker,Inactive / Win Back,0.886,High,605.75,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000941,NSW,Social,Growth,Loyal High Value,0.392,Medium,1045.04,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000942,SA,Direct,High Value,Loyal High Value,0.155,Low,1758.72,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000943,VIC,Email,Discount Seeker,Inactive / Win Back,0.815,High,129.48,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000944,VIC,Referral,At Risk,Standard Growth,0.729,High,978.11,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000945,NSW,Referral,High Value,Loyal High Value,0.052,Low,2829.65,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000946,VIC,Referral,Growth,Loyal High Value,0.242,Low,1098.86,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000947,NSW,Social,Growth,Loyal High Value,0.406,Medium,592.74,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000948,VIC,Email,Growth,Loyal High Value,0.289,Low,884.53,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000949,VIC,Paid Search,At Risk,Inactive / Win Back,1.0,High,31.86,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000950,QLD,Direct,Discount Seeker,Standard Growth,0.238,Low,850.39,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000951,WA,Paid Search,Discount Seeker,Standard Growth,0.491,Medium,221.12,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000952,VIC,Social,New,Standard Growth,0.644,Medium,133.12,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000953,NSW,Direct,High Value,Loyal High Value,0.132,Low,1600.93,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000954,NSW,Referral,Discount Seeker,Loyal High Value,0.185,Low,1663.49,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C000955,NSW,Organic,Growth,Inactive / Win Back,0.905,High,399.42,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000956,NSW,Social,Discount Seeker,Inactive / Win Back,0.87,High,319.95,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000957,NSW,Social,At Risk,Inactive / Win Back,1.0,High,272.72,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000958,NSW,Email,New,Inactive / Win Back,0.954,High,127.21,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000959,SA,Paid Search,Growth,Loyal High Value,0.425,Medium,597.51,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000960,VIC,Social,At Risk,Inactive / Win Back,0.967,High,696.64,0,0,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C000961,NSW,Social,Growth,Standard Growth,0.483,Medium,728.25,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000962,VIC,Referral,High Value,Loyal High Value,0.091,Low,3443.78,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000963,NSW,Referral,Growth,Inactive / Win Back,0.938,High,252.67,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000964,VIC,Direct,Growth,Standard Growth,0.708,High,421.45,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000965,VIC,Organic,Discount Seeker,Standard Growth,0.752,High,250.6,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000966,VIC,Email,Discount Seeker,Standard Growth,0.583,Medium,555.34,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000967,VIC,Organic,At Risk,Inactive / Win Back,0.931,High,38.57,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C000968,ACT,Direct,Discount Seeker,Standard Growth,0.471,Medium,279.86,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000969,WA,Referral,Discount Seeker,Standard Growth,0.353,Medium,424.71,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000970,VIC,Paid Search,High Value,Loyal High Value,0.201,Low,1276.52,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000971,VIC,Referral,High Value,Loyal High Value,0.014,Low,2237.96,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000972,VIC,Email,Discount Seeker,Inactive / Win Back,0.928,High,743.45,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000973,NSW,Referral,Growth,Loyal High Value,0.511,Medium,581.53,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000974,VIC,Email,At Risk,Inactive / Win Back,0.998,High,335.15,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000975,NSW,Email,Growth,Standard Growth,0.317,Low,938.94,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000976,VIC,Email,High Value,Loyal High Value,0.0,Low,4494.78,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000977,VIC,Direct,Discount Seeker,Standard Growth,0.5,Medium,562.9,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000978,NSW,Email,Growth,Loyal High Value,0.49,Medium,385.99,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000979,SA,Email,High Value,Loyal High Value,0.106,Low,1601.05,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000980,SA,Paid Search,New,Inactive / Win Back,0.79,High,103.33,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000981,QLD,Organic,High Value,Loyal High Value,0.049,Low,2354.97,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000982,VIC,Social,Discount Seeker,Loyal High Value,0.273,Low,1321.44,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000983,WA,Organic,Growth,Loyal High Value,0.463,Medium,456.16,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000984,NSW,Email,Growth,Inactive / Win Back,1.0,High,392.76,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000985,QLD,Paid Search,Growth,Loyal High Value,0.505,Medium,231.99,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000986,NSW,Referral,New,Inactive / Win Back,0.974,High,151.22,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000987,QLD,Paid Search,Growth,Loyal High Value,0.566,Medium,401.5,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000988,NSW,Email,New,Standard Growth,0.459,Medium,381.63,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000989,WA,Paid Search,High Value,Standard Growth,0.255,Low,587.82,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000990,SA,Paid Search,New,Inactive / Win Back,0.359,Medium,272.22,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000991,NSW,Email,Growth,Standard Growth,0.299,Low,1045.33,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000992,VIC,Direct,New,Standard Growth,0.624,Medium,217.58,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000993,ACT,Paid Search,Discount Seeker,Standard Growth,0.607,Medium,78.06,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C000994,VIC,Social,At Risk,Inactive / Win Back,0.963,High,226.62,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C000995,WA,Social,Growth,Loyal High Value,0.399,Medium,369.18,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000996,VIC,Paid Search,High Value,Inactive / Win Back,0.671,High,1409.17,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C000997,NSW,Direct,High Value,Loyal High Value,0.017,Low,3186.46,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C000998,NSW,Referral,At Risk,Inactive / Win Back,0.515,Medium,416.01,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C000999,NSW,Email,Discount Seeker,Standard Growth,0.621,Medium,799.53,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001000,QLD,Social,New,Standard Growth,0.433,Medium,241.1,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001001,VIC,Referral,Growth,Loyal High Value,0.509,Medium,554.21,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001002,VIC,Paid Search,Growth,Loyal High Value,0.53,Medium,945.24,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001003,VIC,Referral,High Value,Loyal High Value,0.0,Low,2422.5,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001004,VIC,Organic,At Risk,Inactive / Win Back,0.927,High,358.3,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001005,WA,Social,New,Inactive / Win Back,1.0,High,50.4,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001006,ACT,Paid Search,At Risk,Standard Growth,0.559,Medium,306.05,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001007,VIC,Email,Growth,Inactive / Win Back,0.977,High,619.21,0,0,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C001008,WA,Direct,Discount Seeker,Inactive / Win Back,0.528,Medium,157.82,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001009,QLD,Paid Search,New,Standard Growth,0.437,Medium,131.37,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001010,VIC,Email,Growth,Loyal High Value,0.384,Medium,505.71,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001011,SA,Direct,At Risk,Inactive / Win Back,0.849,High,232.87,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001012,NSW,Direct,At Risk,Standard Growth,0.641,Medium,21.12,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001013,NSW,Paid Search,At Risk,Standard Growth,0.668,High,79.26,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001014,WA,Referral,New,Standard Growth,0.613,Medium,125.82,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001015,VIC,Referral,Growth,Standard Growth,0.668,High,310.12,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001016,WA,Direct,Growth,Inactive / Win Back,0.904,High,460.46,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001017,SA,Referral,At Risk,Loyal High Value,0.34,Low,510.8,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001018,NSW,Organic,High Value,Loyal High Value,0.073,Low,1405.11,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001019,WA,Direct,New,Inactive / Win Back,0.796,High,279.11,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001020,VIC,Direct,New,Inactive / Win Back,0.99,High,318.13,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001021,VIC,Email,Discount Seeker,Standard Growth,0.6,Medium,427.4,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001022,VIC,Referral,At Risk,Standard Growth,0.534,Medium,279.0,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001023,SA,Direct,Growth,Inactive / Win Back,0.901,High,506.14,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001024,NSW,Organic,Growth,Inactive / Win Back,0.316,Low,719.67,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001025,VIC,Email,High Value,Loyal High Value,0.084,Low,1907.26,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001026,QLD,Paid Search,Discount Seeker,Standard Growth,0.578,Medium,694.43,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001027,QLD,Direct,Growth,Loyal High Value,0.216,Low,795.56,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001028,QLD,Organic,Growth,Standard Growth,0.28,Low,629.44,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001029,NSW,Social,At Risk,Inactive / Win Back,0.275,Low,1325.8,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001030,NSW,Organic,At Risk,Standard Growth,0.346,Low,369.45,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001031,NSW,Organic,Growth,Loyal High Value,0.328,Low,620.41,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001032,QLD,Email,Growth,Loyal High Value,0.418,Medium,472.41,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001033,NSW,Paid Search,At Risk,Loyal High Value,0.147,Low,1632.32,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001034,NSW,Social,High Value,Loyal High Value,0.011,Low,4766.02,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001035,SA,Referral,High Value,Loyal High Value,0.073,Low,1889.45,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001036,NSW,Referral,Growth,Inactive / Win Back,0.962,High,540.14,0,1,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C001037,ACT,Organic,Discount Seeker,Standard Growth,0.56,Medium,508.76,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001038,QLD,Email,High Value,Loyal High Value,0.202,Low,696.15,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001039,WA,Email,At Risk,Loyal High Value,0.337,Low,621.1,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001040,NSW,Referral,Discount Seeker,Standard Growth,0.56,Medium,598.08,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001041,NSW,Social,Discount Seeker,Standard Growth,0.467,Medium,436.42,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001042,QLD,Paid Search,Growth,Loyal High Value,0.291,Low,558.35,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001043,WA,Social,Discount Seeker,Standard Growth,0.56,Medium,544.41,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001044,QLD,Direct,New,Standard Growth,0.526,Medium,289.0,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001045,NSW,Direct,New,Inactive / Win Back,0.982,High,101.98,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001046,QLD,Paid Search,New,Standard Growth,0.599,Medium,246.26,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001047,QLD,Referral,Discount Seeker,Inactive / Win Back,0.846,High,495.23,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001048,QLD,Paid Search,At Risk,Inactive / Win Back,1.0,High,128.04,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001049,QLD,Email,New,Inactive / Win Back,0.337,Low,288.93,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001050,WA,Direct,New,Inactive / Win Back,0.992,High,62.67,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001051,VIC,Organic,High Value,Loyal High Value,0.0,Low,2544.21,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001052,NSW,Organic,High Value,Standard Growth,0.331,Low,737.3,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001053,VIC,Referral,Growth,Loyal High Value,0.281,Low,817.3,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001054,NSW,Email,New,Inactive / Win Back,0.76,High,466.42,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001055,VIC,Social,Growth,Loyal High Value,0.313,Low,962.49,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001056,VIC,Email,Growth,Loyal High Value,0.282,Low,1147.41,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001057,NSW,Organic,At Risk,Loyal High Value,0.298,Low,845.07,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001058,NSW,Organic,At Risk,Standard Growth,0.492,Medium,336.55,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001059,NSW,Direct,At Risk,Standard Growth,0.605,Medium,162.89,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001060,QLD,Email,Growth,Standard Growth,0.326,Low,505.15,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001061,SA,Email,New,Standard Growth,0.61,Medium,340.16,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001062,NSW,Organic,Growth,Loyal High Value,0.419,Medium,878.44,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001063,SA,Social,Growth,Loyal High Value,0.549,Medium,869.19,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001064,VIC,Referral,Growth,Loyal High Value,0.104,Low,1808.22,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001065,NSW,Referral,Growth,Loyal High Value,0.415,Medium,774.58,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001066,NSW,Email,Growth,Inactive / Win Back,0.857,High,446.86,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001067,VIC,Referral,At Risk,Inactive / Win Back,0.846,High,332.78,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001068,QLD,Organic,High Value,Loyal High Value,0.0,Low,2966.03,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001069,QLD,Organic,New,Inactive / Win Back,0.927,High,587.79,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C001070,NSW,Email,Discount Seeker,Inactive / Win Back,0.914,High,389.5,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001071,NSW,Email,Growth,Loyal High Value,0.673,High,481.23,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001072,VIC,Direct,Discount Seeker,Standard Growth,0.48,Medium,360.89,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001073,NSW,Email,Growth,Standard Growth,0.381,Medium,458.1,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001074,NSW,Social,Discount Seeker,Loyal High Value,0.187,Low,992.82,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001075,NSW,Referral,Growth,Standard Growth,0.402,Medium,380.89,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001076,QLD,Email,Growth,Loyal High Value,0.383,Medium,615.37,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001077,SA,Paid Search,High Value,Loyal High Value,0.038,Low,3156.39,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001078,VIC,Direct,Discount Seeker,Loyal High Value,0.165,Low,1597.63,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001079,SA,Paid Search,At Risk,Standard Growth,0.582,Medium,285.13,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001080,NSW,Organic,Growth,Loyal High Value,0.384,Medium,724.98,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001081,VIC,Referral,New,Inactive / Win Back,0.818,High,170.5,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001082,NSW,Email,New,Inactive / Win Back,0.702,High,50.61,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001083,QLD,Paid Search,At Risk,Inactive / Win Back,0.902,High,691.04,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C001084,ACT,Referral,At Risk,Inactive / Win Back,0.669,High,260.98,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001085,VIC,Organic,Discount Seeker,Loyal High Value,0.422,Medium,487.26,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001086,NSW,Social,New,Inactive / Win Back,1.0,High,187.98,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001087,QLD,Direct,At Risk,Standard Growth,0.75,High,75.76,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001088,NSW,Referral,Growth,Loyal High Value,0.118,Low,1167.44,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001089,WA,Referral,Growth,Inactive / Win Back,0.807,High,637.82,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C001090,VIC,Social,High Value,Loyal High Value,0.125,Low,910.24,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001091,VIC,Referral,At Risk,Inactive / Win Back,0.889,High,29.42,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001092,VIC,Organic,New,Standard Growth,0.489,Medium,40.91,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001093,VIC,Organic,High Value,Loyal High Value,0.125,Low,1935.22,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001094,NSW,Social,Discount Seeker,Inactive / Win Back,0.697,High,161.64,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001095,QLD,Direct,Discount Seeker,Standard Growth,0.765,High,22.38,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001096,NSW,Email,High Value,Loyal High Value,0.037,Low,1967.29,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001097,QLD,Paid Search,At Risk,Standard Growth,0.431,Medium,420.05,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001098,WA,Email,Growth,Loyal High Value,0.606,Medium,280.2,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001099,QLD,Referral,High Value,Loyal High Value,0.227,Low,1601.61,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001100,VIC,Paid Search,Discount Seeker,Standard Growth,0.5,Medium,271.16,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001101,VIC,Social,New,Standard Growth,0.476,Medium,472.91,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001102,NSW,Social,High Value,Loyal High Value,0.027,Low,4653.43,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001103,QLD,Direct,New,Inactive / Win Back,0.956,High,128.77,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001104,NSW,Paid Search,Discount Seeker,Inactive / Win Back,0.339,Low,815.38,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001105,VIC,Organic,High Value,Loyal High Value,0.096,Low,1837.14,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001106,NSW,Paid Search,Growth,Loyal High Value,0.747,High,72.86,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001107,NSW,Referral,Discount Seeker,Standard Growth,0.586,Medium,212.24,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001108,VIC,Organic,Growth,Standard Growth,0.623,Medium,500.45,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001109,NSW,Social,At Risk,Standard Growth,0.788,High,571.42,1,1,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C001110,QLD,Paid Search,New,Standard Growth,0.805,High,159.58,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001111,NSW,Email,At Risk,Standard Growth,0.549,Medium,569.65,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001112,NSW,Direct,Growth,Standard Growth,0.207,Low,736.37,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001113,VIC,Email,At Risk,Standard Growth,0.69,High,331.11,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001114,NSW,Direct,Growth,Standard Growth,0.822,High,97.35,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001115,NSW,Referral,Growth,Loyal High Value,0.535,Medium,483.46,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001116,QLD,Email,High Value,Loyal High Value,0.568,Medium,1049.6,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001117,NSW,Paid Search,High Value,Loyal High Value,0.363,Medium,860.08,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001118,WA,Paid Search,New,Inactive / Win Back,1.0,High,382.23,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001119,NSW,Email,Discount Seeker,Standard Growth,0.449,Medium,113.23,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001120,NSW,Paid Search,Growth,Loyal High Value,0.52,Medium,660.8,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001121,QLD,Referral,Discount Seeker,Standard Growth,0.633,Medium,119.08,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001122,NSW,Organic,Growth,Loyal High Value,0.642,Medium,205.07,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001123,NSW,Referral,Discount Seeker,Standard Growth,0.437,Medium,231.14,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001124,NSW,Direct,Growth,Inactive / Win Back,0.306,Low,728.01,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001125,NSW,Referral,At Risk,Standard Growth,0.764,High,502.56,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001126,WA,Direct,At Risk,Standard Growth,0.402,Medium,457.12,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001127,NSW,Paid Search,Discount Seeker,Standard Growth,0.183,Low,689.95,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001128,QLD,Organic,Growth,Loyal High Value,0.528,Medium,205.67,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001129,SA,Paid Search,Growth,Inactive / Win Back,0.562,Medium,431.44,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001130,VIC,Social,New,Standard Growth,0.727,High,133.38,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001131,SA,Paid Search,Growth,Loyal High Value,0.426,Medium,625.52,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001132,NSW,Direct,Growth,Standard Growth,0.359,Medium,634.24,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001133,SA,Paid Search,High Value,Loyal High Value,0.105,Low,1927.53,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001134,NSW,Paid Search,Discount Seeker,Standard Growth,0.377,Medium,789.61,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001135,QLD,Organic,Discount Seeker,Inactive / Win Back,0.999,High,100.72,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001136,VIC,Paid Search,At Risk,Inactive / Win Back,0.82,High,810.56,0,0,Priority retention offer + service recovery,VIP Save Offer,Paid Social / Retargeting,Personalised discount + service recovery,P1
+C001137,VIC,Organic,Growth,Loyal High Value,0.456,Medium,740.46,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001138,QLD,Email,Growth,Inactive / Win Back,0.429,Medium,554.08,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001139,QLD,Social,New,Standard Growth,0.648,Medium,222.2,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001140,NSW,Organic,At Risk,Inactive / Win Back,0.792,High,796.46,1,0,Priority retention offer + service recovery,VIP Save Offer,Email,Personalised discount + service recovery,P1
+C001141,NSW,Direct,Growth,Loyal High Value,0.157,Low,1732.53,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001142,QLD,Email,Discount Seeker,Inactive / Win Back,0.926,High,379.59,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001143,QLD,Organic,Growth,Standard Growth,0.821,High,292.36,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001144,SA,Organic,At Risk,Loyal High Value,0.086,Low,1359.19,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001145,QLD,Social,High Value,Standard Growth,0.453,Medium,1249.01,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001146,SA,Direct,At Risk,Inactive / Win Back,1.0,High,353.39,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001147,QLD,Referral,New,Standard Growth,0.488,Medium,561.28,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001148,NSW,Referral,Discount Seeker,Inactive / Win Back,0.947,High,274.43,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001149,NSW,Organic,High Value,Loyal High Value,0.086,Low,2754.16,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001150,QLD,Paid Search,Discount Seeker,Standard Growth,0.662,High,507.21,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001151,QLD,Direct,Growth,Inactive / Win Back,0.465,Medium,396.09,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001152,NSW,Email,Growth,Standard Growth,0.688,High,214.56,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001153,NSW,Paid Search,New,Loyal High Value,0.276,Low,597.32,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001154,SA,Paid Search,At Risk,Standard Growth,0.4,Medium,320.99,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001155,VIC,Direct,Discount Seeker,Standard Growth,0.355,Medium,655.84,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001156,VIC,Organic,New,Standard Growth,0.56,Medium,315.8,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001157,VIC,Organic,High Value,Loyal High Value,0.0,Low,1505.26,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001158,NSW,Organic,Growth,Loyal High Value,0.399,Medium,386.14,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001159,NSW,Organic,High Value,Loyal High Value,0.074,Low,1475.38,0,1,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001160,NSW,Referral,Discount Seeker,Loyal High Value,0.188,Low,1093.88,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001161,NSW,Organic,At Risk,Inactive / Win Back,0.867,High,479.39,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001162,QLD,Referral,New,Inactive / Win Back,0.989,High,40.34,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001163,VIC,Referral,High Value,Loyal High Value,0.105,Low,1518.19,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001164,WA,Organic,Growth,Loyal High Value,0.55,Medium,434.57,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001165,WA,Social,Discount Seeker,Inactive / Win Back,0.824,High,214.35,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001166,NSW,Email,Growth,Standard Growth,0.349,Low,335.34,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001167,QLD,Paid Search,At Risk,Inactive / Win Back,1.0,High,164.68,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001168,VIC,Referral,New,Standard Growth,0.404,Medium,383.24,0,1,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001169,WA,Direct,Discount Seeker,Standard Growth,0.402,Medium,467.47,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001170,NSW,Direct,Growth,Loyal High Value,0.152,Low,838.62,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001171,QLD,Email,Growth,Loyal High Value,0.326,Low,745.84,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001172,VIC,Direct,High Value,Loyal High Value,0.0,Low,4372.36,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001173,NSW,Social,Growth,Standard Growth,0.597,Medium,331.49,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001174,NSW,Direct,Growth,Loyal High Value,0.613,Medium,574.16,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001175,QLD,Paid Search,New,Standard Growth,0.629,Medium,183.81,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001176,QLD,Paid Search,New,Inactive / Win Back,0.967,High,370.38,0,1,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001177,NSW,Referral,High Value,Loyal High Value,0.001,Low,2486.88,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001178,QLD,Organic,Growth,Loyal High Value,0.208,Low,811.82,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001179,VIC,Social,Growth,Loyal High Value,0.296,Low,707.59,0,0,Maintain loyalty engagement,Loyalty Maintain,Paid Social / Retargeting,Loyalty points reminder,P4
+C001180,QLD,Referral,High Value,Loyal High Value,0.028,Low,3985.14,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001181,NSW,Social,At Risk,Inactive / Win Back,1.0,High,48.67,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001182,SA,Organic,High Value,Loyal High Value,0.369,Medium,1160.69,0,0,Personalised nurture journey,Nurture Journey,Paid Social / Retargeting,Education/content + soft offer,P3
+C001183,NSW,Direct,Growth,Standard Growth,0.784,High,269.8,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001184,NSW,Direct,Growth,Loyal High Value,0.0,Low,2085.01,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001185,NSW,Organic,At Risk,Standard Growth,0.283,Low,579.94,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001186,NSW,Referral,Discount Seeker,Standard Growth,0.622,Medium,285.6,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001187,VIC,Organic,Growth,Loyal High Value,0.215,Low,892.19,1,1,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001188,NSW,Email,Discount Seeker,Loyal High Value,0.291,Low,842.12,1,0,Maintain loyalty engagement,Loyalty Maintain,Email,Loyalty points reminder,P4
+C001189,WA,Paid Search,New,Standard Growth,0.534,Medium,70.18,1,0,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001190,NSW,Referral,At Risk,Inactive / Win Back,0.813,High,310.9,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001191,NSW,Social,Growth,Inactive / Win Back,0.829,High,385.43,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001192,NSW,Email,At Risk,Inactive / Win Back,0.705,High,263.45,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001193,NSW,Referral,At Risk,Inactive / Win Back,1.0,High,465.14,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001194,NSW,Organic,At Risk,Inactive / Win Back,0.681,High,133.77,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2
+C001195,VIC,Organic,Discount Seeker,Inactive / Win Back,0.783,High,395.75,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001196,VIC,Organic,Discount Seeker,Standard Growth,0.703,High,400.1,1,0,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001197,VIC,Organic,Growth,Inactive / Win Back,0.768,High,379.97,1,1,Win-back campaign,Win Back Offer,Email,Limited-time comeback offer,P2
+C001198,VIC,Social,New,Standard Growth,0.611,Medium,45.72,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001199,VIC,Email,Discount Seeker,Standard Growth,0.608,Medium,1082.3,1,1,Personalised nurture journey,Nurture Journey,Email,Education/content + soft offer,P3
+C001200,NSW,Direct,New,Inactive / Win Back,0.955,High,377.86,0,0,Win-back campaign,Win Back Offer,Paid Social / Retargeting,Limited-time comeback offer,P2

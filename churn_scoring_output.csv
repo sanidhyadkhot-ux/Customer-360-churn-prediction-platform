@@ -1,0 +1,1201 @@
+customer_id,churn_probability,churn_risk_band,clv_proxy,recommended_action
+C000001,0.473,Medium,430.65,Personalised nurture journey
+C000002,0.493,Medium,446.74,Personalised nurture journey
+C000003,0.277,Low,1050.21,Maintain loyalty engagement
+C000004,0.784,High,91.65,Win-back campaign
+C000005,0.036,Low,1358.0,Maintain loyalty engagement
+C000006,0.355,Medium,510.02,Personalised nurture journey
+C000007,1.0,High,111.38,Win-back campaign
+C000008,0.301,Low,539.75,Maintain loyalty engagement
+C000009,0.407,Medium,705.77,Personalised nurture journey
+C000010,0.26,Low,917.86,Maintain loyalty engagement
+C000011,0.07,Low,2898.61,Maintain loyalty engagement
+C000012,0.461,Medium,556.96,Personalised nurture journey
+C000013,0.624,Medium,388.48,Personalised nurture journey
+C000014,0.165,Low,1685.19,Maintain loyalty engagement
+C000015,0.166,Low,1003.34,Maintain loyalty engagement
+C000016,0.0,Low,2021.39,Maintain loyalty engagement
+C000017,0.394,Medium,958.28,Personalised nurture journey
+C000018,0.512,Medium,328.58,Personalised nurture journey
+C000019,0.354,Medium,538.25,Personalised nurture journey
+C000020,0.681,High,554.51,Priority retention offer + service recovery
+C000021,0.689,High,558.47,Priority retention offer + service recovery
+C000022,0.124,Low,1570.31,Maintain loyalty engagement
+C000023,0.272,Low,770.3,Maintain loyalty engagement
+C000024,0.986,High,630.24,Priority retention offer + service recovery
+C000025,0.762,High,369.54,Win-back campaign
+C000026,0.56,Medium,401.44,Personalised nurture journey
+C000027,0.041,Low,3189.2,Maintain loyalty engagement
+C000028,0.869,High,191.13,Win-back campaign
+C000029,0.865,High,86.23,Win-back campaign
+C000030,0.465,Medium,242.17,Personalised nurture journey
+C000031,0.473,Medium,378.48,Personalised nurture journey
+C000032,0.21,Low,971.08,Maintain loyalty engagement
+C000033,0.497,Medium,573.4,Personalised nurture journey
+C000034,0.075,Low,2718.43,Maintain loyalty engagement
+C000035,0.206,Low,1435.97,Maintain loyalty engagement
+C000036,0.625,Medium,592.22,Personalised nurture journey
+C000037,0.92,High,361.44,Win-back campaign
+C000038,0.281,Low,706.08,Maintain loyalty engagement
+C000039,0.618,Medium,68.42,Personalised nurture journey
+C000040,0.0,Low,2346.83,Maintain loyalty engagement
+C000041,0.608,Medium,662.78,Personalised nurture journey
+C000042,0.801,High,178.72,Win-back campaign
+C000043,0.587,Medium,302.65,Personalised nurture journey
+C000044,0.761,High,213.13,Win-back campaign
+C000045,0.521,Medium,269.28,Personalised nurture journey
+C000046,0.697,High,299.11,Win-back campaign
+C000047,0.077,Low,2471.93,Maintain loyalty engagement
+C000048,0.54,Medium,849.65,Personalised nurture journey
+C000049,0.417,Medium,358.32,Personalised nurture journey
+C000050,1.0,High,682.7,Priority retention offer + service recovery
+C000051,0.522,Medium,611.9,Personalised nurture journey
+C000052,0.529,Medium,164.14,Personalised nurture journey
+C000053,1.0,High,77.67,Win-back campaign
+C000054,0.274,Low,551.74,Maintain loyalty engagement
+C000055,0.267,Low,1788.33,Maintain loyalty engagement
+C000056,0.643,Medium,38.24,Personalised nurture journey
+C000057,0.674,High,510.85,Win-back campaign
+C000058,0.599,Medium,374.06,Personalised nurture journey
+C000059,0.336,Low,455.49,Maintain loyalty engagement
+C000060,0.492,Medium,210.88,Personalised nurture journey
+C000061,0.853,High,615.26,Priority retention offer + service recovery
+C000062,0.464,Medium,424.88,Personalised nurture journey
+C000063,0.303,Low,485.58,Maintain loyalty engagement
+C000064,0.701,High,376.0,Win-back campaign
+C000065,0.555,Medium,502.76,Personalised nurture journey
+C000066,0.858,High,232.03,Win-back campaign
+C000067,0.122,Low,1386.32,Maintain loyalty engagement
+C000068,0.497,Medium,755.69,Personalised nurture journey
+C000069,0.045,Low,2209.49,Maintain loyalty engagement
+C000070,0.673,High,419.76,Win-back campaign
+C000071,0.388,Medium,516.0,Personalised nurture journey
+C000072,0.0,Low,3808.87,Maintain loyalty engagement
+C000073,0.669,High,246.08,Win-back campaign
+C000074,0.939,High,462.5,Win-back campaign
+C000075,0.143,Low,967.09,Maintain loyalty engagement
+C000076,0.575,Medium,441.79,Personalised nurture journey
+C000077,0.603,Medium,52.56,Personalised nurture journey
+C000078,0.357,Medium,1216.6,Personalised nurture journey
+C000079,0.159,Low,1244.71,Maintain loyalty engagement
+C000080,0.436,Medium,335.02,Personalised nurture journey
+C000081,0.628,Medium,480.97,Personalised nurture journey
+C000082,0.889,High,454.52,Win-back campaign
+C000083,0.34,Low,962.36,Maintain loyalty engagement
+C000084,0.0,Low,2536.87,Maintain loyalty engagement
+C000085,0.202,Low,1261.83,Maintain loyalty engagement
+C000086,0.377,Medium,383.68,Personalised nurture journey
+C000087,0.353,Medium,1311.19,Personalised nurture journey
+C000088,0.0,Low,3316.67,Maintain loyalty engagement
+C000089,1.0,High,401.81,Win-back campaign
+C000090,0.713,High,325.16,Win-back campaign
+C000091,0.805,High,279.48,Win-back campaign
+C000092,0.83,High,369.29,Win-back campaign
+C000093,0.482,Medium,683.28,Personalised nurture journey
+C000094,0.454,Medium,321.42,Personalised nurture journey
+C000095,0.51,Medium,130.61,Personalised nurture journey
+C000096,0.495,Medium,560.03,Personalised nurture journey
+C000097,0.845,High,190.76,Win-back campaign
+C000098,0.457,Medium,200.55,Personalised nurture journey
+C000099,0.972,High,91.48,Win-back campaign
+C000100,0.17,Low,990.32,Maintain loyalty engagement
+C000101,0.431,Medium,679.55,Personalised nurture journey
+C000102,0.335,Low,847.77,Maintain loyalty engagement
+C000103,0.754,High,270.33,Win-back campaign
+C000104,0.679,High,1206.97,Priority retention offer + service recovery
+C000105,0.403,Medium,1028.66,Personalised nurture journey
+C000106,0.645,Medium,276.96,Personalised nurture journey
+C000107,0.292,Low,801.23,Maintain loyalty engagement
+C000108,0.687,High,779.45,Priority retention offer + service recovery
+C000109,0.843,High,257.55,Win-back campaign
+C000110,0.733,High,452.89,Win-back campaign
+C000111,0.715,High,229.4,Win-back campaign
+C000112,0.338,Low,1085.11,Maintain loyalty engagement
+C000113,0.897,High,287.5,Win-back campaign
+C000114,0.381,Medium,520.6,Personalised nurture journey
+C000115,0.414,Medium,513.88,Personalised nurture journey
+C000116,0.387,Medium,231.68,Personalised nurture journey
+C000117,1.0,High,93.21,Win-back campaign
+C000118,0.341,Low,737.19,Maintain loyalty engagement
+C000119,0.985,High,164.4,Win-back campaign
+C000120,0.884,High,234.96,Win-back campaign
+C000121,0.165,Low,1555.43,Maintain loyalty engagement
+C000122,0.875,High,132.69,Win-back campaign
+C000123,0.804,High,97.59,Win-back campaign
+C000124,1.0,High,327.75,Win-back campaign
+C000125,0.069,Low,2701.2,Maintain loyalty engagement
+C000126,0.0,Low,5101.78,Maintain loyalty engagement
+C000127,0.476,Medium,631.15,Personalised nurture journey
+C000128,0.774,High,315.53,Win-back campaign
+C000129,0.536,Medium,624.75,Personalised nurture journey
+C000130,0.746,High,575.03,Priority retention offer + service recovery
+C000131,0.576,Medium,565.22,Personalised nurture journey
+C000132,0.226,Low,664.41,Maintain loyalty engagement
+C000133,0.552,Medium,341.24,Personalised nurture journey
+C000134,0.353,Medium,689.42,Personalised nurture journey
+C000135,0.189,Low,1193.98,Maintain loyalty engagement
+C000136,0.32,Low,741.48,Maintain loyalty engagement
+C000137,0.092,Low,1919.83,Maintain loyalty engagement
+C000138,0.298,Low,663.61,Maintain loyalty engagement
+C000139,0.512,Medium,55.02,Personalised nurture journey
+C000140,0.276,Low,774.87,Maintain loyalty engagement
+C000141,0.405,Medium,610.57,Personalised nurture journey
+C000142,0.361,Medium,913.41,Personalised nurture journey
+C000143,1.0,High,323.92,Win-back campaign
+C000144,0.569,Medium,319.2,Personalised nurture journey
+C000145,0.311,Low,915.6,Maintain loyalty engagement
+C000146,0.816,High,205.68,Win-back campaign
+C000147,0.264,Low,816.8,Maintain loyalty engagement
+C000148,0.588,Medium,259.15,Personalised nurture journey
+C000149,0.979,High,261.52,Win-back campaign
+C000150,0.758,High,438.2,Win-back campaign
+C000151,0.694,High,266.78,Win-back campaign
+C000152,0.381,Medium,312.81,Personalised nurture journey
+C000153,1.0,High,73.12,Win-back campaign
+C000154,0.99,High,228.34,Win-back campaign
+C000155,0.602,Medium,489.79,Personalised nurture journey
+C000156,0.85,High,150.06,Win-back campaign
+C000157,0.308,Low,1287.08,Maintain loyalty engagement
+C000158,0.836,High,137.63,Win-back campaign
+C000159,0.282,Low,1084.01,Maintain loyalty engagement
+C000160,0.443,Medium,417.64,Personalised nurture journey
+C000161,0.707,High,23.13,Win-back campaign
+C000162,0.029,Low,4620.3,Maintain loyalty engagement
+C000163,0.981,High,58.84,Win-back campaign
+C000164,0.254,Low,1167.9,Maintain loyalty engagement
+C000165,0.072,Low,2248.34,Maintain loyalty engagement
+C000166,0.0,Low,3947.26,Maintain loyalty engagement
+C000167,0.198,Low,1167.93,Maintain loyalty engagement
+C000168,0.479,Medium,86.87,Personalised nurture journey
+C000169,1.0,High,117.84,Win-back campaign
+C000170,0.872,High,290.77,Win-back campaign
+C000171,0.339,Low,379.07,Maintain loyalty engagement
+C000172,0.362,Medium,1237.19,Personalised nurture journey
+C000173,0.461,Medium,731.05,Personalised nurture journey
+C000174,0.925,High,403.47,Win-back campaign
+C000175,1.0,High,242.95,Win-back campaign
+C000176,0.522,Medium,458.46,Personalised nurture journey
+C000177,0.815,High,536.56,Priority retention offer + service recovery
+C000178,0.285,Low,627.08,Maintain loyalty engagement
+C000179,0.948,High,104.1,Win-back campaign
+C000180,0.469,Medium,288.18,Personalised nurture journey
+C000181,0.342,Low,1203.17,Maintain loyalty engagement
+C000182,0.507,Medium,142.32,Personalised nurture journey
+C000183,0.817,High,359.03,Win-back campaign
+C000184,0.727,High,590.03,Priority retention offer + service recovery
+C000185,0.469,Medium,298.62,Personalised nurture journey
+C000186,0.418,Medium,443.54,Personalised nurture journey
+C000187,0.376,Medium,394.05,Personalised nurture journey
+C000188,0.286,Low,672.34,Maintain loyalty engagement
+C000189,0.727,High,262.27,Win-back campaign
+C000190,0.846,High,267.69,Win-back campaign
+C000191,0.185,Low,1540.2,Maintain loyalty engagement
+C000192,0.068,Low,2263.82,Maintain loyalty engagement
+C000193,0.322,Low,352.75,Maintain loyalty engagement
+C000194,0.446,Medium,713.17,Personalised nurture journey
+C000195,0.434,Medium,364.95,Personalised nurture journey
+C000196,0.514,Medium,264.18,Personalised nurture journey
+C000197,0.289,Low,633.1,Maintain loyalty engagement
+C000198,0.454,Medium,655.92,Personalised nurture journey
+C000199,0.396,Medium,576.33,Personalised nurture journey
+C000200,1.0,High,43.96,Win-back campaign
+C000201,0.384,Medium,496.76,Personalised nurture journey
+C000202,0.183,Low,1815.88,Maintain loyalty engagement
+C000203,0.508,Medium,423.31,Personalised nurture journey
+C000204,0.198,Low,743.65,Maintain loyalty engagement
+C000205,0.564,Medium,718.58,Personalised nurture journey
+C000206,0.549,Medium,424.32,Personalised nurture journey
+C000207,0.075,Low,2416.18,Maintain loyalty engagement
+C000208,0.026,Low,1757.07,Maintain loyalty engagement
+C000209,0.887,High,19.82,Win-back campaign
+C000210,0.0,Low,4215.85,Maintain loyalty engagement
+C000211,0.857,High,209.91,Win-back campaign
+C000212,0.735,High,179.58,Win-back campaign
+C000213,0.275,Low,1363.12,Maintain loyalty engagement
+C000214,0.882,High,452.26,Win-back campaign
+C000215,0.604,Medium,163.59,Personalised nurture journey
+C000216,0.366,Medium,618.61,Personalised nurture journey
+C000217,0.467,Medium,432.18,Personalised nurture journey
+C000218,0.432,Medium,328.51,Personalised nurture journey
+C000219,0.148,Low,1762.94,Maintain loyalty engagement
+C000220,0.463,Medium,254.9,Personalised nurture journey
+C000221,0.429,Medium,690.88,Personalised nurture journey
+C000222,0.498,Medium,328.19,Personalised nurture journey
+C000223,0.835,High,120.11,Win-back campaign
+C000224,0.824,High,103.38,Win-back campaign
+C000225,0.338,Low,672.22,Maintain loyalty engagement
+C000226,0.36,Medium,496.13,Personalised nurture journey
+C000227,0.314,Low,899.22,Maintain loyalty engagement
+C000228,0.271,Low,543.61,Maintain loyalty engagement
+C000229,0.855,High,389.51,Win-back campaign
+C000230,0.558,Medium,289.45,Personalised nurture journey
+C000231,0.609,Medium,554.67,Personalised nurture journey
+C000232,0.617,Medium,551.89,Personalised nurture journey
+C000233,0.286,Low,1196.74,Maintain loyalty engagement
+C000234,0.657,High,174.0,Win-back campaign
+C000235,0.865,High,338.58,Win-back campaign
+C000236,0.452,Medium,709.63,Personalised nurture journey
+C000237,0.68,High,743.18,Priority retention offer + service recovery
+C000238,0.478,Medium,341.96,Personalised nurture journey
+C000239,0.771,High,176.36,Win-back campaign
+C000240,0.273,Low,745.93,Maintain loyalty engagement
+C000241,0.236,Low,917.14,Maintain loyalty engagement
+C000242,0.452,Medium,1462.27,Personalised nurture journey
+C000243,0.25,Low,826.44,Maintain loyalty engagement
+C000244,0.693,High,24.17,Win-back campaign
+C000245,0.371,Medium,388.27,Personalised nurture journey
+C000246,0.824,High,242.5,Win-back campaign
+C000247,0.018,Low,3132.83,Maintain loyalty engagement
+C000248,0.396,Medium,438.28,Personalised nurture journey
+C000249,0.841,High,380.34,Win-back campaign
+C000250,0.157,Low,958.88,Maintain loyalty engagement
+C000251,0.51,Medium,84.37,Personalised nurture journey
+C000252,0.425,Medium,441.02,Personalised nurture journey
+C000253,0.001,Low,3603.49,Maintain loyalty engagement
+C000254,0.835,High,100.72,Win-back campaign
+C000255,0.296,Low,708.24,Maintain loyalty engagement
+C000256,0.275,Low,698.71,Maintain loyalty engagement
+C000257,0.701,High,277.96,Win-back campaign
+C000258,0.947,High,206.51,Win-back campaign
+C000259,0.841,High,281.92,Win-back campaign
+C000260,1.0,High,351.39,Win-back campaign
+C000261,0.69,High,361.11,Win-back campaign
+C000262,0.489,Medium,233.38,Personalised nurture journey
+C000263,0.644,Medium,468.64,Personalised nurture journey
+C000264,1.0,High,46.47,Win-back campaign
+C000265,0.39,Medium,961.38,Personalised nurture journey
+C000266,0.621,Medium,377.59,Personalised nurture journey
+C000267,0.447,Medium,145.89,Personalised nurture journey
+C000268,0.199,Low,993.02,Maintain loyalty engagement
+C000269,0.278,Low,1063.1,Maintain loyalty engagement
+C000270,0.061,Low,2042.34,Maintain loyalty engagement
+C000271,0.928,High,196.04,Win-back campaign
+C000272,0.781,High,146.38,Win-back campaign
+C000273,0.881,High,141.89,Win-back campaign
+C000274,0.594,Medium,173.11,Personalised nurture journey
+C000275,0.246,Low,785.9,Maintain loyalty engagement
+C000276,0.351,Medium,694.07,Personalised nurture journey
+C000277,0.308,Low,483.74,Maintain loyalty engagement
+C000278,0.317,Low,956.39,Maintain loyalty engagement
+C000279,0.3,Low,887.33,Maintain loyalty engagement
+C000280,0.685,High,289.1,Win-back campaign
+C000281,0.748,High,65.54,Win-back campaign
+C000282,0.555,Medium,481.89,Personalised nurture journey
+C000283,0.116,Low,1688.5,Maintain loyalty engagement
+C000284,0.567,Medium,493.25,Personalised nurture journey
+C000285,0.025,Low,3560.08,Maintain loyalty engagement
+C000286,0.607,Medium,581.61,Personalised nurture journey
+C000287,0.496,Medium,432.65,Personalised nurture journey
+C000288,0.375,Medium,327.7,Personalised nurture journey
+C000289,0.868,High,66.46,Win-back campaign
+C000290,0.685,High,80.77,Win-back campaign
+C000291,0.595,Medium,200.33,Personalised nurture journey
+C000292,0.657,High,190.57,Win-back campaign
+C000293,0.539,Medium,510.48,Personalised nurture journey
+C000294,0.108,Low,2473.86,Maintain loyalty engagement
+C000295,0.717,High,262.89,Win-back campaign
+C000296,0.754,High,481.8,Win-back campaign
+C000297,1.0,High,51.4,Win-back campaign
+C000298,0.621,Medium,568.84,Personalised nurture journey
+C000299,0.706,High,280.84,Win-back campaign
+C000300,0.51,Medium,940.04,Personalised nurture journey
+C000301,0.512,Medium,336.01,Personalised nurture journey
+C000302,0.107,Low,1570.9,Maintain loyalty engagement
+C000303,0.496,Medium,485.23,Personalised nurture journey
+C000304,0.621,Medium,1447.32,Personalised nurture journey
+C000305,0.166,Low,1442.56,Maintain loyalty engagement
+C000306,0.285,Low,696.19,Maintain loyalty engagement
+C000307,0.461,Medium,381.48,Personalised nurture journey
+C000308,0.336,Low,713.64,Maintain loyalty engagement
+C000309,0.921,High,106.91,Win-back campaign
+C000310,0.319,Low,699.85,Maintain loyalty engagement
+C000311,0.419,Medium,1084.54,Personalised nurture journey
+C000312,0.894,High,281.79,Win-back campaign
+C000313,0.537,Medium,249.45,Personalised nurture journey
+C000314,0.385,Medium,603.82,Personalised nurture journey
+C000315,0.01,Low,2223.02,Maintain loyalty engagement
+C000316,0.542,Medium,257.61,Personalised nurture journey
+C000317,0.086,Low,3171.1,Maintain loyalty engagement
+C000318,0.261,Low,1278.0,Maintain loyalty engagement
+C000319,0.365,Medium,609.46,Personalised nurture journey
+C000320,0.27,Low,606.61,Maintain loyalty engagement
+C000321,0.915,High,80.98,Win-back campaign
+C000322,0.418,Medium,572.88,Personalised nurture journey
+C000323,0.363,Medium,877.56,Personalised nurture journey
+C000324,0.468,Medium,209.76,Personalised nurture journey
+C000325,0.14,Low,1400.13,Maintain loyalty engagement
+C000326,0.025,Low,3201.15,Maintain loyalty engagement
+C000327,0.995,High,441.49,Win-back campaign
+C000328,0.536,Medium,209.45,Personalised nurture journey
+C000329,0.46,Medium,381.83,Personalised nurture journey
+C000330,0.723,High,303.05,Win-back campaign
+C000331,0.289,Low,498.61,Maintain loyalty engagement
+C000332,0.137,Low,1457.58,Maintain loyalty engagement
+C000333,0.3,Low,655.4,Maintain loyalty engagement
+C000334,0.5,Medium,542.15,Personalised nurture journey
+C000335,0.875,High,296.85,Win-back campaign
+C000336,0.664,High,79.36,Win-back campaign
+C000337,0.649,Medium,232.19,Personalised nurture journey
+C000338,0.578,Medium,275.64,Personalised nurture journey
+C000339,0.359,Medium,287.74,Personalised nurture journey
+C000340,0.746,High,251.63,Win-back campaign
+C000341,0.027,Low,2307.48,Maintain loyalty engagement
+C000342,0.396,Medium,1125.0,Personalised nurture journey
+C000343,0.764,High,221.1,Win-back campaign
+C000344,0.94,High,180.53,Win-back campaign
+C000345,0.688,High,590.16,Priority retention offer + service recovery
+C000346,0.001,Low,3295.39,Maintain loyalty engagement
+C000347,0.92,High,272.41,Win-back campaign
+C000348,0.208,Low,992.39,Maintain loyalty engagement
+C000349,0.445,Medium,604.34,Personalised nurture journey
+C000350,0.002,Low,2608.34,Maintain loyalty engagement
+C000351,0.719,High,148.42,Win-back campaign
+C000352,0.598,Medium,89.24,Personalised nurture journey
+C000353,0.737,High,82.03,Win-back campaign
+C000354,0.46,Medium,207.05,Personalised nurture journey
+C000355,0.465,Medium,622.98,Personalised nurture journey
+C000356,0.413,Medium,615.46,Personalised nurture journey
+C000357,0.986,High,441.3,Win-back campaign
+C000358,0.236,Low,979.31,Maintain loyalty engagement
+C000359,0.247,Low,903.18,Maintain loyalty engagement
+C000360,0.654,High,392.8,Win-back campaign
+C000361,0.426,Medium,284.0,Personalised nurture journey
+C000362,0.999,High,48.74,Win-back campaign
+C000363,0.962,High,717.82,Priority retention offer + service recovery
+C000364,0.49,Medium,387.35,Personalised nurture journey
+C000365,0.162,Low,3023.44,Maintain loyalty engagement
+C000366,0.116,Low,1554.31,Maintain loyalty engagement
+C000367,0.806,High,704.85,Priority retention offer + service recovery
+C000368,0.301,Low,784.13,Maintain loyalty engagement
+C000369,0.0,Low,4317.42,Maintain loyalty engagement
+C000370,0.431,Medium,350.9,Personalised nurture journey
+C000371,0.441,Medium,611.6,Personalised nurture journey
+C000372,0.257,Low,738.82,Maintain loyalty engagement
+C000373,0.653,High,578.76,Priority retention offer + service recovery
+C000374,0.105,Low,2275.38,Maintain loyalty engagement
+C000375,0.761,High,818.8,Priority retention offer + service recovery
+C000376,0.332,Low,852.81,Maintain loyalty engagement
+C000377,0.875,High,179.68,Win-back campaign
+C000378,0.415,Medium,684.17,Personalised nurture journey
+C000379,1.0,High,242.79,Win-back campaign
+C000380,0.49,Medium,662.71,Personalised nurture journey
+C000381,0.272,Low,840.86,Maintain loyalty engagement
+C000382,0.495,Medium,351.48,Personalised nurture journey
+C000383,0.527,Medium,543.4,Personalised nurture journey
+C000384,0.545,Medium,561.9,Personalised nurture journey
+C000385,0.163,Low,2088.35,Maintain loyalty engagement
+C000386,0.097,Low,1703.31,Maintain loyalty engagement
+C000387,0.484,Medium,601.7,Personalised nurture journey
+C000388,0.536,Medium,570.85,Personalised nurture journey
+C000389,0.943,High,656.29,Priority retention offer + service recovery
+C000390,0.488,Medium,77.6,Personalised nurture journey
+C000391,0.121,Low,1492.19,Maintain loyalty engagement
+C000392,0.579,Medium,159.28,Personalised nurture journey
+C000393,0.862,High,440.92,Win-back campaign
+C000394,0.195,Low,906.12,Maintain loyalty engagement
+C000395,0.109,Low,4486.42,Maintain loyalty engagement
+C000396,0.936,High,188.24,Win-back campaign
+C000397,0.518,Medium,718.52,Personalised nurture journey
+C000398,0.502,Medium,677.43,Personalised nurture journey
+C000399,0.405,Medium,1031.63,Personalised nurture journey
+C000400,0.951,High,484.79,Win-back campaign
+C000401,0.904,High,142.84,Win-back campaign
+C000402,0.197,Low,1204.9,Maintain loyalty engagement
+C000403,0.949,High,203.04,Win-back campaign
+C000404,0.544,Medium,209.48,Personalised nurture journey
+C000405,0.12,Low,2178.12,Maintain loyalty engagement
+C000406,0.033,Low,2108.31,Maintain loyalty engagement
+C000407,0.435,Medium,345.86,Personalised nurture journey
+C000408,0.024,Low,4537.47,Maintain loyalty engagement
+C000409,0.636,Medium,168.41,Personalised nurture journey
+C000410,0.585,Medium,370.81,Personalised nurture journey
+C000411,0.377,Medium,1286.37,Personalised nurture journey
+C000412,0.339,Low,813.79,Maintain loyalty engagement
+C000413,0.665,High,607.56,Priority retention offer + service recovery
+C000414,0.546,Medium,236.7,Personalised nurture journey
+C000415,0.0,Low,2396.18,Maintain loyalty engagement
+C000416,0.726,High,381.19,Win-back campaign
+C000417,0.24,Low,651.43,Maintain loyalty engagement
+C000418,0.507,Medium,568.11,Personalised nurture journey
+C000419,0.7,High,750.65,Priority retention offer + service recovery
+C000420,0.613,Medium,400.03,Personalised nurture journey
+C000421,0.0,Low,2413.56,Maintain loyalty engagement
+C000422,0.493,Medium,888.23,Personalised nurture journey
+C000423,0.93,High,306.65,Win-back campaign
+C000424,0.672,High,136.0,Win-back campaign
+C000425,0.638,Medium,1274.56,Personalised nurture journey
+C000426,0.178,Low,949.27,Maintain loyalty engagement
+C000427,0.262,Low,742.57,Maintain loyalty engagement
+C000428,0.306,Low,908.59,Maintain loyalty engagement
+C000429,0.676,High,602.36,Priority retention offer + service recovery
+C000430,0.008,Low,4121.91,Maintain loyalty engagement
+C000431,0.537,Medium,751.97,Personalised nurture journey
+C000432,0.642,Medium,149.97,Personalised nurture journey
+C000433,0.305,Low,605.7,Maintain loyalty engagement
+C000434,1.0,High,270.28,Win-back campaign
+C000435,0.139,Low,1974.74,Maintain loyalty engagement
+C000436,0.681,High,118.3,Win-back campaign
+C000437,0.139,Low,1031.62,Maintain loyalty engagement
+C000438,0.693,High,230.3,Win-back campaign
+C000439,0.46,Medium,505.44,Personalised nurture journey
+C000440,0.936,High,300.34,Win-back campaign
+C000441,0.667,High,743.85,Priority retention offer + service recovery
+C000442,0.417,Medium,496.39,Personalised nurture journey
+C000443,0.27,Low,900.32,Maintain loyalty engagement
+C000444,0.83,High,201.33,Win-back campaign
+C000445,0.544,Medium,230.2,Personalised nurture journey
+C000446,0.6,Medium,351.08,Personalised nurture journey
+C000447,0.0,Low,4250.63,Maintain loyalty engagement
+C000448,0.173,Low,955.96,Maintain loyalty engagement
+C000449,0.718,High,448.02,Win-back campaign
+C000450,0.518,Medium,322.82,Personalised nurture journey
+C000451,0.151,Low,1422.53,Maintain loyalty engagement
+C000452,0.897,High,319.47,Win-back campaign
+C000453,0.437,Medium,229.13,Personalised nurture journey
+C000454,0.642,Medium,207.3,Personalised nurture journey
+C000455,0.477,Medium,239.64,Personalised nurture journey
+C000456,0.565,Medium,199.42,Personalised nurture journey
+C000457,0.895,High,294.79,Win-back campaign
+C000458,0.257,Low,925.48,Maintain loyalty engagement
+C000459,0.209,Low,1145.48,Maintain loyalty engagement
+C000460,0.971,High,597.08,Priority retention offer + service recovery
+C000461,0.194,Low,1535.48,Maintain loyalty engagement
+C000462,0.532,Medium,233.13,Personalised nurture journey
+C000463,0.403,Medium,642.59,Personalised nurture journey
+C000464,0.857,High,150.03,Win-back campaign
+C000465,0.12,Low,1883.53,Maintain loyalty engagement
+C000466,0.209,Low,1399.56,Maintain loyalty engagement
+C000467,0.285,Low,646.7,Maintain loyalty engagement
+C000468,1.0,High,311.52,Win-back campaign
+C000469,0.173,Low,1606.53,Maintain loyalty engagement
+C000470,0.532,Medium,449.09,Personalised nurture journey
+C000471,0.608,Medium,381.76,Personalised nurture journey
+C000472,0.133,Low,1786.65,Maintain loyalty engagement
+C000473,0.181,Low,1246.69,Maintain loyalty engagement
+C000474,0.401,Medium,794.47,Personalised nurture journey
+C000475,0.011,Low,2873.04,Maintain loyalty engagement
+C000476,0.275,Low,690.96,Maintain loyalty engagement
+C000477,0.461,Medium,370.03,Personalised nurture journey
+C000478,0.326,Low,888.6,Maintain loyalty engagement
+C000479,0.447,Medium,563.72,Personalised nurture journey
+C000480,0.086,Low,3083.53,Maintain loyalty engagement
+C000481,0.361,Medium,774.27,Personalised nurture journey
+C000482,0.103,Low,2939.67,Maintain loyalty engagement
+C000483,0.262,Low,480.43,Maintain loyalty engagement
+C000484,0.427,Medium,491.1,Personalised nurture journey
+C000485,0.931,High,306.43,Win-back campaign
+C000486,0.08,Low,909.5,Maintain loyalty engagement
+C000487,0.47,Medium,585.94,Personalised nurture journey
+C000488,0.0,Low,2383.34,Maintain loyalty engagement
+C000489,0.551,Medium,260.21,Personalised nurture journey
+C000490,0.16,Low,1321.44,Maintain loyalty engagement
+C000491,0.436,Medium,719.37,Personalised nurture journey
+C000492,0.293,Low,512.47,Maintain loyalty engagement
+C000493,0.771,High,95.78,Win-back campaign
+C000494,0.724,High,697.71,Priority retention offer + service recovery
+C000495,0.774,High,315.92,Win-back campaign
+C000496,0.809,High,418.36,Win-back campaign
+C000497,0.932,High,12.6,Win-back campaign
+C000498,0.304,Low,465.2,Maintain loyalty engagement
+C000499,0.889,High,139.9,Win-back campaign
+C000500,0.182,Low,803.37,Maintain loyalty engagement
+C000501,0.106,Low,1360.84,Maintain loyalty engagement
+C000502,0.531,Medium,304.22,Personalised nurture journey
+C000503,0.674,High,444.76,Win-back campaign
+C000504,0.368,Medium,944.86,Personalised nurture journey
+C000505,0.567,Medium,379.05,Personalised nurture journey
+C000506,0.0,Low,3803.63,Maintain loyalty engagement
+C000507,0.055,Low,1657.74,Maintain loyalty engagement
+C000508,0.269,Low,1182.83,Maintain loyalty engagement
+C000509,0.428,Medium,1232.98,Personalised nurture journey
+C000510,0.339,Low,504.11,Maintain loyalty engagement
+C000511,1.0,High,144.83,Win-back campaign
+C000512,1.0,High,39.67,Win-back campaign
+C000513,0.899,High,413.28,Win-back campaign
+C000514,0.21,Low,1202.35,Maintain loyalty engagement
+C000515,0.645,Medium,119.81,Personalised nurture journey
+C000516,0.591,Medium,155.03,Personalised nurture journey
+C000517,0.348,Low,436.33,Maintain loyalty engagement
+C000518,0.466,Medium,116.13,Personalised nurture journey
+C000519,0.606,Medium,267.06,Personalised nurture journey
+C000520,0.526,Medium,559.39,Personalised nurture journey
+C000521,0.87,High,145.28,Win-back campaign
+C000522,0.527,Medium,196.98,Personalised nurture journey
+C000523,0.27,Low,949.24,Maintain loyalty engagement
+C000524,0.627,Medium,186.73,Personalised nurture journey
+C000525,0.17,Low,1739.67,Maintain loyalty engagement
+C000526,0.422,Medium,570.4,Personalised nurture journey
+C000527,0.305,Low,701.96,Maintain loyalty engagement
+C000528,0.162,Low,1065.31,Maintain loyalty engagement
+C000529,0.502,Medium,276.68,Personalised nurture journey
+C000530,0.036,Low,2231.78,Maintain loyalty engagement
+C000531,0.275,Low,1900.57,Maintain loyalty engagement
+C000532,0.561,Medium,425.77,Personalised nurture journey
+C000533,0.283,Low,1070.01,Maintain loyalty engagement
+C000534,0.503,Medium,532.4,Personalised nurture journey
+C000535,0.904,High,558.49,Priority retention offer + service recovery
+C000536,0.184,Low,948.6,Maintain loyalty engagement
+C000537,0.482,Medium,444.92,Personalised nurture journey
+C000538,0.335,Low,709.18,Maintain loyalty engagement
+C000539,0.438,Medium,743.58,Personalised nurture journey
+C000540,0.273,Low,712.18,Maintain loyalty engagement
+C000541,0.114,Low,1443.75,Maintain loyalty engagement
+C000542,0.854,High,323.2,Win-back campaign
+C000543,0.742,High,149.17,Win-back campaign
+C000544,0.916,High,400.02,Win-back campaign
+C000545,0.983,High,321.26,Win-back campaign
+C000546,0.594,Medium,704.77,Personalised nurture journey
+C000547,0.636,Medium,53.09,Personalised nurture journey
+C000548,0.916,High,209.7,Win-back campaign
+C000549,0.141,Low,1119.3,Maintain loyalty engagement
+C000550,0.866,High,44.1,Win-back campaign
+C000551,0.959,High,42.05,Win-back campaign
+C000552,0.857,High,467.84,Win-back campaign
+C000553,0.633,Medium,931.23,Personalised nurture journey
+C000554,0.411,Medium,363.51,Personalised nurture journey
+C000555,0.549,Medium,556.19,Personalised nurture journey
+C000556,0.52,Medium,263.21,Personalised nurture journey
+C000557,0.599,Medium,409.25,Personalised nurture journey
+C000558,0.916,High,305.22,Win-back campaign
+C000559,0.168,Low,1284.61,Maintain loyalty engagement
+C000560,0.48,Medium,139.13,Personalised nurture journey
+C000561,0.066,Low,3081.85,Maintain loyalty engagement
+C000562,0.322,Low,644.8,Maintain loyalty engagement
+C000563,0.133,Low,1495.85,Maintain loyalty engagement
+C000564,0.737,High,67.78,Win-back campaign
+C000565,0.57,Medium,282.58,Personalised nurture journey
+C000566,0.293,Low,588.74,Maintain loyalty engagement
+C000567,0.198,Low,1053.3,Maintain loyalty engagement
+C000568,0.609,Medium,300.14,Personalised nurture journey
+C000569,0.568,Medium,371.71,Personalised nurture journey
+C000570,0.383,Medium,575.17,Personalised nurture journey
+C000571,0.042,Low,2924.16,Maintain loyalty engagement
+C000572,0.671,High,112.06,Win-back campaign
+C000573,0.0,Low,3111.76,Maintain loyalty engagement
+C000574,0.764,High,606.57,Priority retention offer + service recovery
+C000575,0.621,Medium,249.67,Personalised nurture journey
+C000576,0.603,Medium,362.04,Personalised nurture journey
+C000577,0.69,High,224.51,Win-back campaign
+C000578,0.284,Low,2163.75,Maintain loyalty engagement
+C000579,0.0,Low,3171.37,Maintain loyalty engagement
+C000580,0.443,Medium,350.52,Personalised nurture journey
+C000581,0.26,Low,582.98,Maintain loyalty engagement
+C000582,0.529,Medium,250.16,Personalised nurture journey
+C000583,0.384,Medium,1018.23,Personalised nurture journey
+C000584,0.892,High,149.41,Win-back campaign
+C000585,0.403,Medium,361.82,Personalised nurture journey
+C000586,0.051,Low,1412.12,Maintain loyalty engagement
+C000587,0.68,High,208.78,Win-back campaign
+C000588,0.449,Medium,283.22,Personalised nurture journey
+C000589,0.274,Low,532.32,Maintain loyalty engagement
+C000590,0.387,Medium,1011.63,Personalised nurture journey
+C000591,0.822,High,344.54,Win-back campaign
+C000592,0.283,Low,805.42,Maintain loyalty engagement
+C000593,0.011,Low,3964.23,Maintain loyalty engagement
+C000594,0.324,Low,597.01,Maintain loyalty engagement
+C000595,0.714,High,210.33,Win-back campaign
+C000596,0.474,Medium,832.03,Personalised nurture journey
+C000597,0.37,Medium,835.37,Personalised nurture journey
+C000598,0.066,Low,2501.31,Maintain loyalty engagement
+C000599,0.446,Medium,688.96,Personalised nurture journey
+C000600,0.233,Low,873.68,Maintain loyalty engagement
+C000601,0.334,Low,645.54,Maintain loyalty engagement
+C000602,0.504,Medium,356.32,Personalised nurture journey
+C000603,0.0,Low,2912.67,Maintain loyalty engagement
+C000604,0.905,High,120.36,Win-back campaign
+C000605,0.042,Low,3206.14,Maintain loyalty engagement
+C000606,0.825,High,332.66,Win-back campaign
+C000607,0.973,High,99.66,Win-back campaign
+C000608,0.323,Low,1145.83,Maintain loyalty engagement
+C000609,0.892,High,111.94,Win-back campaign
+C000610,0.655,High,514.38,Priority retention offer + service recovery
+C000611,0.435,Medium,801.88,Personalised nurture journey
+C000612,0.422,Medium,479.86,Personalised nurture journey
+C000613,0.168,Low,1102.83,Maintain loyalty engagement
+C000614,0.381,Medium,927.72,Personalised nurture journey
+C000615,0.035,Low,2821.77,Maintain loyalty engagement
+C000616,0.307,Low,705.43,Maintain loyalty engagement
+C000617,0.217,Low,957.91,Maintain loyalty engagement
+C000618,0.332,Low,851.76,Maintain loyalty engagement
+C000619,0.56,Medium,402.84,Personalised nurture journey
+C000620,0.656,High,190.15,Win-back campaign
+C000621,0.13,Low,1323.69,Maintain loyalty engagement
+C000622,0.374,Medium,537.04,Personalised nurture journey
+C000623,0.502,Medium,78.14,Personalised nurture journey
+C000624,0.778,High,328.5,Win-back campaign
+C000625,0.186,Low,1607.89,Maintain loyalty engagement
+C000626,0.402,Medium,322.61,Personalised nurture journey
+C000627,0.915,High,261.85,Win-back campaign
+C000628,0.473,Medium,975.84,Personalised nurture journey
+C000629,0.068,Low,1560.59,Maintain loyalty engagement
+C000630,0.869,High,186.99,Win-back campaign
+C000631,0.34,Low,406.02,Maintain loyalty engagement
+C000632,0.312,Low,650.03,Maintain loyalty engagement
+C000633,1.0,High,160.59,Win-back campaign
+C000634,0.959,High,324.02,Win-back campaign
+C000635,0.155,Low,1347.23,Maintain loyalty engagement
+C000636,0.0,Low,2273.9,Maintain loyalty engagement
+C000637,0.577,Medium,703.13,Personalised nurture journey
+C000638,0.471,Medium,419.26,Personalised nurture journey
+C000639,0.838,High,232.44,Win-back campaign
+C000640,0.98,High,468.55,Win-back campaign
+C000641,0.256,Low,980.89,Maintain loyalty engagement
+C000642,0.954,High,146.4,Win-back campaign
+C000643,0.531,Medium,321.23,Personalised nurture journey
+C000644,0.596,Medium,377.23,Personalised nurture journey
+C000645,0.992,High,145.19,Win-back campaign
+C000646,0.557,Medium,332.18,Personalised nurture journey
+C000647,0.426,Medium,664.74,Personalised nurture journey
+C000648,0.795,High,584.55,Priority retention offer + service recovery
+C000649,0.735,High,302.48,Win-back campaign
+C000650,0.827,High,180.01,Win-back campaign
+C000651,0.277,Low,1075.97,Maintain loyalty engagement
+C000652,0.228,Low,903.31,Maintain loyalty engagement
+C000653,0.924,High,99.21,Win-back campaign
+C000654,0.286,Low,1058.18,Maintain loyalty engagement
+C000655,0.366,Medium,811.57,Personalised nurture journey
+C000656,0.549,Medium,320.75,Personalised nurture journey
+C000657,0.727,High,356.66,Win-back campaign
+C000658,0.352,Medium,569.26,Personalised nurture journey
+C000659,0.325,Low,1118.15,Maintain loyalty engagement
+C000660,0.191,Low,521.66,Maintain loyalty engagement
+C000661,0.302,Low,700.85,Maintain loyalty engagement
+C000662,0.683,High,136.49,Win-back campaign
+C000663,0.329,Low,730.04,Maintain loyalty engagement
+C000664,0.943,High,75.66,Win-back campaign
+C000665,0.138,Low,1306.72,Maintain loyalty engagement
+C000666,0.976,High,427.26,Win-back campaign
+C000667,0.436,Medium,656.29,Personalised nurture journey
+C000668,0.572,Medium,380.72,Personalised nurture journey
+C000669,0.734,High,1040.18,Priority retention offer + service recovery
+C000670,0.732,High,249.94,Win-back campaign
+C000671,0.729,High,321.43,Win-back campaign
+C000672,1.0,High,31.08,Win-back campaign
+C000673,0.225,Low,909.86,Maintain loyalty engagement
+C000674,0.795,High,206.48,Win-back campaign
+C000675,0.631,Medium,375.39,Personalised nurture journey
+C000676,0.851,High,280.98,Win-back campaign
+C000677,0.669,High,106.85,Win-back campaign
+C000678,0.339,Low,411.28,Maintain loyalty engagement
+C000679,0.595,Medium,885.76,Personalised nurture journey
+C000680,0.616,Medium,463.9,Personalised nurture journey
+C000681,0.588,Medium,252.38,Personalised nurture journey
+C000682,0.763,High,605.05,Priority retention offer + service recovery
+C000683,0.949,High,257.99,Win-back campaign
+C000684,0.857,High,55.96,Win-back campaign
+C000685,0.46,Medium,122.61,Personalised nurture journey
+C000686,0.0,Low,2038.22,Maintain loyalty engagement
+C000687,0.398,Medium,216.74,Personalised nurture journey
+C000688,0.414,Medium,653.03,Personalised nurture journey
+C000689,0.266,Low,933.39,Maintain loyalty engagement
+C000690,0.911,High,2041.05,Priority retention offer + service recovery
+C000691,0.398,Medium,1074.91,Personalised nurture journey
+C000692,0.652,High,1415.73,Priority retention offer + service recovery
+C000693,1.0,High,73.84,Win-back campaign
+C000694,0.969,High,349.62,Win-back campaign
+C000695,1.0,High,521.66,Priority retention offer + service recovery
+C000696,0.291,Low,1465.9,Maintain loyalty engagement
+C000697,0.87,High,240.74,Win-back campaign
+C000698,0.279,Low,472.26,Maintain loyalty engagement
+C000699,0.642,Medium,222.61,Personalised nurture journey
+C000700,0.556,Medium,729.0,Personalised nurture journey
+C000701,0.706,High,663.75,Priority retention offer + service recovery
+C000702,0.175,Low,1016.75,Maintain loyalty engagement
+C000703,0.623,Medium,638.95,Personalised nurture journey
+C000704,0.819,High,241.96,Win-back campaign
+C000705,0.579,Medium,395.18,Personalised nurture journey
+C000706,0.752,High,219.32,Win-back campaign
+C000707,0.385,Medium,461.45,Personalised nurture journey
+C000708,0.172,Low,2265.83,Maintain loyalty engagement
+C000709,0.35,Low,527.96,Maintain loyalty engagement
+C000710,0.206,Low,905.45,Maintain loyalty engagement
+C000711,0.197,Low,964.6,Maintain loyalty engagement
+C000712,0.539,Medium,213.7,Personalised nurture journey
+C000713,0.779,High,120.55,Win-back campaign
+C000714,0.498,Medium,1151.11,Personalised nurture journey
+C000715,0.61,Medium,132.57,Personalised nurture journey
+C000716,0.281,Low,1106.12,Maintain loyalty engagement
+C000717,0.041,Low,2361.76,Maintain loyalty engagement
+C000718,0.476,Medium,386.06,Personalised nurture journey
+C000719,0.0,Low,2980.38,Maintain loyalty engagement
+C000720,0.0,Low,3629.92,Maintain loyalty engagement
+C000721,0.149,Low,1397.38,Maintain loyalty engagement
+C000722,0.819,High,889.24,Priority retention offer + service recovery
+C000723,0.655,High,197.19,Win-back campaign
+C000724,0.057,Low,1443.9,Maintain loyalty engagement
+C000725,0.971,High,139.74,Win-back campaign
+C000726,0.297,Low,648.66,Maintain loyalty engagement
+C000727,0.0,Low,2972.65,Maintain loyalty engagement
+C000728,0.729,High,150.27,Win-back campaign
+C000729,0.55,Medium,520.45,Personalised nurture journey
+C000730,0.192,Low,944.58,Maintain loyalty engagement
+C000731,0.018,Low,1681.65,Maintain loyalty engagement
+C000732,0.448,Medium,551.14,Personalised nurture journey
+C000733,0.58,Medium,487.57,Personalised nurture journey
+C000734,0.449,Medium,357.94,Personalised nurture journey
+C000735,0.647,Medium,334.49,Personalised nurture journey
+C000736,0.578,Medium,732.21,Personalised nurture journey
+C000737,0.414,Medium,612.58,Personalised nurture journey
+C000738,0.512,Medium,513.08,Personalised nurture journey
+C000739,0.858,High,131.44,Win-back campaign
+C000740,0.893,High,161.28,Win-back campaign
+C000741,0.389,Medium,442.95,Personalised nurture journey
+C000742,0.815,High,75.43,Win-back campaign
+C000743,0.521,Medium,619.75,Personalised nurture journey
+C000744,0.506,Medium,231.08,Personalised nurture journey
+C000745,0.362,Medium,1032.05,Personalised nurture journey
+C000746,1.0,High,27.11,Win-back campaign
+C000747,0.351,Medium,997.39,Personalised nurture journey
+C000748,0.938,High,911.82,Priority retention offer + service recovery
+C000749,0.129,Low,1217.34,Maintain loyalty engagement
+C000750,0.742,High,151.91,Win-back campaign
+C000751,0.955,High,69.17,Win-back campaign
+C000752,0.818,High,849.36,Priority retention offer + service recovery
+C000753,0.559,Medium,495.68,Personalised nurture journey
+C000754,0.734,High,172.06,Win-back campaign
+C000755,0.846,High,298.88,Win-back campaign
+C000756,0.533,Medium,408.02,Personalised nurture journey
+C000757,0.152,Low,1511.96,Maintain loyalty engagement
+C000758,0.568,Medium,268.12,Personalised nurture journey
+C000759,0.62,Medium,285.12,Personalised nurture journey
+C000760,0.996,High,63.46,Win-back campaign
+C000761,0.615,Medium,802.52,Personalised nurture journey
+C000762,0.114,Low,1265.73,Maintain loyalty engagement
+C000763,0.52,Medium,221.62,Personalised nurture journey
+C000764,0.183,Low,1162.57,Maintain loyalty engagement
+C000765,0.433,Medium,130.94,Personalised nurture journey
+C000766,0.426,Medium,354.18,Personalised nurture journey
+C000767,0.994,High,215.93,Win-back campaign
+C000768,0.327,Low,715.47,Maintain loyalty engagement
+C000769,0.141,Low,2147.86,Maintain loyalty engagement
+C000770,0.311,Low,679.73,Maintain loyalty engagement
+C000771,0.14,Low,1645.62,Maintain loyalty engagement
+C000772,0.279,Low,644.78,Maintain loyalty engagement
+C000773,0.934,High,37.81,Win-back campaign
+C000774,1.0,High,633.46,Priority retention offer + service recovery
+C000775,0.846,High,72.14,Win-back campaign
+C000776,0.656,High,265.16,Win-back campaign
+C000777,0.358,Medium,467.95,Personalised nurture journey
+C000778,0.0,Low,2449.98,Maintain loyalty engagement
+C000779,0.926,High,366.5,Win-back campaign
+C000780,0.679,High,262.19,Win-back campaign
+C000781,0.667,High,492.26,Win-back campaign
+C000782,0.783,High,353.77,Win-back campaign
+C000783,0.459,Medium,260.47,Personalised nurture journey
+C000784,0.904,High,178.2,Win-back campaign
+C000785,0.606,Medium,316.91,Personalised nurture journey
+C000786,0.213,Low,636.54,Maintain loyalty engagement
+C000787,0.37,Medium,707.55,Personalised nurture journey
+C000788,0.032,Low,3046.06,Maintain loyalty engagement
+C000789,0.458,Medium,539.86,Personalised nurture journey
+C000790,0.667,High,268.12,Win-back campaign
+C000791,0.115,Low,1539.42,Maintain loyalty engagement
+C000792,0.5,Medium,359.45,Personalised nurture journey
+C000793,0.208,Low,994.42,Maintain loyalty engagement
+C000794,0.235,Low,1013.46,Maintain loyalty engagement
+C000795,0.0,Low,2895.98,Maintain loyalty engagement
+C000796,0.523,Medium,365.66,Personalised nurture journey
+C000797,0.892,High,366.49,Win-back campaign
+C000798,0.093,Low,3656.47,Maintain loyalty engagement
+C000799,0.648,Medium,72.18,Personalised nurture journey
+C000800,0.496,Medium,336.41,Personalised nurture journey
+C000801,0.847,High,359.4,Win-back campaign
+C000802,0.651,High,359.79,Win-back campaign
+C000803,0.307,Low,598.34,Maintain loyalty engagement
+C000804,0.28,Low,1010.76,Maintain loyalty engagement
+C000805,0.684,High,283.29,Win-back campaign
+C000806,0.506,Medium,362.05,Personalised nurture journey
+C000807,0.603,Medium,218.09,Personalised nurture journey
+C000808,0.372,Medium,1451.1,Personalised nurture journey
+C000809,0.49,Medium,319.38,Personalised nurture journey
+C000810,0.921,High,181.55,Win-back campaign
+C000811,0.063,Low,1947.02,Maintain loyalty engagement
+C000812,0.451,Medium,823.52,Personalised nurture journey
+C000813,0.272,Low,761.64,Maintain loyalty engagement
+C000814,0.52,Medium,488.16,Personalised nurture journey
+C000815,0.582,Medium,359.54,Personalised nurture journey
+C000816,0.415,Medium,200.45,Personalised nurture journey
+C000817,0.029,Low,2725.58,Maintain loyalty engagement
+C000818,0.53,Medium,393.39,Personalised nurture journey
+C000819,0.155,Low,1935.35,Maintain loyalty engagement
+C000820,0.665,High,520.76,Priority retention offer + service recovery
+C000821,0.56,Medium,548.11,Personalised nurture journey
+C000822,1.0,High,194.44,Win-back campaign
+C000823,0.35,Low,906.11,Maintain loyalty engagement
+C000824,0.013,Low,4039.55,Maintain loyalty engagement
+C000825,0.478,Medium,1017.06,Personalised nurture journey
+C000826,0.084,Low,1869.48,Maintain loyalty engagement
+C000827,0.52,Medium,769.68,Personalised nurture journey
+C000828,0.43,Medium,510.76,Personalised nurture journey
+C000829,0.38,Medium,333.08,Personalised nurture journey
+C000830,0.247,Low,986.31,Maintain loyalty engagement
+C000831,0.129,Low,3136.37,Maintain loyalty engagement
+C000832,0.792,High,149.9,Win-back campaign
+C000833,0.324,Low,1491.55,Maintain loyalty engagement
+C000834,0.212,Low,743.19,Maintain loyalty engagement
+C000835,0.499,Medium,569.0,Personalised nurture journey
+C000836,0.308,Low,794.83,Maintain loyalty engagement
+C000837,0.389,Medium,791.19,Personalised nurture journey
+C000838,0.28,Low,952.21,Maintain loyalty engagement
+C000839,0.894,High,79.68,Win-back campaign
+C000840,0.72,High,483.17,Win-back campaign
+C000841,0.232,Low,1024.91,Maintain loyalty engagement
+C000842,0.358,Medium,785.03,Personalised nurture journey
+C000843,0.185,Low,1953.79,Maintain loyalty engagement
+C000844,0.481,Medium,766.51,Personalised nurture journey
+C000845,0.346,Low,1186.7,Maintain loyalty engagement
+C000846,0.429,Medium,287.4,Personalised nurture journey
+C000847,0.0,Low,3973.51,Maintain loyalty engagement
+C000848,0.976,High,564.22,Priority retention offer + service recovery
+C000849,0.827,High,374.54,Win-back campaign
+C000850,0.0,Low,3117.34,Maintain loyalty engagement
+C000851,0.539,Medium,648.38,Personalised nurture journey
+C000852,0.995,High,448.64,Win-back campaign
+C000853,0.0,Low,3743.32,Maintain loyalty engagement
+C000854,0.026,Low,2181.52,Maintain loyalty engagement
+C000855,0.805,High,539.0,Priority retention offer + service recovery
+C000856,0.314,Low,723.51,Maintain loyalty engagement
+C000857,0.615,Medium,45.49,Personalised nurture journey
+C000858,0.503,Medium,238.34,Personalised nurture journey
+C000859,0.082,Low,2350.45,Maintain loyalty engagement
+C000860,0.561,Medium,202.45,Personalised nurture journey
+C000861,0.905,High,72.42,Win-back campaign
+C000862,0.239,Low,2060.58,Maintain loyalty engagement
+C000863,0.566,Medium,318.61,Personalised nurture journey
+C000864,0.432,Medium,871.36,Personalised nurture journey
+C000865,0.445,Medium,338.68,Personalised nurture journey
+C000866,0.0,Low,2401.32,Maintain loyalty engagement
+C000867,0.482,Medium,547.29,Personalised nurture journey
+C000868,0.342,Low,480.88,Maintain loyalty engagement
+C000869,0.63,Medium,188.07,Personalised nurture journey
+C000870,0.04,Low,3276.16,Maintain loyalty engagement
+C000871,0.154,Low,1102.1,Maintain loyalty engagement
+C000872,0.519,Medium,393.39,Personalised nurture journey
+C000873,0.458,Medium,568.17,Personalised nurture journey
+C000874,0.304,Low,455.65,Maintain loyalty engagement
+C000875,0.276,Low,743.26,Maintain loyalty engagement
+C000876,0.673,High,281.98,Win-back campaign
+C000877,0.433,Medium,479.53,Personalised nurture journey
+C000878,0.365,Medium,575.05,Personalised nurture journey
+C000879,0.398,Medium,535.72,Personalised nurture journey
+C000880,0.687,High,372.0,Win-back campaign
+C000881,0.643,Medium,276.38,Personalised nurture journey
+C000882,0.533,Medium,593.31,Personalised nurture journey
+C000883,0.304,Low,858.87,Maintain loyalty engagement
+C000884,0.12,Low,1570.62,Maintain loyalty engagement
+C000885,0.746,High,473.16,Win-back campaign
+C000886,1.0,High,157.6,Win-back campaign
+C000887,0.261,Low,1052.8,Maintain loyalty engagement
+C000888,0.412,Medium,1031.07,Personalised nurture journey
+C000889,0.932,High,22.11,Win-back campaign
+C000890,0.25,Low,1023.08,Maintain loyalty engagement
+C000891,0.492,Medium,352.81,Personalised nurture journey
+C000892,0.476,Medium,558.94,Personalised nurture journey
+C000893,0.64,Medium,551.51,Personalised nurture journey
+C000894,0.599,Medium,540.45,Personalised nurture journey
+C000895,0.832,High,215.12,Win-back campaign
+C000896,0.156,Low,1833.88,Maintain loyalty engagement
+C000897,0.892,High,364.57,Win-back campaign
+C000898,0.714,High,417.59,Win-back campaign
+C000899,0.059,Low,1685.98,Maintain loyalty engagement
+C000900,0.681,High,887.58,Priority retention offer + service recovery
+C000901,0.888,High,310.3,Win-back campaign
+C000902,0.83,High,328.46,Win-back campaign
+C000903,0.683,High,165.1,Win-back campaign
+C000904,0.439,Medium,239.44,Personalised nurture journey
+C000905,0.7,High,435.05,Win-back campaign
+C000906,0.156,Low,984.36,Maintain loyalty engagement
+C000907,0.609,Medium,270.42,Personalised nurture journey
+C000908,0.054,Low,1776.31,Maintain loyalty engagement
+C000909,0.412,Medium,240.31,Personalised nurture journey
+C000910,0.467,Medium,567.29,Personalised nurture journey
+C000911,0.133,Low,1101.88,Maintain loyalty engagement
+C000912,0.13,Low,1448.82,Maintain loyalty engagement
+C000913,0.613,Medium,152.46,Personalised nurture journey
+C000914,0.338,Low,732.87,Maintain loyalty engagement
+C000915,0.243,Low,764.82,Maintain loyalty engagement
+C000916,0.948,High,62.5,Win-back campaign
+C000917,0.229,Low,1057.63,Maintain loyalty engagement
+C000918,0.885,High,1092.53,Priority retention offer + service recovery
+C000919,0.0,Low,2819.6,Maintain loyalty engagement
+C000920,0.339,Low,778.83,Maintain loyalty engagement
+C000921,0.974,High,41.27,Win-back campaign
+C000922,0.797,High,295.9,Win-back campaign
+C000923,0.176,Low,1067.24,Maintain loyalty engagement
+C000924,0.229,Low,1103.68,Maintain loyalty engagement
+C000925,0.599,Medium,530.49,Personalised nurture journey
+C000926,0.668,High,193.41,Win-back campaign
+C000927,0.619,Medium,426.84,Personalised nurture journey
+C000928,0.371,Medium,301.28,Personalised nurture journey
+C000929,0.288,Low,838.36,Maintain loyalty engagement
+C000930,0.747,High,223.68,Win-back campaign
+C000931,0.692,High,142.26,Win-back campaign
+C000932,0.296,Low,609.79,Maintain loyalty engagement
+C000933,0.456,Medium,967.53,Personalised nurture journey
+C000934,0.468,Medium,601.75,Personalised nurture journey
+C000935,0.271,Low,881.64,Maintain loyalty engagement
+C000936,0.707,High,54.5,Win-back campaign
+C000937,0.649,Medium,308.74,Personalised nurture journey
+C000938,1.0,High,61.1,Win-back campaign
+C000939,0.043,Low,2760.08,Maintain loyalty engagement
+C000940,0.886,High,605.75,Priority retention offer + service recovery
+C000941,0.392,Medium,1045.04,Personalised nurture journey
+C000942,0.155,Low,1758.72,Maintain loyalty engagement
+C000943,0.815,High,129.48,Win-back campaign
+C000944,0.729,High,978.11,Priority retention offer + service recovery
+C000945,0.052,Low,2829.65,Maintain loyalty engagement
+C000946,0.242,Low,1098.86,Maintain loyalty engagement
+C000947,0.406,Medium,592.74,Personalised nurture journey
+C000948,0.289,Low,884.53,Maintain loyalty engagement
+C000949,1.0,High,31.86,Win-back campaign
+C000950,0.238,Low,850.39,Maintain loyalty engagement
+C000951,0.491,Medium,221.12,Personalised nurture journey
+C000952,0.644,Medium,133.12,Personalised nurture journey
+C000953,0.132,Low,1600.93,Maintain loyalty engagement
+C000954,0.185,Low,1663.49,Maintain loyalty engagement
+C000955,0.905,High,399.42,Win-back campaign
+C000956,0.87,High,319.95,Win-back campaign
+C000957,1.0,High,272.72,Win-back campaign
+C000958,0.954,High,127.21,Win-back campaign
+C000959,0.425,Medium,597.51,Personalised nurture journey
+C000960,0.967,High,696.64,Priority retention offer + service recovery
+C000961,0.483,Medium,728.25,Personalised nurture journey
+C000962,0.091,Low,3443.78,Maintain loyalty engagement
+C000963,0.938,High,252.67,Win-back campaign
+C000964,0.708,High,421.45,Win-back campaign
+C000965,0.752,High,250.6,Win-back campaign
+C000966,0.583,Medium,555.34,Personalised nurture journey
+C000967,0.931,High,38.57,Win-back campaign
+C000968,0.471,Medium,279.86,Personalised nurture journey
+C000969,0.353,Medium,424.71,Personalised nurture journey
+C000970,0.201,Low,1276.52,Maintain loyalty engagement
+C000971,0.014,Low,2237.96,Maintain loyalty engagement
+C000972,0.928,High,743.45,Priority retention offer + service recovery
+C000973,0.511,Medium,581.53,Personalised nurture journey
+C000974,0.998,High,335.15,Win-back campaign
+C000975,0.317,Low,938.94,Maintain loyalty engagement
+C000976,0.0,Low,4494.78,Maintain loyalty engagement
+C000977,0.5,Medium,562.9,Personalised nurture journey
+C000978,0.49,Medium,385.99,Personalised nurture journey
+C000979,0.106,Low,1601.05,Maintain loyalty engagement
+C000980,0.79,High,103.33,Win-back campaign
+C000981,0.049,Low,2354.97,Maintain loyalty engagement
+C000982,0.273,Low,1321.44,Maintain loyalty engagement
+C000983,0.463,Medium,456.16,Personalised nurture journey
+C000984,1.0,High,392.76,Win-back campaign
+C000985,0.505,Medium,231.99,Personalised nurture journey
+C000986,0.974,High,151.22,Win-back campaign
+C000987,0.566,Medium,401.5,Personalised nurture journey
+C000988,0.459,Medium,381.63,Personalised nurture journey
+C000989,0.255,Low,587.82,Maintain loyalty engagement
+C000990,0.359,Medium,272.22,Personalised nurture journey
+C000991,0.299,Low,1045.33,Maintain loyalty engagement
+C000992,0.624,Medium,217.58,Personalised nurture journey
+C000993,0.607,Medium,78.06,Personalised nurture journey
+C000994,0.963,High,226.62,Win-back campaign
+C000995,0.399,Medium,369.18,Personalised nurture journey
+C000996,0.671,High,1409.17,Priority retention offer + service recovery
+C000997,0.017,Low,3186.46,Maintain loyalty engagement
+C000998,0.515,Medium,416.01,Personalised nurture journey
+C000999,0.621,Medium,799.53,Personalised nurture journey
+C001000,0.433,Medium,241.1,Personalised nurture journey
+C001001,0.509,Medium,554.21,Personalised nurture journey
+C001002,0.53,Medium,945.24,Personalised nurture journey
+C001003,0.0,Low,2422.5,Maintain loyalty engagement
+C001004,0.927,High,358.3,Win-back campaign
+C001005,1.0,High,50.4,Win-back campaign
+C001006,0.559,Medium,306.05,Personalised nurture journey
+C001007,0.977,High,619.21,Priority retention offer + service recovery
+C001008,0.528,Medium,157.82,Personalised nurture journey
+C001009,0.437,Medium,131.37,Personalised nurture journey
+C001010,0.384,Medium,505.71,Personalised nurture journey
+C001011,0.849,High,232.87,Win-back campaign
+C001012,0.641,Medium,21.12,Personalised nurture journey
+C001013,0.668,High,79.26,Win-back campaign
+C001014,0.613,Medium,125.82,Personalised nurture journey
+C001015,0.668,High,310.12,Win-back campaign
+C001016,0.904,High,460.46,Win-back campaign
+C001017,0.34,Low,510.8,Maintain loyalty engagement
+C001018,0.073,Low,1405.11,Maintain loyalty engagement
+C001019,0.796,High,279.11,Win-back campaign
+C001020,0.99,High,318.13,Win-back campaign
+C001021,0.6,Medium,427.4,Personalised nurture journey
+C001022,0.534,Medium,279.0,Personalised nurture journey
+C001023,0.901,High,506.14,Win-back campaign
+C001024,0.316,Low,719.67,Maintain loyalty engagement
+C001025,0.084,Low,1907.26,Maintain loyalty engagement
+C001026,0.578,Medium,694.43,Personalised nurture journey
+C001027,0.216,Low,795.56,Maintain loyalty engagement
+C001028,0.28,Low,629.44,Maintain loyalty engagement
+C001029,0.275,Low,1325.8,Maintain loyalty engagement
+C001030,0.346,Low,369.45,Maintain loyalty engagement
+C001031,0.328,Low,620.41,Maintain loyalty engagement
+C001032,0.418,Medium,472.41,Personalised nurture journey
+C001033,0.147,Low,1632.32,Maintain loyalty engagement
+C001034,0.011,Low,4766.02,Maintain loyalty engagement
+C001035,0.073,Low,1889.45,Maintain loyalty engagement
+C001036,0.962,High,540.14,Priority retention offer + service recovery
+C001037,0.56,Medium,508.76,Personalised nurture journey
+C001038,0.202,Low,696.15,Maintain loyalty engagement
+C001039,0.337,Low,621.1,Maintain loyalty engagement
+C001040,0.56,Medium,598.08,Personalised nurture journey
+C001041,0.467,Medium,436.42,Personalised nurture journey
+C001042,0.291,Low,558.35,Maintain loyalty engagement
+C001043,0.56,Medium,544.41,Personalised nurture journey
+C001044,0.526,Medium,289.0,Personalised nurture journey
+C001045,0.982,High,101.98,Win-back campaign
+C001046,0.599,Medium,246.26,Personalised nurture journey
+C001047,0.846,High,495.23,Win-back campaign
+C001048,1.0,High,128.04,Win-back campaign
+C001049,0.337,Low,288.93,Maintain loyalty engagement
+C001050,0.992,High,62.67,Win-back campaign
+C001051,0.0,Low,2544.21,Maintain loyalty engagement
+C001052,0.331,Low,737.3,Maintain loyalty engagement
+C001053,0.281,Low,817.3,Maintain loyalty engagement
+C001054,0.76,High,466.42,Win-back campaign
+C001055,0.313,Low,962.49,Maintain loyalty engagement
+C001056,0.282,Low,1147.41,Maintain loyalty engagement
+C001057,0.298,Low,845.07,Maintain loyalty engagement
+C001058,0.492,Medium,336.55,Personalised nurture journey
+C001059,0.605,Medium,162.89,Personalised nurture journey
+C001060,0.326,Low,505.15,Maintain loyalty engagement
+C001061,0.61,Medium,340.16,Personalised nurture journey
+C001062,0.419,Medium,878.44,Personalised nurture journey
+C001063,0.549,Medium,869.19,Personalised nurture journey
+C001064,0.104,Low,1808.22,Maintain loyalty engagement
+C001065,0.415,Medium,774.58,Personalised nurture journey
+C001066,0.857,High,446.86,Win-back campaign
+C001067,0.846,High,332.78,Win-back campaign
+C001068,0.0,Low,2966.03,Maintain loyalty engagement
+C001069,0.927,High,587.79,Priority retention offer + service recovery
+C001070,0.914,High,389.5,Win-back campaign
+C001071,0.673,High,481.23,Win-back campaign
+C001072,0.48,Medium,360.89,Personalised nurture journey
+C001073,0.381,Medium,458.1,Personalised nurture journey
+C001074,0.187,Low,992.82,Maintain loyalty engagement
+C001075,0.402,Medium,380.89,Personalised nurture journey
+C001076,0.383,Medium,615.37,Personalised nurture journey
+C001077,0.038,Low,3156.39,Maintain loyalty engagement
+C001078,0.165,Low,1597.63,Maintain loyalty engagement
+C001079,0.582,Medium,285.13,Personalised nurture journey
+C001080,0.384,Medium,724.98,Personalised nurture journey
+C001081,0.818,High,170.5,Win-back campaign
+C001082,0.702,High,50.61,Win-back campaign
+C001083,0.902,High,691.04,Priority retention offer + service recovery
+C001084,0.669,High,260.98,Win-back campaign
+C001085,0.422,Medium,487.26,Personalised nurture journey
+C001086,1.0,High,187.98,Win-back campaign
+C001087,0.75,High,75.76,Win-back campaign
+C001088,0.118,Low,1167.44,Maintain loyalty engagement
+C001089,0.807,High,637.82,Priority retention offer + service recovery
+C001090,0.125,Low,910.24,Maintain loyalty engagement
+C001091,0.889,High,29.42,Win-back campaign
+C001092,0.489,Medium,40.91,Personalised nurture journey
+C001093,0.125,Low,1935.22,Maintain loyalty engagement
+C001094,0.697,High,161.64,Win-back campaign
+C001095,0.765,High,22.38,Win-back campaign
+C001096,0.037,Low,1967.29,Maintain loyalty engagement
+C001097,0.431,Medium,420.05,Personalised nurture journey
+C001098,0.606,Medium,280.2,Personalised nurture journey
+C001099,0.227,Low,1601.61,Maintain loyalty engagement
+C001100,0.5,Medium,271.16,Personalised nurture journey
+C001101,0.476,Medium,472.91,Personalised nurture journey
+C001102,0.027,Low,4653.43,Maintain loyalty engagement
+C001103,0.956,High,128.77,Win-back campaign
+C001104,0.339,Low,815.38,Maintain loyalty engagement
+C001105,0.096,Low,1837.14,Maintain loyalty engagement
+C001106,0.747,High,72.86,Win-back campaign
+C001107,0.586,Medium,212.24,Personalised nurture journey
+C001108,0.623,Medium,500.45,Personalised nurture journey
+C001109,0.788,High,571.42,Priority retention offer + service recovery
+C001110,0.805,High,159.58,Win-back campaign
+C001111,0.549,Medium,569.65,Personalised nurture journey
+C001112,0.207,Low,736.37,Maintain loyalty engagement
+C001113,0.69,High,331.11,Win-back campaign
+C001114,0.822,High,97.35,Win-back campaign
+C001115,0.535,Medium,483.46,Personalised nurture journey
+C001116,0.568,Medium,1049.6,Personalised nurture journey
+C001117,0.363,Medium,860.08,Personalised nurture journey
+C001118,1.0,High,382.23,Win-back campaign
+C001119,0.449,Medium,113.23,Personalised nurture journey
+C001120,0.52,Medium,660.8,Personalised nurture journey
+C001121,0.633,Medium,119.08,Personalised nurture journey
+C001122,0.642,Medium,205.07,Personalised nurture journey
+C001123,0.437,Medium,231.14,Personalised nurture journey
+C001124,0.306,Low,728.01,Maintain loyalty engagement
+C001125,0.764,High,502.56,Win-back campaign
+C001126,0.402,Medium,457.12,Personalised nurture journey
+C001127,0.183,Low,689.95,Maintain loyalty engagement
+C001128,0.528,Medium,205.67,Personalised nurture journey
+C001129,0.562,Medium,431.44,Personalised nurture journey
+C001130,0.727,High,133.38,Win-back campaign
+C001131,0.426,Medium,625.52,Personalised nurture journey
+C001132,0.359,Medium,634.24,Personalised nurture journey
+C001133,0.105,Low,1927.53,Maintain loyalty engagement
+C001134,0.377,Medium,789.61,Personalised nurture journey
+C001135,0.999,High,100.72,Win-back campaign
+C001136,0.82,High,810.56,Priority retention offer + service recovery
+C001137,0.456,Medium,740.46,Personalised nurture journey
+C001138,0.429,Medium,554.08,Personalised nurture journey
+C001139,0.648,Medium,222.2,Personalised nurture journey
+C001140,0.792,High,796.46,Priority retention offer + service recovery
+C001141,0.157,Low,1732.53,Maintain loyalty engagement
+C001142,0.926,High,379.59,Win-back campaign
+C001143,0.821,High,292.36,Win-back campaign
+C001144,0.086,Low,1359.19,Maintain loyalty engagement
+C001145,0.453,Medium,1249.01,Personalised nurture journey
+C001146,1.0,High,353.39,Win-back campaign
+C001147,0.488,Medium,561.28,Personalised nurture journey
+C001148,0.947,High,274.43,Win-back campaign
+C001149,0.086,Low,2754.16,Maintain loyalty engagement
+C001150,0.662,High,507.21,Win-back campaign
+C001151,0.465,Medium,396.09,Personalised nurture journey
+C001152,0.688,High,214.56,Win-back campaign
+C001153,0.276,Low,597.32,Maintain loyalty engagement
+C001154,0.4,Medium,320.99,Personalised nurture journey
+C001155,0.355,Medium,655.84,Personalised nurture journey
+C001156,0.56,Medium,315.8,Personalised nurture journey
+C001157,0.0,Low,1505.26,Maintain loyalty engagement
+C001158,0.399,Medium,386.14,Personalised nurture journey
+C001159,0.074,Low,1475.38,Maintain loyalty engagement
+C001160,0.188,Low,1093.88,Maintain loyalty engagement
+C001161,0.867,High,479.39,Win-back campaign
+C001162,0.989,High,40.34,Win-back campaign
+C001163,0.105,Low,1518.19,Maintain loyalty engagement
+C001164,0.55,Medium,434.57,Personalised nurture journey
+C001165,0.824,High,214.35,Win-back campaign
+C001166,0.349,Low,335.34,Maintain loyalty engagement
+C001167,1.0,High,164.68,Win-back campaign
+C001168,0.404,Medium,383.24,Personalised nurture journey
+C001169,0.402,Medium,467.47,Personalised nurture journey
+C001170,0.152,Low,838.62,Maintain loyalty engagement
+C001171,0.326,Low,745.84,Maintain loyalty engagement
+C001172,0.0,Low,4372.36,Maintain loyalty engagement
+C001173,0.597,Medium,331.49,Personalised nurture journey
+C001174,0.613,Medium,574.16,Personalised nurture journey
+C001175,0.629,Medium,183.81,Personalised nurture journey
+C001176,0.967,High,370.38,Win-back campaign
+C001177,0.001,Low,2486.88,Maintain loyalty engagement
+C001178,0.208,Low,811.82,Maintain loyalty engagement
+C001179,0.296,Low,707.59,Maintain loyalty engagement
+C001180,0.028,Low,3985.14,Maintain loyalty engagement
+C001181,1.0,High,48.67,Win-back campaign
+C001182,0.369,Medium,1160.69,Personalised nurture journey
+C001183,0.784,High,269.8,Win-back campaign
+C001184,0.0,Low,2085.01,Maintain loyalty engagement
+C001185,0.283,Low,579.94,Maintain loyalty engagement
+C001186,0.622,Medium,285.6,Personalised nurture journey
+C001187,0.215,Low,892.19,Maintain loyalty engagement
+C001188,0.291,Low,842.12,Maintain loyalty engagement
+C001189,0.534,Medium,70.18,Personalised nurture journey
+C001190,0.813,High,310.9,Win-back campaign
+C001191,0.829,High,385.43,Win-back campaign
+C001192,0.705,High,263.45,Win-back campaign
+C001193,1.0,High,465.14,Win-back campaign
+C001194,0.681,High,133.77,Win-back campaign
+C001195,0.783,High,395.75,Win-back campaign
+C001196,0.703,High,400.1,Win-back campaign
+C001197,0.768,High,379.97,Win-back campaign
+C001198,0.611,Medium,45.72,Personalised nurture journey
+C001199,0.608,Medium,1082.3,Personalised nurture journey
+C001200,0.955,High,377.86,Win-back campaign

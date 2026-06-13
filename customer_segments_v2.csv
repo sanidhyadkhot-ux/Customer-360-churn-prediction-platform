@@ -1,0 +1,1201 @@
+customer_id,customer_segment_v2,value_score,engagement_score,churn_risk_band,clv_proxy
+C000001,Engaged Growth Customer,Mid Value,High Engagement,Medium,430.65
+C000002,Standard Customer,Mid Value,Medium Engagement,Medium,446.74
+C000003,Loyal High Value,High Value,Low Engagement,Low,1050.21
+C000004,At Risk Low Engagement,Low Value,Low Engagement,High,91.65
+C000005,Loyal High Value,High Value,High Engagement,Low,1358.0
+C000006,Standard Customer,Mid Value,Low Engagement,Medium,510.02
+C000007,At Risk Low Engagement,Low Value,High Engagement,High,111.38
+C000008,Engaged Growth Customer,Mid Value,High Engagement,Low,539.75
+C000009,Standard Customer,Mid Value,Low Engagement,Medium,705.77
+C000010,Loyal High Value,High Value,High Engagement,Low,917.86
+C000011,Loyal High Value,High Value,Medium Engagement,Low,2898.61
+C000012,Standard Customer,Mid Value,Low Engagement,Medium,556.96
+C000013,Standard Customer,Mid Value,Low Engagement,Medium,388.48
+C000014,Loyal High Value,High Value,Medium Engagement,Low,1685.19
+C000015,Loyal High Value,High Value,High Engagement,Low,1003.34
+C000016,Loyal High Value,High Value,High Engagement,Low,2021.39
+C000017,Loyal High Value,High Value,Medium Engagement,Medium,958.28
+C000018,Standard Customer,Low Value,Medium Engagement,Medium,328.58
+C000019,Engaged Growth Customer,Mid Value,High Engagement,Medium,538.25
+C000020,At Risk Low Engagement,Mid Value,Low Engagement,High,554.51
+C000021,At Risk Low Engagement,Mid Value,Low Engagement,High,558.47
+C000022,Loyal High Value,High Value,Medium Engagement,Low,1570.31
+C000023,Loyal High Value,High Value,Low Engagement,Low,770.3
+C000024,At Risk Low Engagement,Mid Value,Low Engagement,High,630.24
+C000025,At Risk Low Engagement,Mid Value,Low Engagement,High,369.54
+C000026,Standard Customer,Mid Value,Low Engagement,Medium,401.44
+C000027,Loyal High Value,High Value,Medium Engagement,Low,3189.2
+C000028,At Risk Low Engagement,Low Value,High Engagement,High,191.13
+C000029,At Risk Low Engagement,Low Value,Medium Engagement,High,86.23
+C000030,Standard Customer,Low Value,Medium Engagement,Medium,242.17
+C000031,Engaged Growth Customer,Mid Value,High Engagement,Medium,378.48
+C000032,Loyal High Value,High Value,Low Engagement,Low,971.08
+C000033,Standard Customer,Mid Value,Low Engagement,Medium,573.4
+C000034,Loyal High Value,High Value,High Engagement,Low,2718.43
+C000035,Loyal High Value,High Value,Low Engagement,Low,1435.97
+C000036,Engaged Growth Customer,Mid Value,High Engagement,Medium,592.22
+C000037,At Risk Low Engagement,Mid Value,Medium Engagement,High,361.44
+C000038,Standard Customer,Mid Value,Medium Engagement,Low,706.08
+C000039,Standard Customer,Low Value,Low Engagement,Medium,68.42
+C000040,Loyal High Value,High Value,Medium Engagement,Low,2346.83
+C000041,Engaged Growth Customer,Mid Value,High Engagement,Medium,662.78
+C000042,At Risk Low Engagement,Low Value,Medium Engagement,High,178.72
+C000043,Standard Customer,Low Value,Low Engagement,Medium,302.65
+C000044,At Risk Low Engagement,Low Value,Low Engagement,High,213.13
+C000045,Engaged Growth Customer,Low Value,High Engagement,Medium,269.28
+C000046,At Risk Low Engagement,Low Value,Low Engagement,High,299.11
+C000047,Loyal High Value,High Value,High Engagement,Low,2471.93
+C000048,Loyal High Value,High Value,High Engagement,Medium,849.65
+C000049,Standard Customer,Mid Value,Medium Engagement,Medium,358.32
+C000050,At Risk Low Engagement,Mid Value,Medium Engagement,High,682.7
+C000051,Standard Customer,Mid Value,Medium Engagement,Medium,611.9
+C000052,Standard Customer,Low Value,Medium Engagement,Medium,164.14
+C000053,At Risk Low Engagement,Low Value,Low Engagement,High,77.67
+C000054,Standard Customer,Mid Value,Medium Engagement,Low,551.74
+C000055,Loyal High Value,High Value,High Engagement,Low,1788.33
+C000056,Standard Customer,Low Value,Medium Engagement,Medium,38.24
+C000057,At Risk Low Engagement,Mid Value,Low Engagement,High,510.85
+C000058,Standard Customer,Mid Value,Low Engagement,Medium,374.06
+C000059,Engaged Growth Customer,Mid Value,High Engagement,Low,455.49
+C000060,Standard Customer,Low Value,Medium Engagement,Medium,210.88
+C000061,At Risk Low Engagement,Mid Value,Low Engagement,High,615.26
+C000062,Standard Customer,Mid Value,Medium Engagement,Medium,424.88
+C000063,Engaged Growth Customer,Mid Value,High Engagement,Low,485.58
+C000064,At Risk Low Engagement,Mid Value,Medium Engagement,High,376.0
+C000065,Standard Customer,Mid Value,Low Engagement,Medium,502.76
+C000066,At Risk Low Engagement,Low Value,Low Engagement,High,232.03
+C000067,Loyal High Value,High Value,High Engagement,Low,1386.32
+C000068,Loyal High Value,High Value,Medium Engagement,Medium,755.69
+C000069,Loyal High Value,High Value,Medium Engagement,Low,2209.49
+C000070,At Risk Low Engagement,Mid Value,High Engagement,High,419.76
+C000071,Standard Customer,Mid Value,Medium Engagement,Medium,516.0
+C000072,Loyal High Value,High Value,Medium Engagement,Low,3808.87
+C000073,At Risk Low Engagement,Low Value,High Engagement,High,246.08
+C000074,At Risk Low Engagement,Mid Value,Medium Engagement,High,462.5
+C000075,Loyal High Value,High Value,Medium Engagement,Low,967.09
+C000076,Standard Customer,Mid Value,Low Engagement,Medium,441.79
+C000077,Standard Customer,Low Value,Low Engagement,Medium,52.56
+C000078,Loyal High Value,High Value,High Engagement,Medium,1216.6
+C000079,Loyal High Value,High Value,Medium Engagement,Low,1244.71
+C000080,Standard Customer,Low Value,Low Engagement,Medium,335.02
+C000081,Standard Customer,Mid Value,Low Engagement,Medium,480.97
+C000082,At Risk Low Engagement,Mid Value,Low Engagement,High,454.52
+C000083,Loyal High Value,High Value,Medium Engagement,Low,962.36
+C000084,Loyal High Value,High Value,High Engagement,Low,2536.87
+C000085,Loyal High Value,High Value,High Engagement,Low,1261.83
+C000086,Standard Customer,Mid Value,Medium Engagement,Medium,383.68
+C000087,Loyal High Value,High Value,Medium Engagement,Medium,1311.19
+C000088,Loyal High Value,High Value,High Engagement,Low,3316.67
+C000089,At Risk Low Engagement,Mid Value,Medium Engagement,High,401.81
+C000090,At Risk Low Engagement,Low Value,Low Engagement,High,325.16
+C000091,At Risk Low Engagement,Low Value,Low Engagement,High,279.48
+C000092,At Risk Low Engagement,Mid Value,Low Engagement,High,369.29
+C000093,Standard Customer,Mid Value,Medium Engagement,Medium,683.28
+C000094,Engaged Growth Customer,Low Value,High Engagement,Medium,321.42
+C000095,Standard Customer,Low Value,Medium Engagement,Medium,130.61
+C000096,Standard Customer,Mid Value,Medium Engagement,Medium,560.03
+C000097,At Risk Low Engagement,Low Value,High Engagement,High,190.76
+C000098,Engaged Growth Customer,Low Value,High Engagement,Medium,200.55
+C000099,At Risk Low Engagement,Low Value,Low Engagement,High,91.48
+C000100,Loyal High Value,High Value,High Engagement,Low,990.32
+C000101,Standard Customer,Mid Value,Medium Engagement,Medium,679.55
+C000102,Loyal High Value,High Value,Medium Engagement,Low,847.77
+C000103,At Risk Low Engagement,Low Value,Low Engagement,High,270.33
+C000104,High Value At Risk,High Value,Medium Engagement,High,1206.97
+C000105,Loyal High Value,High Value,High Engagement,Medium,1028.66
+C000106,Standard Customer,Low Value,Low Engagement,Medium,276.96
+C000107,Loyal High Value,High Value,Medium Engagement,Low,801.23
+C000108,High Value At Risk,High Value,Low Engagement,High,779.45
+C000109,At Risk Low Engagement,Low Value,Low Engagement,High,257.55
+C000110,At Risk Low Engagement,Mid Value,Low Engagement,High,452.89
+C000111,At Risk Low Engagement,Low Value,Low Engagement,High,229.4
+C000112,Loyal High Value,High Value,Medium Engagement,Low,1085.11
+C000113,At Risk Low Engagement,Low Value,Low Engagement,High,287.5
+C000114,Engaged Growth Customer,Mid Value,High Engagement,Medium,520.6
+C000115,Engaged Growth Customer,Mid Value,High Engagement,Medium,513.88
+C000116,Engaged Growth Customer,Low Value,High Engagement,Medium,231.68
+C000117,At Risk Low Engagement,Low Value,Medium Engagement,High,93.21
+C000118,Loyal High Value,High Value,Medium Engagement,Low,737.19
+C000119,At Risk Low Engagement,Low Value,Medium Engagement,High,164.4
+C000120,At Risk Low Engagement,Low Value,Low Engagement,High,234.96
+C000121,Loyal High Value,High Value,Medium Engagement,Low,1555.43
+C000122,At Risk Low Engagement,Low Value,Medium Engagement,High,132.69
+C000123,At Risk Low Engagement,Low Value,Low Engagement,High,97.59
+C000124,At Risk Low Engagement,Low Value,Low Engagement,High,327.75
+C000125,Loyal High Value,High Value,Medium Engagement,Low,2701.2
+C000126,Loyal High Value,High Value,Low Engagement,Low,5101.78
+C000127,Engaged Growth Customer,Mid Value,High Engagement,Medium,631.15
+C000128,At Risk Low Engagement,Low Value,Low Engagement,High,315.53
+C000129,Engaged Growth Customer,Mid Value,High Engagement,Medium,624.75
+C000130,At Risk Low Engagement,Mid Value,Low Engagement,High,575.03
+C000131,Standard Customer,Mid Value,Medium Engagement,Medium,565.22
+C000132,Standard Customer,Mid Value,Medium Engagement,Low,664.41
+C000133,Standard Customer,Low Value,Medium Engagement,Medium,341.24
+C000134,Engaged Growth Customer,Mid Value,High Engagement,Medium,689.42
+C000135,Loyal High Value,High Value,High Engagement,Low,1193.98
+C000136,Loyal High Value,High Value,Medium Engagement,Low,741.48
+C000137,Loyal High Value,High Value,Medium Engagement,Low,1919.83
+C000138,Standard Customer,Mid Value,Medium Engagement,Low,663.61
+C000139,Engaged Growth Customer,Low Value,High Engagement,Medium,55.02
+C000140,Loyal High Value,High Value,Medium Engagement,Low,774.87
+C000141,Standard Customer,Mid Value,Low Engagement,Medium,610.57
+C000142,Loyal High Value,High Value,Low Engagement,Medium,913.41
+C000143,At Risk Low Engagement,Low Value,Low Engagement,High,323.92
+C000144,Standard Customer,Low Value,Low Engagement,Medium,319.2
+C000145,Loyal High Value,High Value,Low Engagement,Low,915.6
+C000146,At Risk Low Engagement,Low Value,High Engagement,High,205.68
+C000147,Loyal High Value,High Value,High Engagement,Low,816.8
+C000148,Standard Customer,Low Value,Low Engagement,Medium,259.15
+C000149,At Risk Low Engagement,Low Value,High Engagement,High,261.52
+C000150,At Risk Low Engagement,Mid Value,High Engagement,High,438.2
+C000151,At Risk Low Engagement,Low Value,Low Engagement,High,266.78
+C000152,Standard Customer,Low Value,Medium Engagement,Medium,312.81
+C000153,At Risk Low Engagement,Low Value,Low Engagement,High,73.12
+C000154,At Risk Low Engagement,Low Value,High Engagement,High,228.34
+C000155,Standard Customer,Mid Value,Medium Engagement,Medium,489.79
+C000156,At Risk Low Engagement,Low Value,High Engagement,High,150.06
+C000157,Loyal High Value,High Value,Medium Engagement,Low,1287.08
+C000158,At Risk Low Engagement,Low Value,Low Engagement,High,137.63
+C000159,Loyal High Value,High Value,High Engagement,Low,1084.01
+C000160,Standard Customer,Mid Value,Low Engagement,Medium,417.64
+C000161,At Risk Low Engagement,Low Value,Medium Engagement,High,23.13
+C000162,Loyal High Value,High Value,High Engagement,Low,4620.3
+C000163,At Risk Low Engagement,Low Value,High Engagement,High,58.84
+C000164,Loyal High Value,High Value,Medium Engagement,Low,1167.9
+C000165,Loyal High Value,High Value,Low Engagement,Low,2248.34
+C000166,Loyal High Value,High Value,Low Engagement,Low,3947.26
+C000167,Loyal High Value,High Value,Medium Engagement,Low,1167.93
+C000168,Engaged Growth Customer,Low Value,High Engagement,Medium,86.87
+C000169,At Risk Low Engagement,Low Value,Low Engagement,High,117.84
+C000170,At Risk Low Engagement,Low Value,Medium Engagement,High,290.77
+C000171,Standard Customer,Mid Value,Medium Engagement,Low,379.07
+C000172,Loyal High Value,High Value,Low Engagement,Medium,1237.19
+C000173,Engaged Growth Customer,Mid Value,High Engagement,Medium,731.05
+C000174,At Risk Low Engagement,Mid Value,Medium Engagement,High,403.47
+C000175,At Risk Low Engagement,Low Value,Low Engagement,High,242.95
+C000176,Standard Customer,Mid Value,Low Engagement,Medium,458.46
+C000177,At Risk Low Engagement,Mid Value,Medium Engagement,High,536.56
+C000178,Standard Customer,Mid Value,Medium Engagement,Low,627.08
+C000179,At Risk Low Engagement,Low Value,Low Engagement,High,104.1
+C000180,Standard Customer,Low Value,Low Engagement,Medium,288.18
+C000181,Loyal High Value,High Value,High Engagement,Low,1203.17
+C000182,Standard Customer,Low Value,Medium Engagement,Medium,142.32
+C000183,At Risk Low Engagement,Mid Value,Low Engagement,High,359.03
+C000184,At Risk Low Engagement,Mid Value,Low Engagement,High,590.03
+C000185,Standard Customer,Low Value,Medium Engagement,Medium,298.62
+C000186,Standard Customer,Mid Value,Medium Engagement,Medium,443.54
+C000187,Standard Customer,Mid Value,Low Engagement,Medium,394.05
+C000188,Standard Customer,Mid Value,Low Engagement,Low,672.34
+C000189,At Risk Low Engagement,Low Value,High Engagement,High,262.27
+C000190,At Risk Low Engagement,Low Value,High Engagement,High,267.69
+C000191,Loyal High Value,High Value,Low Engagement,Low,1540.2
+C000192,Loyal High Value,High Value,High Engagement,Low,2263.82
+C000193,Standard Customer,Mid Value,Medium Engagement,Low,352.75
+C000194,Standard Customer,Mid Value,Medium Engagement,Medium,713.17
+C000195,Standard Customer,Mid Value,Medium Engagement,Medium,364.95
+C000196,Engaged Growth Customer,Low Value,High Engagement,Medium,264.18
+C000197,Engaged Growth Customer,Mid Value,High Engagement,Low,633.1
+C000198,Standard Customer,Mid Value,Medium Engagement,Medium,655.92
+C000199,Standard Customer,Mid Value,Low Engagement,Medium,576.33
+C000200,At Risk Low Engagement,Low Value,Medium Engagement,High,43.96
+C000201,Engaged Growth Customer,Mid Value,High Engagement,Medium,496.76
+C000202,Loyal High Value,High Value,Low Engagement,Low,1815.88
+C000203,Engaged Growth Customer,Mid Value,High Engagement,Medium,423.31
+C000204,Loyal High Value,High Value,Medium Engagement,Low,743.65
+C000205,Standard Customer,Mid Value,Low Engagement,Medium,718.58
+C000206,Standard Customer,Mid Value,Medium Engagement,Medium,424.32
+C000207,Loyal High Value,High Value,High Engagement,Low,2416.18
+C000208,Loyal High Value,High Value,Medium Engagement,Low,1757.07
+C000209,At Risk Low Engagement,Low Value,Low Engagement,High,19.82
+C000210,Loyal High Value,High Value,High Engagement,Low,4215.85
+C000211,At Risk Low Engagement,Low Value,Medium Engagement,High,209.91
+C000212,At Risk Low Engagement,Low Value,Low Engagement,High,179.58
+C000213,Loyal High Value,High Value,Low Engagement,Low,1363.12
+C000214,At Risk Low Engagement,Mid Value,Low Engagement,High,452.26
+C000215,Engaged Growth Customer,Low Value,High Engagement,Medium,163.59
+C000216,Engaged Growth Customer,Mid Value,High Engagement,Medium,618.61
+C000217,Engaged Growth Customer,Mid Value,High Engagement,Medium,432.18
+C000218,Engaged Growth Customer,Low Value,High Engagement,Medium,328.51
+C000219,Loyal High Value,High Value,Medium Engagement,Low,1762.94
+C000220,Standard Customer,Low Value,Medium Engagement,Medium,254.9
+C000221,Standard Customer,Mid Value,Low Engagement,Medium,690.88
+C000222,Standard Customer,Low Value,Medium Engagement,Medium,328.19
+C000223,At Risk Low Engagement,Low Value,Low Engagement,High,120.11
+C000224,At Risk Low Engagement,Low Value,Medium Engagement,High,103.38
+C000225,Engaged Growth Customer,Mid Value,High Engagement,Low,672.22
+C000226,Engaged Growth Customer,Mid Value,High Engagement,Medium,496.13
+C000227,Loyal High Value,High Value,Low Engagement,Low,899.22
+C000228,Standard Customer,Mid Value,Low Engagement,Low,543.61
+C000229,At Risk Low Engagement,Mid Value,Medium Engagement,High,389.51
+C000230,Standard Customer,Low Value,Low Engagement,Medium,289.45
+C000231,Standard Customer,Mid Value,Low Engagement,Medium,554.67
+C000232,Engaged Growth Customer,Mid Value,High Engagement,Medium,551.89
+C000233,Loyal High Value,High Value,Medium Engagement,Low,1196.74
+C000234,At Risk Low Engagement,Low Value,High Engagement,High,174.0
+C000235,At Risk Low Engagement,Low Value,Medium Engagement,High,338.58
+C000236,Engaged Growth Customer,Mid Value,High Engagement,Medium,709.63
+C000237,High Value At Risk,High Value,High Engagement,High,743.18
+C000238,Standard Customer,Low Value,Medium Engagement,Medium,341.96
+C000239,At Risk Low Engagement,Low Value,Low Engagement,High,176.36
+C000240,Loyal High Value,High Value,Medium Engagement,Low,745.93
+C000241,Loyal High Value,High Value,High Engagement,Low,917.14
+C000242,Loyal High Value,High Value,Low Engagement,Medium,1462.27
+C000243,Loyal High Value,High Value,Medium Engagement,Low,826.44
+C000244,At Risk Low Engagement,Low Value,Low Engagement,High,24.17
+C000245,Standard Customer,Mid Value,Medium Engagement,Medium,388.27
+C000246,At Risk Low Engagement,Low Value,Low Engagement,High,242.5
+C000247,Loyal High Value,High Value,Low Engagement,Low,3132.83
+C000248,Engaged Growth Customer,Mid Value,High Engagement,Medium,438.28
+C000249,At Risk Low Engagement,Mid Value,Low Engagement,High,380.34
+C000250,Loyal High Value,High Value,Medium Engagement,Low,958.88
+C000251,Standard Customer,Low Value,Medium Engagement,Medium,84.37
+C000252,Engaged Growth Customer,Mid Value,High Engagement,Medium,441.02
+C000253,Loyal High Value,High Value,High Engagement,Low,3603.49
+C000254,At Risk Low Engagement,Low Value,Low Engagement,High,100.72
+C000255,Standard Customer,Mid Value,Low Engagement,Low,708.24
+C000256,Standard Customer,Mid Value,Medium Engagement,Low,698.71
+C000257,At Risk Low Engagement,Low Value,Low Engagement,High,277.96
+C000258,At Risk Low Engagement,Low Value,Low Engagement,High,206.51
+C000259,At Risk Low Engagement,Low Value,High Engagement,High,281.92
+C000260,At Risk Low Engagement,Low Value,Low Engagement,High,351.39
+C000261,At Risk Low Engagement,Mid Value,Low Engagement,High,361.11
+C000262,Engaged Growth Customer,Low Value,High Engagement,Medium,233.38
+C000263,Standard Customer,Mid Value,Medium Engagement,Medium,468.64
+C000264,At Risk Low Engagement,Low Value,Low Engagement,High,46.47
+C000265,Loyal High Value,High Value,Low Engagement,Medium,961.38
+C000266,Standard Customer,Mid Value,Medium Engagement,Medium,377.59
+C000267,Engaged Growth Customer,Low Value,High Engagement,Medium,145.89
+C000268,Loyal High Value,High Value,Medium Engagement,Low,993.02
+C000269,Loyal High Value,High Value,High Engagement,Low,1063.1
+C000270,Loyal High Value,High Value,High Engagement,Low,2042.34
+C000271,At Risk Low Engagement,Low Value,Low Engagement,High,196.04
+C000272,At Risk Low Engagement,Low Value,Medium Engagement,High,146.38
+C000273,At Risk Low Engagement,Low Value,High Engagement,High,141.89
+C000274,Standard Customer,Low Value,Medium Engagement,Medium,173.11
+C000275,Loyal High Value,High Value,Medium Engagement,Low,785.9
+C000276,Engaged Growth Customer,Mid Value,High Engagement,Medium,694.07
+C000277,Standard Customer,Mid Value,Medium Engagement,Low,483.74
+C000278,Loyal High Value,High Value,Low Engagement,Low,956.39
+C000279,Loyal High Value,High Value,Medium Engagement,Low,887.33
+C000280,At Risk Low Engagement,Low Value,Low Engagement,High,289.1
+C000281,At Risk Low Engagement,Low Value,Medium Engagement,High,65.54
+C000282,Engaged Growth Customer,Mid Value,High Engagement,Medium,481.89
+C000283,Loyal High Value,High Value,Medium Engagement,Low,1688.5
+C000284,Engaged Growth Customer,Mid Value,High Engagement,Medium,493.25
+C000285,Loyal High Value,High Value,High Engagement,Low,3560.08
+C000286,Standard Customer,Mid Value,Medium Engagement,Medium,581.61
+C000287,Standard Customer,Mid Value,Medium Engagement,Medium,432.65
+C000288,Standard Customer,Low Value,Medium Engagement,Medium,327.7
+C000289,At Risk Low Engagement,Low Value,Medium Engagement,High,66.46
+C000290,At Risk Low Engagement,Low Value,Low Engagement,High,80.77
+C000291,Standard Customer,Low Value,Low Engagement,Medium,200.33
+C000292,At Risk Low Engagement,Low Value,High Engagement,High,190.57
+C000293,Standard Customer,Mid Value,Low Engagement,Medium,510.48
+C000294,Loyal High Value,High Value,Low Engagement,Low,2473.86
+C000295,At Risk Low Engagement,Low Value,Medium Engagement,High,262.89
+C000296,At Risk Low Engagement,Mid Value,Low Engagement,High,481.8
+C000297,At Risk Low Engagement,Low Value,Low Engagement,High,51.4
+C000298,Engaged Growth Customer,Mid Value,High Engagement,Medium,568.84
+C000299,At Risk Low Engagement,Low Value,Low Engagement,High,280.84
+C000300,Loyal High Value,High Value,High Engagement,Medium,940.04
+C000301,Standard Customer,Low Value,Medium Engagement,Medium,336.01
+C000302,Loyal High Value,High Value,High Engagement,Low,1570.9
+C000303,Standard Customer,Mid Value,Low Engagement,Medium,485.23
+C000304,Loyal High Value,High Value,High Engagement,Medium,1447.32
+C000305,Loyal High Value,High Value,Medium Engagement,Low,1442.56
+C000306,Engaged Growth Customer,Mid Value,High Engagement,Low,696.19
+C000307,Standard Customer,Mid Value,Medium Engagement,Medium,381.48
+C000308,Standard Customer,Mid Value,Low Engagement,Low,713.64
+C000309,At Risk Low Engagement,Low Value,High Engagement,High,106.91
+C000310,Engaged Growth Customer,Mid Value,High Engagement,Low,699.85
+C000311,Loyal High Value,High Value,High Engagement,Medium,1084.54
+C000312,At Risk Low Engagement,Low Value,Low Engagement,High,281.79
+C000313,Standard Customer,Low Value,Low Engagement,Medium,249.45
+C000314,Standard Customer,Mid Value,Low Engagement,Medium,603.82
+C000315,Loyal High Value,High Value,High Engagement,Low,2223.02
+C000316,Standard Customer,Low Value,Medium Engagement,Medium,257.61
+C000317,Loyal High Value,High Value,Medium Engagement,Low,3171.1
+C000318,Loyal High Value,High Value,High Engagement,Low,1278.0
+C000319,Engaged Growth Customer,Mid Value,High Engagement,Medium,609.46
+C000320,Engaged Growth Customer,Mid Value,High Engagement,Low,606.61
+C000321,At Risk Low Engagement,Low Value,High Engagement,High,80.98
+C000322,Standard Customer,Mid Value,Low Engagement,Medium,572.88
+C000323,Loyal High Value,High Value,Medium Engagement,Medium,877.56
+C000324,Standard Customer,Low Value,Medium Engagement,Medium,209.76
+C000325,Loyal High Value,High Value,High Engagement,Low,1400.13
+C000326,Loyal High Value,High Value,High Engagement,Low,3201.15
+C000327,At Risk Low Engagement,Mid Value,Medium Engagement,High,441.49
+C000328,Standard Customer,Low Value,Low Engagement,Medium,209.45
+C000329,Standard Customer,Mid Value,Medium Engagement,Medium,381.83
+C000330,At Risk Low Engagement,Low Value,Medium Engagement,High,303.05
+C000331,Standard Customer,Mid Value,Medium Engagement,Low,498.61
+C000332,Loyal High Value,High Value,Medium Engagement,Low,1457.58
+C000333,Engaged Growth Customer,Mid Value,High Engagement,Low,655.4
+C000334,Standard Customer,Mid Value,Medium Engagement,Medium,542.15
+C000335,At Risk Low Engagement,Low Value,Medium Engagement,High,296.85
+C000336,At Risk Low Engagement,Low Value,Low Engagement,High,79.36
+C000337,Standard Customer,Low Value,Low Engagement,Medium,232.19
+C000338,Standard Customer,Low Value,Medium Engagement,Medium,275.64
+C000339,Engaged Growth Customer,Low Value,High Engagement,Medium,287.74
+C000340,At Risk Low Engagement,Low Value,Low Engagement,High,251.63
+C000341,Loyal High Value,High Value,High Engagement,Low,2307.48
+C000342,Loyal High Value,High Value,Low Engagement,Medium,1125.0
+C000343,At Risk Low Engagement,Low Value,High Engagement,High,221.1
+C000344,At Risk Low Engagement,Low Value,Medium Engagement,High,180.53
+C000345,At Risk Low Engagement,Mid Value,High Engagement,High,590.16
+C000346,Loyal High Value,High Value,Low Engagement,Low,3295.39
+C000347,At Risk Low Engagement,Low Value,Low Engagement,High,272.41
+C000348,Loyal High Value,High Value,High Engagement,Low,992.39
+C000349,Standard Customer,Mid Value,Medium Engagement,Medium,604.34
+C000350,Loyal High Value,High Value,Medium Engagement,Low,2608.34
+C000351,At Risk Low Engagement,Low Value,High Engagement,High,148.42
+C000352,Standard Customer,Low Value,Medium Engagement,Medium,89.24
+C000353,At Risk Low Engagement,Low Value,Low Engagement,High,82.03
+C000354,Standard Customer,Low Value,Medium Engagement,Medium,207.05
+C000355,Standard Customer,Mid Value,Low Engagement,Medium,622.98
+C000356,Engaged Growth Customer,Mid Value,High Engagement,Medium,615.46
+C000357,At Risk Low Engagement,Mid Value,High Engagement,High,441.3
+C000358,Loyal High Value,High Value,Medium Engagement,Low,979.31
+C000359,Loyal High Value,High Value,High Engagement,Low,903.18
+C000360,At Risk Low Engagement,Mid Value,High Engagement,High,392.8
+C000361,Standard Customer,Low Value,Medium Engagement,Medium,284.0
+C000362,At Risk Low Engagement,Low Value,High Engagement,High,48.74
+C000363,At Risk Low Engagement,Mid Value,Medium Engagement,High,717.82
+C000364,Standard Customer,Mid Value,Medium Engagement,Medium,387.35
+C000365,Loyal High Value,High Value,Low Engagement,Low,3023.44
+C000366,Loyal High Value,High Value,Low Engagement,Low,1554.31
+C000367,At Risk Low Engagement,Mid Value,Low Engagement,High,704.85
+C000368,Loyal High Value,High Value,Medium Engagement,Low,784.13
+C000369,Loyal High Value,High Value,Low Engagement,Low,4317.42
+C000370,Standard Customer,Low Value,Low Engagement,Medium,350.9
+C000371,Standard Customer,Mid Value,Low Engagement,Medium,611.6
+C000372,Loyal High Value,High Value,Low Engagement,Low,738.82
+C000373,At Risk Low Engagement,Mid Value,Medium Engagement,High,578.76
+C000374,Loyal High Value,High Value,Low Engagement,Low,2275.38
+C000375,High Value At Risk,High Value,Low Engagement,High,818.8
+C000376,Loyal High Value,High Value,Medium Engagement,Low,852.81
+C000377,At Risk Low Engagement,Low Value,Low Engagement,High,179.68
+C000378,Standard Customer,Mid Value,Medium Engagement,Medium,684.17
+C000379,At Risk Low Engagement,Low Value,Low Engagement,High,242.79
+C000380,Standard Customer,Mid Value,Medium Engagement,Medium,662.71
+C000381,Loyal High Value,High Value,Medium Engagement,Low,840.86
+C000382,Standard Customer,Mid Value,Medium Engagement,Medium,351.48
+C000383,Standard Customer,Mid Value,Medium Engagement,Medium,543.4
+C000384,Standard Customer,Mid Value,Low Engagement,Medium,561.9
+C000385,Loyal High Value,High Value,High Engagement,Low,2088.35
+C000386,Loyal High Value,High Value,High Engagement,Low,1703.31
+C000387,Standard Customer,Mid Value,Medium Engagement,Medium,601.7
+C000388,Standard Customer,Mid Value,Low Engagement,Medium,570.85
+C000389,At Risk Low Engagement,Mid Value,Medium Engagement,High,656.29
+C000390,Engaged Growth Customer,Low Value,High Engagement,Medium,77.6
+C000391,Loyal High Value,High Value,Low Engagement,Low,1492.19
+C000392,Standard Customer,Low Value,Medium Engagement,Medium,159.28
+C000393,At Risk Low Engagement,Mid Value,High Engagement,High,440.92
+C000394,Loyal High Value,High Value,Medium Engagement,Low,906.12
+C000395,Loyal High Value,High Value,Medium Engagement,Low,4486.42
+C000396,At Risk Low Engagement,Low Value,Low Engagement,High,188.24
+C000397,Standard Customer,Mid Value,Medium Engagement,Medium,718.52
+C000398,Standard Customer,Mid Value,Low Engagement,Medium,677.43
+C000399,Loyal High Value,High Value,Low Engagement,Medium,1031.63
+C000400,At Risk Low Engagement,Mid Value,Low Engagement,High,484.79
+C000401,At Risk Low Engagement,Low Value,Low Engagement,High,142.84
+C000402,Loyal High Value,High Value,Medium Engagement,Low,1204.9
+C000403,At Risk Low Engagement,Low Value,Medium Engagement,High,203.04
+C000404,Standard Customer,Low Value,Medium Engagement,Medium,209.48
+C000405,Loyal High Value,High Value,Medium Engagement,Low,2178.12
+C000406,Loyal High Value,High Value,High Engagement,Low,2108.31
+C000407,Engaged Growth Customer,Low Value,High Engagement,Medium,345.86
+C000408,Loyal High Value,High Value,Medium Engagement,Low,4537.47
+C000409,Standard Customer,Low Value,Low Engagement,Medium,168.41
+C000410,Engaged Growth Customer,Mid Value,High Engagement,Medium,370.81
+C000411,Loyal High Value,High Value,High Engagement,Medium,1286.37
+C000412,Loyal High Value,High Value,Low Engagement,Low,813.79
+C000413,At Risk Low Engagement,Mid Value,Medium Engagement,High,607.56
+C000414,Engaged Growth Customer,Low Value,High Engagement,Medium,236.7
+C000415,Loyal High Value,High Value,Low Engagement,Low,2396.18
+C000416,At Risk Low Engagement,Mid Value,Medium Engagement,High,381.19
+C000417,Standard Customer,Mid Value,Medium Engagement,Low,651.43
+C000418,Standard Customer,Mid Value,Medium Engagement,Medium,568.11
+C000419,High Value At Risk,High Value,High Engagement,High,750.65
+C000420,Standard Customer,Mid Value,Low Engagement,Medium,400.03
+C000421,Loyal High Value,High Value,Medium Engagement,Low,2413.56
+C000422,Loyal High Value,High Value,Medium Engagement,Medium,888.23
+C000423,At Risk Low Engagement,Low Value,High Engagement,High,306.65
+C000424,At Risk Low Engagement,Low Value,Low Engagement,High,136.0
+C000425,Loyal High Value,High Value,High Engagement,Medium,1274.56
+C000426,Loyal High Value,High Value,High Engagement,Low,949.27
+C000427,Loyal High Value,High Value,Medium Engagement,Low,742.57
+C000428,Loyal High Value,High Value,Medium Engagement,Low,908.59
+C000429,At Risk Low Engagement,Mid Value,Low Engagement,High,602.36
+C000430,Loyal High Value,High Value,Low Engagement,Low,4121.91
+C000431,Loyal High Value,High Value,Low Engagement,Medium,751.97
+C000432,Engaged Growth Customer,Low Value,High Engagement,Medium,149.97
+C000433,Standard Customer,Mid Value,Medium Engagement,Low,605.7
+C000434,At Risk Low Engagement,Low Value,Medium Engagement,High,270.28
+C000435,Loyal High Value,High Value,Medium Engagement,Low,1974.74
+C000436,At Risk Low Engagement,Low Value,High Engagement,High,118.3
+C000437,Loyal High Value,High Value,Medium Engagement,Low,1031.62
+C000438,At Risk Low Engagement,Low Value,Medium Engagement,High,230.3
+C000439,Engaged Growth Customer,Mid Value,High Engagement,Medium,505.44
+C000440,At Risk Low Engagement,Low Value,Low Engagement,High,300.34
+C000441,High Value At Risk,High Value,High Engagement,High,743.85
+C000442,Standard Customer,Mid Value,Low Engagement,Medium,496.39
+C000443,Loyal High Value,High Value,Low Engagement,Low,900.32
+C000444,At Risk Low Engagement,Low Value,Low Engagement,High,201.33
+C000445,Engaged Growth Customer,Low Value,High Engagement,Medium,230.2
+C000446,Standard Customer,Low Value,Low Engagement,Medium,351.08
+C000447,Loyal High Value,High Value,Low Engagement,Low,4250.63
+C000448,Loyal High Value,High Value,Low Engagement,Low,955.96
+C000449,At Risk Low Engagement,Mid Value,High Engagement,High,448.02
+C000450,Engaged Growth Customer,Low Value,High Engagement,Medium,322.82
+C000451,Loyal High Value,High Value,High Engagement,Low,1422.53
+C000452,At Risk Low Engagement,Low Value,Low Engagement,High,319.47
+C000453,Engaged Growth Customer,Low Value,High Engagement,Medium,229.13
+C000454,Standard Customer,Low Value,Low Engagement,Medium,207.3
+C000455,Standard Customer,Low Value,Low Engagement,Medium,239.64
+C000456,Standard Customer,Low Value,Medium Engagement,Medium,199.42
+C000457,At Risk Low Engagement,Low Value,High Engagement,High,294.79
+C000458,Loyal High Value,High Value,Medium Engagement,Low,925.48
+C000459,Loyal High Value,High Value,Low Engagement,Low,1145.48
+C000460,At Risk Low Engagement,Mid Value,Low Engagement,High,597.08
+C000461,Loyal High Value,High Value,High Engagement,Low,1535.48
+C000462,Standard Customer,Low Value,Low Engagement,Medium,233.13
+C000463,Engaged Growth Customer,Mid Value,High Engagement,Medium,642.59
+C000464,At Risk Low Engagement,Low Value,Low Engagement,High,150.03
+C000465,Loyal High Value,High Value,High Engagement,Low,1883.53
+C000466,Loyal High Value,High Value,High Engagement,Low,1399.56
+C000467,Engaged Growth Customer,Mid Value,High Engagement,Low,646.7
+C000468,At Risk Low Engagement,Low Value,Medium Engagement,High,311.52
+C000469,Loyal High Value,High Value,High Engagement,Low,1606.53
+C000470,Standard Customer,Mid Value,Low Engagement,Medium,449.09
+C000471,Standard Customer,Mid Value,Low Engagement,Medium,381.76
+C000472,Loyal High Value,High Value,Low Engagement,Low,1786.65
+C000473,Loyal High Value,High Value,Medium Engagement,Low,1246.69
+C000474,Loyal High Value,High Value,Low Engagement,Medium,794.47
+C000475,Loyal High Value,High Value,High Engagement,Low,2873.04
+C000476,Standard Customer,Mid Value,Medium Engagement,Low,690.96
+C000477,Engaged Growth Customer,Mid Value,High Engagement,Medium,370.03
+C000478,Loyal High Value,High Value,Low Engagement,Low,888.6
+C000479,Standard Customer,Mid Value,Medium Engagement,Medium,563.72
+C000480,Loyal High Value,High Value,Medium Engagement,Low,3083.53
+C000481,Loyal High Value,High Value,Medium Engagement,Medium,774.27
+C000482,Loyal High Value,High Value,Low Engagement,Low,2939.67
+C000483,Engaged Growth Customer,Mid Value,High Engagement,Low,480.43
+C000484,Engaged Growth Customer,Mid Value,High Engagement,Medium,491.1
+C000485,At Risk Low Engagement,Low Value,Medium Engagement,High,306.43
+C000486,Loyal High Value,High Value,High Engagement,Low,909.5
+C000487,Engaged Growth Customer,Mid Value,High Engagement,Medium,585.94
+C000488,Loyal High Value,High Value,High Engagement,Low,2383.34
+C000489,Standard Customer,Low Value,Low Engagement,Medium,260.21
+C000490,Loyal High Value,High Value,Medium Engagement,Low,1321.44
+C000491,Engaged Growth Customer,Mid Value,High Engagement,Medium,719.37
+C000492,Standard Customer,Mid Value,Medium Engagement,Low,512.47
+C000493,At Risk Low Engagement,Low Value,Low Engagement,High,95.78
+C000494,At Risk Low Engagement,Mid Value,Medium Engagement,High,697.71
+C000495,At Risk Low Engagement,Low Value,Medium Engagement,High,315.92
+C000496,At Risk Low Engagement,Mid Value,Low Engagement,High,418.36
+C000497,At Risk Low Engagement,Low Value,Low Engagement,High,12.6
+C000498,Standard Customer,Mid Value,Medium Engagement,Low,465.2
+C000499,At Risk Low Engagement,Low Value,High Engagement,High,139.9
+C000500,Loyal High Value,High Value,High Engagement,Low,803.37
+C000501,Loyal High Value,High Value,Medium Engagement,Low,1360.84
+C000502,Engaged Growth Customer,Low Value,High Engagement,Medium,304.22
+C000503,At Risk Low Engagement,Mid Value,Low Engagement,High,444.76
+C000504,Loyal High Value,High Value,High Engagement,Medium,944.86
+C000505,Engaged Growth Customer,Mid Value,High Engagement,Medium,379.05
+C000506,Loyal High Value,High Value,High Engagement,Low,3803.63
+C000507,Loyal High Value,High Value,Medium Engagement,Low,1657.74
+C000508,Loyal High Value,High Value,Medium Engagement,Low,1182.83
+C000509,Loyal High Value,High Value,Low Engagement,Medium,1232.98
+C000510,Standard Customer,Mid Value,Medium Engagement,Low,504.11
+C000511,At Risk Low Engagement,Low Value,High Engagement,High,144.83
+C000512,At Risk Low Engagement,Low Value,Medium Engagement,High,39.67
+C000513,At Risk Low Engagement,Mid Value,Low Engagement,High,413.28
+C000514,Loyal High Value,High Value,Medium Engagement,Low,1202.35
+C000515,Engaged Growth Customer,Low Value,High Engagement,Medium,119.81
+C000516,Standard Customer,Low Value,Medium Engagement,Medium,155.03
+C000517,Standard Customer,Mid Value,Low Engagement,Low,436.33
+C000518,Standard Customer,Low Value,Medium Engagement,Medium,116.13
+C000519,Standard Customer,Low Value,Medium Engagement,Medium,267.06
+C000520,Engaged Growth Customer,Mid Value,High Engagement,Medium,559.39
+C000521,At Risk Low Engagement,Low Value,Low Engagement,High,145.28
+C000522,Standard Customer,Low Value,Low Engagement,Medium,196.98
+C000523,Loyal High Value,High Value,Medium Engagement,Low,949.24
+C000524,Standard Customer,Low Value,Low Engagement,Medium,186.73
+C000525,Loyal High Value,High Value,High Engagement,Low,1739.67
+C000526,Standard Customer,Mid Value,Low Engagement,Medium,570.4
+C000527,Standard Customer,Mid Value,Low Engagement,Low,701.96
+C000528,Loyal High Value,High Value,Medium Engagement,Low,1065.31
+C000529,Engaged Growth Customer,Low Value,High Engagement,Medium,276.68
+C000530,Loyal High Value,High Value,High Engagement,Low,2231.78
+C000531,Loyal High Value,High Value,Medium Engagement,Low,1900.57
+C000532,Engaged Growth Customer,Mid Value,High Engagement,Medium,425.77
+C000533,Loyal High Value,High Value,Low Engagement,Low,1070.01
+C000534,Standard Customer,Mid Value,Low Engagement,Medium,532.4
+C000535,At Risk Low Engagement,Mid Value,High Engagement,High,558.49
+C000536,Loyal High Value,High Value,Medium Engagement,Low,948.6
+C000537,Standard Customer,Mid Value,Medium Engagement,Medium,444.92
+C000538,Engaged Growth Customer,Mid Value,High Engagement,Low,709.18
+C000539,Loyal High Value,High Value,Medium Engagement,Medium,743.58
+C000540,Engaged Growth Customer,Mid Value,High Engagement,Low,712.18
+C000541,Loyal High Value,High Value,High Engagement,Low,1443.75
+C000542,At Risk Low Engagement,Low Value,Medium Engagement,High,323.2
+C000543,At Risk Low Engagement,Low Value,Low Engagement,High,149.17
+C000544,At Risk Low Engagement,Mid Value,Medium Engagement,High,400.02
+C000545,At Risk Low Engagement,Low Value,Low Engagement,High,321.26
+C000546,Engaged Growth Customer,Mid Value,High Engagement,Medium,704.77
+C000547,Standard Customer,Low Value,Medium Engagement,Medium,53.09
+C000548,At Risk Low Engagement,Low Value,High Engagement,High,209.7
+C000549,Loyal High Value,High Value,High Engagement,Low,1119.3
+C000550,At Risk Low Engagement,Low Value,Low Engagement,High,44.1
+C000551,At Risk Low Engagement,Low Value,Low Engagement,High,42.05
+C000552,At Risk Low Engagement,Mid Value,Low Engagement,High,467.84
+C000553,Loyal High Value,High Value,High Engagement,Medium,931.23
+C000554,Standard Customer,Mid Value,Medium Engagement,Medium,363.51
+C000555,Standard Customer,Mid Value,Low Engagement,Medium,556.19
+C000556,Standard Customer,Low Value,Low Engagement,Medium,263.21
+C000557,Engaged Growth Customer,Mid Value,High Engagement,Medium,409.25
+C000558,At Risk Low Engagement,Low Value,Low Engagement,High,305.22
+C000559,Loyal High Value,High Value,High Engagement,Low,1284.61
+C000560,Standard Customer,Low Value,Medium Engagement,Medium,139.13
+C000561,Loyal High Value,High Value,Medium Engagement,Low,3081.85
+C000562,Standard Customer,Mid Value,Medium Engagement,Low,644.8
+C000563,Loyal High Value,High Value,High Engagement,Low,1495.85
+C000564,At Risk Low Engagement,Low Value,Low Engagement,High,67.78
+C000565,Standard Customer,Low Value,Low Engagement,Medium,282.58
+C000566,Engaged Growth Customer,Mid Value,High Engagement,Low,588.74
+C000567,Loyal High Value,High Value,Low Engagement,Low,1053.3
+C000568,Engaged Growth Customer,Low Value,High Engagement,Medium,300.14
+C000569,Standard Customer,Mid Value,Low Engagement,Medium,371.71
+C000570,Engaged Growth Customer,Mid Value,High Engagement,Medium,575.17
+C000571,Loyal High Value,High Value,High Engagement,Low,2924.16
+C000572,At Risk Low Engagement,Low Value,Medium Engagement,High,112.06
+C000573,Loyal High Value,High Value,Low Engagement,Low,3111.76
+C000574,At Risk Low Engagement,Mid Value,Low Engagement,High,606.57
+C000575,Standard Customer,Low Value,Medium Engagement,Medium,249.67
+C000576,Standard Customer,Mid Value,Low Engagement,Medium,362.04
+C000577,At Risk Low Engagement,Low Value,High Engagement,High,224.51
+C000578,Loyal High Value,High Value,Low Engagement,Low,2163.75
+C000579,Loyal High Value,High Value,Low Engagement,Low,3171.37
+C000580,Standard Customer,Low Value,Medium Engagement,Medium,350.52
+C000581,Engaged Growth Customer,Mid Value,High Engagement,Low,582.98
+C000582,Standard Customer,Low Value,Medium Engagement,Medium,250.16
+C000583,Loyal High Value,High Value,Medium Engagement,Medium,1018.23
+C000584,At Risk Low Engagement,Low Value,Medium Engagement,High,149.41
+C000585,Engaged Growth Customer,Mid Value,High Engagement,Medium,361.82
+C000586,Loyal High Value,High Value,Low Engagement,Low,1412.12
+C000587,At Risk Low Engagement,Low Value,Low Engagement,High,208.78
+C000588,Standard Customer,Low Value,Low Engagement,Medium,283.22
+C000589,Engaged Growth Customer,Mid Value,High Engagement,Low,532.32
+C000590,Loyal High Value,High Value,High Engagement,Medium,1011.63
+C000591,At Risk Low Engagement,Low Value,Medium Engagement,High,344.54
+C000592,Loyal High Value,High Value,Low Engagement,Low,805.42
+C000593,Loyal High Value,High Value,High Engagement,Low,3964.23
+C000594,Engaged Growth Customer,Mid Value,High Engagement,Low,597.01
+C000595,At Risk Low Engagement,Low Value,Medium Engagement,High,210.33
+C000596,Loyal High Value,High Value,Low Engagement,Medium,832.03
+C000597,Loyal High Value,High Value,Medium Engagement,Medium,835.37
+C000598,Loyal High Value,High Value,Medium Engagement,Low,2501.31
+C000599,Standard Customer,Mid Value,Medium Engagement,Medium,688.96
+C000600,Loyal High Value,High Value,Medium Engagement,Low,873.68
+C000601,Engaged Growth Customer,Mid Value,High Engagement,Low,645.54
+C000602,Engaged Growth Customer,Mid Value,High Engagement,Medium,356.32
+C000603,Loyal High Value,High Value,Medium Engagement,Low,2912.67
+C000604,At Risk Low Engagement,Low Value,Low Engagement,High,120.36
+C000605,Loyal High Value,High Value,Low Engagement,Low,3206.14
+C000606,At Risk Low Engagement,Low Value,Medium Engagement,High,332.66
+C000607,At Risk Low Engagement,Low Value,Low Engagement,High,99.66
+C000608,Loyal High Value,High Value,Low Engagement,Low,1145.83
+C000609,At Risk Low Engagement,Low Value,Low Engagement,High,111.94
+C000610,At Risk Low Engagement,Mid Value,Medium Engagement,High,514.38
+C000611,Loyal High Value,High Value,Medium Engagement,Medium,801.88
+C000612,Standard Customer,Mid Value,Medium Engagement,Medium,479.86
+C000613,Loyal High Value,High Value,High Engagement,Low,1102.83
+C000614,Loyal High Value,High Value,Medium Engagement,Medium,927.72
+C000615,Loyal High Value,High Value,Low Engagement,Low,2821.77
+C000616,Engaged Growth Customer,Mid Value,High Engagement,Low,705.43
+C000617,Loyal High Value,High Value,Low Engagement,Low,957.91
+C000618,Loyal High Value,High Value,High Engagement,Low,851.76
+C000619,Standard Customer,Mid Value,Low Engagement,Medium,402.84
+C000620,At Risk Low Engagement,Low Value,Medium Engagement,High,190.15
+C000621,Loyal High Value,High Value,Low Engagement,Low,1323.69
+C000622,Standard Customer,Mid Value,Medium Engagement,Medium,537.04
+C000623,Engaged Growth Customer,Low Value,High Engagement,Medium,78.14
+C000624,At Risk Low Engagement,Low Value,Low Engagement,High,328.5
+C000625,Loyal High Value,High Value,Low Engagement,Low,1607.89
+C000626,Engaged Growth Customer,Low Value,High Engagement,Medium,322.61
+C000627,At Risk Low Engagement,Low Value,Low Engagement,High,261.85
+C000628,Loyal High Value,High Value,Low Engagement,Medium,975.84
+C000629,Loyal High Value,High Value,Medium Engagement,Low,1560.59
+C000630,At Risk Low Engagement,Low Value,Low Engagement,High,186.99
+C000631,Standard Customer,Mid Value,Medium Engagement,Low,406.02
+C000632,Standard Customer,Mid Value,Medium Engagement,Low,650.03
+C000633,At Risk Low Engagement,Low Value,Low Engagement,High,160.59
+C000634,At Risk Low Engagement,Low Value,Medium Engagement,High,324.02
+C000635,Loyal High Value,High Value,High Engagement,Low,1347.23
+C000636,Loyal High Value,High Value,Medium Engagement,Low,2273.9
+C000637,Engaged Growth Customer,Mid Value,High Engagement,Medium,703.13
+C000638,Standard Customer,Mid Value,Low Engagement,Medium,419.26
+C000639,At Risk Low Engagement,Low Value,High Engagement,High,232.44
+C000640,At Risk Low Engagement,Mid Value,Low Engagement,High,468.55
+C000641,Loyal High Value,High Value,Medium Engagement,Low,980.89
+C000642,At Risk Low Engagement,Low Value,Low Engagement,High,146.4
+C000643,Standard Customer,Low Value,Low Engagement,Medium,321.23
+C000644,Standard Customer,Mid Value,Low Engagement,Medium,377.23
+C000645,At Risk Low Engagement,Low Value,High Engagement,High,145.19
+C000646,Standard Customer,Low Value,Low Engagement,Medium,332.18
+C000647,Standard Customer,Mid Value,Medium Engagement,Medium,664.74
+C000648,At Risk Low Engagement,Mid Value,Medium Engagement,High,584.55
+C000649,At Risk Low Engagement,Low Value,Low Engagement,High,302.48
+C000650,At Risk Low Engagement,Low Value,High Engagement,High,180.01
+C000651,Loyal High Value,High Value,Medium Engagement,Low,1075.97
+C000652,Loyal High Value,High Value,Low Engagement,Low,903.31
+C000653,At Risk Low Engagement,Low Value,Low Engagement,High,99.21
+C000654,Loyal High Value,High Value,Low Engagement,Low,1058.18
+C000655,Loyal High Value,High Value,Medium Engagement,Medium,811.57
+C000656,Engaged Growth Customer,Low Value,High Engagement,Medium,320.75
+C000657,At Risk Low Engagement,Mid Value,High Engagement,High,356.66
+C000658,Standard Customer,Mid Value,Low Engagement,Medium,569.26
+C000659,Loyal High Value,High Value,High Engagement,Low,1118.15
+C000660,Engaged Growth Customer,Mid Value,High Engagement,Low,521.66
+C000661,Engaged Growth Customer,Mid Value,High Engagement,Low,700.85
+C000662,At Risk Low Engagement,Low Value,Medium Engagement,High,136.49
+C000663,Engaged Growth Customer,Mid Value,High Engagement,Low,730.04
+C000664,At Risk Low Engagement,Low Value,Medium Engagement,High,75.66
+C000665,Loyal High Value,High Value,Low Engagement,Low,1306.72
+C000666,At Risk Low Engagement,Mid Value,High Engagement,High,427.26
+C000667,Standard Customer,Mid Value,Low Engagement,Medium,656.29
+C000668,Standard Customer,Mid Value,Low Engagement,Medium,380.72
+C000669,High Value At Risk,High Value,High Engagement,High,1040.18
+C000670,At Risk Low Engagement,Low Value,Medium Engagement,High,249.94
+C000671,At Risk Low Engagement,Low Value,Medium Engagement,High,321.43
+C000672,At Risk Low Engagement,Low Value,High Engagement,High,31.08
+C000673,Loyal High Value,High Value,Low Engagement,Low,909.86
+C000674,At Risk Low Engagement,Low Value,Low Engagement,High,206.48
+C000675,Standard Customer,Mid Value,Low Engagement,Medium,375.39
+C000676,At Risk Low Engagement,Low Value,Medium Engagement,High,280.98
+C000677,At Risk Low Engagement,Low Value,Low Engagement,High,106.85
+C000678,Standard Customer,Mid Value,Medium Engagement,Low,411.28
+C000679,Loyal High Value,High Value,Low Engagement,Medium,885.76
+C000680,Engaged Growth Customer,Mid Value,High Engagement,Medium,463.9
+C000681,Standard Customer,Low Value,Low Engagement,Medium,252.38
+C000682,At Risk Low Engagement,Mid Value,Low Engagement,High,605.05
+C000683,At Risk Low Engagement,Low Value,Low Engagement,High,257.99
+C000684,At Risk Low Engagement,Low Value,High Engagement,High,55.96
+C000685,Engaged Growth Customer,Low Value,High Engagement,Medium,122.61
+C000686,Loyal High Value,High Value,High Engagement,Low,2038.22
+C000687,Engaged Growth Customer,Low Value,High Engagement,Medium,216.74
+C000688,Standard Customer,Mid Value,Medium Engagement,Medium,653.03
+C000689,Loyal High Value,High Value,Low Engagement,Low,933.39
+C000690,High Value At Risk,High Value,Low Engagement,High,2041.05
+C000691,Loyal High Value,High Value,High Engagement,Medium,1074.91
+C000692,High Value At Risk,High Value,Low Engagement,High,1415.73
+C000693,At Risk Low Engagement,Low Value,Low Engagement,High,73.84
+C000694,At Risk Low Engagement,Low Value,High Engagement,High,349.62
+C000695,At Risk Low Engagement,Mid Value,Low Engagement,High,521.66
+C000696,Loyal High Value,High Value,High Engagement,Low,1465.9
+C000697,At Risk Low Engagement,Low Value,High Engagement,High,240.74
+C000698,Engaged Growth Customer,Mid Value,High Engagement,Low,472.26
+C000699,Standard Customer,Low Value,Low Engagement,Medium,222.61
+C000700,Standard Customer,Mid Value,Low Engagement,Medium,729.0
+C000701,At Risk Low Engagement,Mid Value,Low Engagement,High,663.75
+C000702,Loyal High Value,High Value,Medium Engagement,Low,1016.75
+C000703,Standard Customer,Mid Value,Medium Engagement,Medium,638.95
+C000704,At Risk Low Engagement,Low Value,Medium Engagement,High,241.96
+C000705,Engaged Growth Customer,Mid Value,High Engagement,Medium,395.18
+C000706,At Risk Low Engagement,Low Value,High Engagement,High,219.32
+C000707,Standard Customer,Mid Value,Medium Engagement,Medium,461.45
+C000708,Loyal High Value,High Value,High Engagement,Low,2265.83
+C000709,Engaged Growth Customer,Mid Value,High Engagement,Low,527.96
+C000710,Loyal High Value,High Value,Low Engagement,Low,905.45
+C000711,Loyal High Value,High Value,High Engagement,Low,964.6
+C000712,Standard Customer,Low Value,Medium Engagement,Medium,213.7
+C000713,At Risk Low Engagement,Low Value,Low Engagement,High,120.55
+C000714,Loyal High Value,High Value,Low Engagement,Medium,1151.11
+C000715,Engaged Growth Customer,Low Value,High Engagement,Medium,132.57
+C000716,Loyal High Value,High Value,High Engagement,Low,1106.12
+C000717,Loyal High Value,High Value,Medium Engagement,Low,2361.76
+C000718,Standard Customer,Mid Value,Low Engagement,Medium,386.06
+C000719,Loyal High Value,High Value,High Engagement,Low,2980.38
+C000720,Loyal High Value,High Value,High Engagement,Low,3629.92
+C000721,Loyal High Value,High Value,Medium Engagement,Low,1397.38
+C000722,High Value At Risk,High Value,High Engagement,High,889.24
+C000723,At Risk Low Engagement,Low Value,High Engagement,High,197.19
+C000724,Loyal High Value,High Value,High Engagement,Low,1443.9
+C000725,At Risk Low Engagement,Low Value,Low Engagement,High,139.74
+C000726,Engaged Growth Customer,Mid Value,High Engagement,Low,648.66
+C000727,Loyal High Value,High Value,Low Engagement,Low,2972.65
+C000728,At Risk Low Engagement,Low Value,Low Engagement,High,150.27
+C000729,Standard Customer,Mid Value,Medium Engagement,Medium,520.45
+C000730,Loyal High Value,High Value,High Engagement,Low,944.58
+C000731,Loyal High Value,High Value,High Engagement,Low,1681.65
+C000732,Standard Customer,Mid Value,Low Engagement,Medium,551.14
+C000733,Engaged Growth Customer,Mid Value,High Engagement,Medium,487.57
+C000734,Standard Customer,Mid Value,Low Engagement,Medium,357.94
+C000735,Engaged Growth Customer,Low Value,High Engagement,Medium,334.49
+C000736,Loyal High Value,High Value,Low Engagement,Medium,732.21
+C000737,Standard Customer,Mid Value,Medium Engagement,Medium,612.58
+C000738,Standard Customer,Mid Value,Medium Engagement,Medium,513.08
+C000739,At Risk Low Engagement,Low Value,Low Engagement,High,131.44
+C000740,At Risk Low Engagement,Low Value,High Engagement,High,161.28
+C000741,Standard Customer,Mid Value,Low Engagement,Medium,442.95
+C000742,At Risk Low Engagement,Low Value,Low Engagement,High,75.43
+C000743,Standard Customer,Mid Value,Low Engagement,Medium,619.75
+C000744,Standard Customer,Low Value,Medium Engagement,Medium,231.08
+C000745,Loyal High Value,High Value,Medium Engagement,Medium,1032.05
+C000746,At Risk Low Engagement,Low Value,Medium Engagement,High,27.11
+C000747,Loyal High Value,High Value,Medium Engagement,Medium,997.39
+C000748,High Value At Risk,High Value,Low Engagement,High,911.82
+C000749,Loyal High Value,High Value,Medium Engagement,Low,1217.34
+C000750,At Risk Low Engagement,Low Value,High Engagement,High,151.91
+C000751,At Risk Low Engagement,Low Value,High Engagement,High,69.17
+C000752,High Value At Risk,High Value,Low Engagement,High,849.36
+C000753,Standard Customer,Mid Value,Low Engagement,Medium,495.68
+C000754,At Risk Low Engagement,Low Value,Medium Engagement,High,172.06
+C000755,At Risk Low Engagement,Low Value,Low Engagement,High,298.88
+C000756,Standard Customer,Mid Value,Medium Engagement,Medium,408.02
+C000757,Loyal High Value,High Value,Medium Engagement,Low,1511.96
+C000758,Standard Customer,Low Value,Low Engagement,Medium,268.12
+C000759,Standard Customer,Low Value,Low Engagement,Medium,285.12
+C000760,At Risk Low Engagement,Low Value,Low Engagement,High,63.46
+C000761,Loyal High Value,High Value,High Engagement,Medium,802.52
+C000762,Loyal High Value,High Value,High Engagement,Low,1265.73
+C000763,Engaged Growth Customer,Low Value,High Engagement,Medium,221.62
+C000764,Loyal High Value,High Value,Low Engagement,Low,1162.57
+C000765,Standard Customer,Low Value,Low Engagement,Medium,130.94
+C000766,Engaged Growth Customer,Mid Value,High Engagement,Medium,354.18
+C000767,At Risk Low Engagement,Low Value,High Engagement,High,215.93
+C000768,Engaged Growth Customer,Mid Value,High Engagement,Low,715.47
+C000769,Loyal High Value,High Value,High Engagement,Low,2147.86
+C000770,Engaged Growth Customer,Mid Value,High Engagement,Low,679.73
+C000771,Loyal High Value,High Value,High Engagement,Low,1645.62
+C000772,Standard Customer,Mid Value,Medium Engagement,Low,644.78
+C000773,At Risk Low Engagement,Low Value,Low Engagement,High,37.81
+C000774,At Risk Low Engagement,Mid Value,Low Engagement,High,633.46
+C000775,At Risk Low Engagement,Low Value,Low Engagement,High,72.14
+C000776,At Risk Low Engagement,Low Value,Low Engagement,High,265.16
+C000777,Engaged Growth Customer,Mid Value,High Engagement,Medium,467.95
+C000778,Loyal High Value,High Value,High Engagement,Low,2449.98
+C000779,At Risk Low Engagement,Mid Value,High Engagement,High,366.5
+C000780,At Risk Low Engagement,Low Value,Low Engagement,High,262.19
+C000781,At Risk Low Engagement,Mid Value,High Engagement,High,492.26
+C000782,At Risk Low Engagement,Mid Value,Low Engagement,High,353.77
+C000783,Engaged Growth Customer,Low Value,High Engagement,Medium,260.47
+C000784,At Risk Low Engagement,Low Value,Low Engagement,High,178.2
+C000785,Engaged Growth Customer,Low Value,High Engagement,Medium,316.91
+C000786,Standard Customer,Mid Value,Medium Engagement,Low,636.54
+C000787,Engaged Growth Customer,Mid Value,High Engagement,Medium,707.55
+C000788,Loyal High Value,High Value,High Engagement,Low,3046.06
+C000789,Engaged Growth Customer,Mid Value,High Engagement,Medium,539.86
+C000790,At Risk Low Engagement,Low Value,Medium Engagement,High,268.12
+C000791,Loyal High Value,High Value,High Engagement,Low,1539.42
+C000792,Engaged Growth Customer,Mid Value,High Engagement,Medium,359.45
+C000793,Loyal High Value,High Value,High Engagement,Low,994.42
+C000794,Loyal High Value,High Value,High Engagement,Low,1013.46
+C000795,Loyal High Value,High Value,Medium Engagement,Low,2895.98
+C000796,Engaged Growth Customer,Mid Value,High Engagement,Medium,365.66
+C000797,At Risk Low Engagement,Mid Value,High Engagement,High,366.49
+C000798,Loyal High Value,High Value,Medium Engagement,Low,3656.47
+C000799,Standard Customer,Low Value,Low Engagement,Medium,72.18
+C000800,Engaged Growth Customer,Low Value,High Engagement,Medium,336.41
+C000801,At Risk Low Engagement,Mid Value,Low Engagement,High,359.4
+C000802,At Risk Low Engagement,Mid Value,High Engagement,High,359.79
+C000803,Standard Customer,Mid Value,Medium Engagement,Low,598.34
+C000804,Loyal High Value,High Value,Medium Engagement,Low,1010.76
+C000805,At Risk Low Engagement,Low Value,High Engagement,High,283.29
+C000806,Standard Customer,Mid Value,Medium Engagement,Medium,362.05
+C000807,Standard Customer,Low Value,Low Engagement,Medium,218.09
+C000808,Loyal High Value,High Value,High Engagement,Medium,1451.1
+C000809,Standard Customer,Low Value,Medium Engagement,Medium,319.38
+C000810,At Risk Low Engagement,Low Value,Low Engagement,High,181.55
+C000811,Loyal High Value,High Value,Low Engagement,Low,1947.02
+C000812,Loyal High Value,High Value,Low Engagement,Medium,823.52
+C000813,Loyal High Value,High Value,Low Engagement,Low,761.64
+C000814,Engaged Growth Customer,Mid Value,High Engagement,Medium,488.16
+C000815,Engaged Growth Customer,Mid Value,High Engagement,Medium,359.54
+C000816,Standard Customer,Low Value,Low Engagement,Medium,200.45
+C000817,Loyal High Value,High Value,High Engagement,Low,2725.58
+C000818,Standard Customer,Mid Value,Low Engagement,Medium,393.39
+C000819,Loyal High Value,High Value,High Engagement,Low,1935.35
+C000820,At Risk Low Engagement,Mid Value,High Engagement,High,520.76
+C000821,Standard Customer,Mid Value,Low Engagement,Medium,548.11
+C000822,At Risk Low Engagement,Low Value,High Engagement,High,194.44
+C000823,Loyal High Value,High Value,High Engagement,Low,906.11
+C000824,Loyal High Value,High Value,Low Engagement,Low,4039.55
+C000825,Loyal High Value,High Value,Low Engagement,Medium,1017.06
+C000826,Loyal High Value,High Value,High Engagement,Low,1869.48
+C000827,Loyal High Value,High Value,High Engagement,Medium,769.68
+C000828,Engaged Growth Customer,Mid Value,High Engagement,Medium,510.76
+C000829,Engaged Growth Customer,Low Value,High Engagement,Medium,333.08
+C000830,Loyal High Value,High Value,Medium Engagement,Low,986.31
+C000831,Loyal High Value,High Value,Medium Engagement,Low,3136.37
+C000832,At Risk Low Engagement,Low Value,Medium Engagement,High,149.9
+C000833,Loyal High Value,High Value,Low Engagement,Low,1491.55
+C000834,Loyal High Value,High Value,High Engagement,Low,743.19
+C000835,Standard Customer,Mid Value,Medium Engagement,Medium,569.0
+C000836,Loyal High Value,High Value,Medium Engagement,Low,794.83
+C000837,Loyal High Value,High Value,Medium Engagement,Medium,791.19
+C000838,Loyal High Value,High Value,Low Engagement,Low,952.21
+C000839,At Risk Low Engagement,Low Value,Medium Engagement,High,79.68
+C000840,At Risk Low Engagement,Mid Value,Medium Engagement,High,483.17
+C000841,Loyal High Value,High Value,Medium Engagement,Low,1024.91
+C000842,Loyal High Value,High Value,Low Engagement,Medium,785.03
+C000843,Loyal High Value,High Value,Medium Engagement,Low,1953.79
+C000844,Loyal High Value,High Value,High Engagement,Medium,766.51
+C000845,Loyal High Value,High Value,Medium Engagement,Low,1186.7
+C000846,Engaged Growth Customer,Low Value,High Engagement,Medium,287.4
+C000847,Loyal High Value,High Value,High Engagement,Low,3973.51
+C000848,At Risk Low Engagement,Mid Value,Low Engagement,High,564.22
+C000849,At Risk Low Engagement,Mid Value,Medium Engagement,High,374.54
+C000850,Loyal High Value,High Value,High Engagement,Low,3117.34
+C000851,Engaged Growth Customer,Mid Value,High Engagement,Medium,648.38
+C000852,At Risk Low Engagement,Mid Value,High Engagement,High,448.64
+C000853,Loyal High Value,High Value,Medium Engagement,Low,3743.32
+C000854,Loyal High Value,High Value,Medium Engagement,Low,2181.52
+C000855,At Risk Low Engagement,Mid Value,High Engagement,High,539.0
+C000856,Standard Customer,Mid Value,Medium Engagement,Low,723.51
+C000857,Standard Customer,Low Value,Low Engagement,Medium,45.49
+C000858,Engaged Growth Customer,Low Value,High Engagement,Medium,238.34
+C000859,Loyal High Value,High Value,Medium Engagement,Low,2350.45
+C000860,Standard Customer,Low Value,Low Engagement,Medium,202.45
+C000861,At Risk Low Engagement,Low Value,Low Engagement,High,72.42
+C000862,Loyal High Value,High Value,Medium Engagement,Low,2060.58
+C000863,Engaged Growth Customer,Low Value,High Engagement,Medium,318.61
+C000864,Loyal High Value,High Value,Low Engagement,Medium,871.36
+C000865,Engaged Growth Customer,Low Value,High Engagement,Medium,338.68
+C000866,Loyal High Value,High Value,Medium Engagement,Low,2401.32
+C000867,Standard Customer,Mid Value,Medium Engagement,Medium,547.29
+C000868,Engaged Growth Customer,Mid Value,High Engagement,Low,480.88
+C000869,Standard Customer,Low Value,Medium Engagement,Medium,188.07
+C000870,Loyal High Value,High Value,Low Engagement,Low,3276.16
+C000871,Loyal High Value,High Value,Medium Engagement,Low,1102.1
+C000872,Standard Customer,Mid Value,Medium Engagement,Medium,393.39
+C000873,Engaged Growth Customer,Mid Value,High Engagement,Medium,568.17
+C000874,Engaged Growth Customer,Mid Value,High Engagement,Low,455.65
+C000875,Loyal High Value,High Value,Medium Engagement,Low,743.26
+C000876,At Risk Low Engagement,Low Value,High Engagement,High,281.98
+C000877,Engaged Growth Customer,Mid Value,High Engagement,Medium,479.53
+C000878,Standard Customer,Mid Value,Medium Engagement,Medium,575.05
+C000879,Engaged Growth Customer,Mid Value,High Engagement,Medium,535.72
+C000880,At Risk Low Engagement,Mid Value,High Engagement,High,372.0
+C000881,Standard Customer,Low Value,Medium Engagement,Medium,276.38
+C000882,Engaged Growth Customer,Mid Value,High Engagement,Medium,593.31
+C000883,Loyal High Value,High Value,High Engagement,Low,858.87
+C000884,Loyal High Value,High Value,High Engagement,Low,1570.62
+C000885,At Risk Low Engagement,Mid Value,Medium Engagement,High,473.16
+C000886,At Risk Low Engagement,Low Value,Low Engagement,High,157.6
+C000887,Loyal High Value,High Value,High Engagement,Low,1052.8
+C000888,Loyal High Value,High Value,High Engagement,Medium,1031.07
+C000889,At Risk Low Engagement,Low Value,High Engagement,High,22.11
+C000890,Loyal High Value,High Value,Medium Engagement,Low,1023.08
+C000891,Standard Customer,Mid Value,Low Engagement,Medium,352.81
+C000892,Standard Customer,Mid Value,Medium Engagement,Medium,558.94
+C000893,Standard Customer,Mid Value,Low Engagement,Medium,551.51
+C000894,Standard Customer,Mid Value,Low Engagement,Medium,540.45
+C000895,At Risk Low Engagement,Low Value,Low Engagement,High,215.12
+C000896,Loyal High Value,High Value,High Engagement,Low,1833.88
+C000897,At Risk Low Engagement,Mid Value,Low Engagement,High,364.57
+C000898,At Risk Low Engagement,Mid Value,High Engagement,High,417.59
+C000899,Loyal High Value,High Value,High Engagement,Low,1685.98
+C000900,High Value At Risk,High Value,Low Engagement,High,887.58
+C000901,At Risk Low Engagement,Low Value,Low Engagement,High,310.3
+C000902,At Risk Low Engagement,Low Value,High Engagement,High,328.46
+C000903,At Risk Low Engagement,Low Value,Low Engagement,High,165.1
+C000904,Standard Customer,Low Value,Medium Engagement,Medium,239.44
+C000905,At Risk Low Engagement,Mid Value,High Engagement,High,435.05
+C000906,Loyal High Value,High Value,High Engagement,Low,984.36
+C000907,Standard Customer,Low Value,Medium Engagement,Medium,270.42
+C000908,Loyal High Value,High Value,Medium Engagement,Low,1776.31
+C000909,Standard Customer,Low Value,Low Engagement,Medium,240.31
+C000910,Standard Customer,Mid Value,Low Engagement,Medium,567.29
+C000911,Loyal High Value,High Value,Medium Engagement,Low,1101.88
+C000912,Loyal High Value,High Value,Medium Engagement,Low,1448.82
+C000913,Engaged Growth Customer,Low Value,High Engagement,Medium,152.46
+C000914,Loyal High Value,High Value,Low Engagement,Low,732.87
+C000915,Loyal High Value,High Value,High Engagement,Low,764.82
+C000916,At Risk Low Engagement,Low Value,High Engagement,High,62.5
+C000917,Loyal High Value,High Value,Medium Engagement,Low,1057.63
+C000918,High Value At Risk,High Value,Low Engagement,High,1092.53
+C000919,Loyal High Value,High Value,Medium Engagement,Low,2819.6
+C000920,Loyal High Value,High Value,High Engagement,Low,778.83
+C000921,At Risk Low Engagement,Low Value,Low Engagement,High,41.27
+C000922,At Risk Low Engagement,Low Value,Low Engagement,High,295.9
+C000923,Loyal High Value,High Value,High Engagement,Low,1067.24
+C000924,Loyal High Value,High Value,Low Engagement,Low,1103.68
+C000925,Engaged Growth Customer,Mid Value,High Engagement,Medium,530.49
+C000926,At Risk Low Engagement,Low Value,High Engagement,High,193.41
+C000927,Engaged Growth Customer,Mid Value,High Engagement,Medium,426.84
+C000928,Standard Customer,Low Value,Low Engagement,Medium,301.28
+C000929,Loyal High Value,High Value,High Engagement,Low,838.36
+C000930,At Risk Low Engagement,Low Value,Medium Engagement,High,223.68
+C000931,At Risk Low Engagement,Low Value,Medium Engagement,High,142.26
+C000932,Standard Customer,Mid Value,Low Engagement,Low,609.79
+C000933,Loyal High Value,High Value,High Engagement,Medium,967.53
+C000934,Engaged Growth Customer,Mid Value,High Engagement,Medium,601.75
+C000935,Loyal High Value,High Value,Low Engagement,Low,881.64
+C000936,At Risk Low Engagement,Low Value,High Engagement,High,54.5
+C000937,Standard Customer,Low Value,Low Engagement,Medium,308.74
+C000938,At Risk Low Engagement,Low Value,Medium Engagement,High,61.1
+C000939,Loyal High Value,High Value,High Engagement,Low,2760.08
+C000940,At Risk Low Engagement,Mid Value,Medium Engagement,High,605.75
+C000941,Loyal High Value,High Value,Medium Engagement,Medium,1045.04
+C000942,Loyal High Value,High Value,Low Engagement,Low,1758.72
+C000943,At Risk Low Engagement,Low Value,High Engagement,High,129.48
+C000944,High Value At Risk,High Value,Medium Engagement,High,978.11
+C000945,Loyal High Value,High Value,High Engagement,Low,2829.65
+C000946,Loyal High Value,High Value,Medium Engagement,Low,1098.86
+C000947,Standard Customer,Mid Value,Medium Engagement,Medium,592.74
+C000948,Loyal High Value,High Value,High Engagement,Low,884.53
+C000949,At Risk Low Engagement,Low Value,Low Engagement,High,31.86
+C000950,Loyal High Value,High Value,Medium Engagement,Low,850.39
+C000951,Standard Customer,Low Value,Low Engagement,Medium,221.12
+C000952,Standard Customer,Low Value,Medium Engagement,Medium,133.12
+C000953,Loyal High Value,High Value,Medium Engagement,Low,1600.93
+C000954,Loyal High Value,High Value,High Engagement,Low,1663.49
+C000955,At Risk Low Engagement,Mid Value,High Engagement,High,399.42
+C000956,At Risk Low Engagement,Low Value,Low Engagement,High,319.95
+C000957,At Risk Low Engagement,Low Value,Low Engagement,High,272.72
+C000958,At Risk Low Engagement,Low Value,Low Engagement,High,127.21
+C000959,Engaged Growth Customer,Mid Value,High Engagement,Medium,597.51
+C000960,At Risk Low Engagement,Mid Value,Low Engagement,High,696.64
+C000961,Standard Customer,Mid Value,Medium Engagement,Medium,728.25
+C000962,Loyal High Value,High Value,High Engagement,Low,3443.78
+C000963,At Risk Low Engagement,Low Value,Low Engagement,High,252.67
+C000964,At Risk Low Engagement,Mid Value,Medium Engagement,High,421.45
+C000965,At Risk Low Engagement,Low Value,Medium Engagement,High,250.6
+C000966,Standard Customer,Mid Value,Low Engagement,Medium,555.34
+C000967,At Risk Low Engagement,Low Value,Low Engagement,High,38.57
+C000968,Standard Customer,Low Value,Low Engagement,Medium,279.86
+C000969,Standard Customer,Mid Value,Low Engagement,Medium,424.71
+C000970,Loyal High Value,High Value,Medium Engagement,Low,1276.52
+C000971,Loyal High Value,High Value,High Engagement,Low,2237.96
+C000972,High Value At Risk,High Value,Medium Engagement,High,743.45
+C000973,Standard Customer,Mid Value,Medium Engagement,Medium,581.53
+C000974,At Risk Low Engagement,Low Value,Low Engagement,High,335.15
+C000975,Loyal High Value,High Value,Low Engagement,Low,938.94
+C000976,Loyal High Value,High Value,Low Engagement,Low,4494.78
+C000977,Standard Customer,Mid Value,Medium Engagement,Medium,562.9
+C000978,Engaged Growth Customer,Mid Value,High Engagement,Medium,385.99
+C000979,Loyal High Value,High Value,Low Engagement,Low,1601.05
+C000980,At Risk Low Engagement,Low Value,High Engagement,High,103.33
+C000981,Loyal High Value,High Value,High Engagement,Low,2354.97
+C000982,Loyal High Value,High Value,Medium Engagement,Low,1321.44
+C000983,Standard Customer,Mid Value,Medium Engagement,Medium,456.16
+C000984,At Risk Low Engagement,Mid Value,Medium Engagement,High,392.76
+C000985,Standard Customer,Low Value,Medium Engagement,Medium,231.99
+C000986,At Risk Low Engagement,Low Value,High Engagement,High,151.22
+C000987,Engaged Growth Customer,Mid Value,High Engagement,Medium,401.5
+C000988,Standard Customer,Mid Value,Low Engagement,Medium,381.63
+C000989,Standard Customer,Mid Value,Medium Engagement,Low,587.82
+C000990,Standard Customer,Low Value,Medium Engagement,Medium,272.22
+C000991,Loyal High Value,High Value,Low Engagement,Low,1045.33
+C000992,Engaged Growth Customer,Low Value,High Engagement,Medium,217.58
+C000993,Standard Customer,Low Value,Medium Engagement,Medium,78.06
+C000994,At Risk Low Engagement,Low Value,Low Engagement,High,226.62
+C000995,Engaged Growth Customer,Mid Value,High Engagement,Medium,369.18
+C000996,High Value At Risk,High Value,Medium Engagement,High,1409.17
+C000997,Loyal High Value,High Value,High Engagement,Low,3186.46
+C000998,Standard Customer,Mid Value,Low Engagement,Medium,416.01
+C000999,Loyal High Value,High Value,Medium Engagement,Medium,799.53
+C001000,Standard Customer,Low Value,Medium Engagement,Medium,241.1
+C001001,Engaged Growth Customer,Mid Value,High Engagement,Medium,554.21
+C001002,Loyal High Value,High Value,Medium Engagement,Medium,945.24
+C001003,Loyal High Value,High Value,High Engagement,Low,2422.5
+C001004,At Risk Low Engagement,Mid Value,Medium Engagement,High,358.3
+C001005,At Risk Low Engagement,Low Value,Medium Engagement,High,50.4
+C001006,Standard Customer,Low Value,Low Engagement,Medium,306.05
+C001007,At Risk Low Engagement,Mid Value,Medium Engagement,High,619.21
+C001008,Standard Customer,Low Value,Medium Engagement,Medium,157.82
+C001009,Engaged Growth Customer,Low Value,High Engagement,Medium,131.37
+C001010,Engaged Growth Customer,Mid Value,High Engagement,Medium,505.71
+C001011,At Risk Low Engagement,Low Value,Medium Engagement,High,232.87
+C001012,Standard Customer,Low Value,Low Engagement,Medium,21.12
+C001013,At Risk Low Engagement,Low Value,High Engagement,High,79.26
+C001014,Engaged Growth Customer,Low Value,High Engagement,Medium,125.82
+C001015,At Risk Low Engagement,Low Value,Medium Engagement,High,310.12
+C001016,At Risk Low Engagement,Mid Value,Medium Engagement,High,460.46
+C001017,Standard Customer,Mid Value,Medium Engagement,Low,510.8
+C001018,Loyal High Value,High Value,High Engagement,Low,1405.11
+C001019,At Risk Low Engagement,Low Value,High Engagement,High,279.11
+C001020,At Risk Low Engagement,Low Value,Low Engagement,High,318.13
+C001021,Standard Customer,Mid Value,Medium Engagement,Medium,427.4
+C001022,Standard Customer,Low Value,Medium Engagement,Medium,279.0
+C001023,At Risk Low Engagement,Mid Value,High Engagement,High,506.14
+C001024,Standard Customer,Mid Value,Medium Engagement,Low,719.67
+C001025,Loyal High Value,High Value,Low Engagement,Low,1907.26
+C001026,Standard Customer,Mid Value,Low Engagement,Medium,694.43
+C001027,Loyal High Value,High Value,High Engagement,Low,795.56
+C001028,Engaged Growth Customer,Mid Value,High Engagement,Low,629.44
+C001029,Loyal High Value,High Value,Medium Engagement,Low,1325.8
+C001030,Engaged Growth Customer,Mid Value,High Engagement,Low,369.45
+C001031,Engaged Growth Customer,Mid Value,High Engagement,Low,620.41
+C001032,Engaged Growth Customer,Mid Value,High Engagement,Medium,472.41
+C001033,Loyal High Value,High Value,Medium Engagement,Low,1632.32
+C001034,Loyal High Value,High Value,High Engagement,Low,4766.02
+C001035,Loyal High Value,High Value,High Engagement,Low,1889.45
+C001036,At Risk Low Engagement,Mid Value,Medium Engagement,High,540.14
+C001037,Standard Customer,Mid Value,Low Engagement,Medium,508.76
+C001038,Standard Customer,Mid Value,Medium Engagement,Low,696.15
+C001039,Standard Customer,Mid Value,Medium Engagement,Low,621.1
+C001040,Standard Customer,Mid Value,Medium Engagement,Medium,598.08
+C001041,Standard Customer,Mid Value,Low Engagement,Medium,436.42
+C001042,Standard Customer,Mid Value,Medium Engagement,Low,558.35
+C001043,Standard Customer,Mid Value,Low Engagement,Medium,544.41
+C001044,Standard Customer,Low Value,Low Engagement,Medium,289.0
+C001045,At Risk Low Engagement,Low Value,Low Engagement,High,101.98
+C001046,Standard Customer,Low Value,Medium Engagement,Medium,246.26
+C001047,At Risk Low Engagement,Mid Value,Medium Engagement,High,495.23
+C001048,At Risk Low Engagement,Low Value,Low Engagement,High,128.04
+C001049,Engaged Growth Customer,Low Value,High Engagement,Low,288.93
+C001050,At Risk Low Engagement,Low Value,Low Engagement,High,62.67
+C001051,Loyal High Value,High Value,Medium Engagement,Low,2544.21
+C001052,Loyal High Value,High Value,Medium Engagement,Low,737.3
+C001053,Loyal High Value,High Value,High Engagement,Low,817.3
+C001054,At Risk Low Engagement,Mid Value,Low Engagement,High,466.42
+C001055,Loyal High Value,High Value,Medium Engagement,Low,962.49
+C001056,Loyal High Value,High Value,Medium Engagement,Low,1147.41
+C001057,Loyal High Value,High Value,High Engagement,Low,845.07
+C001058,Standard Customer,Low Value,Medium Engagement,Medium,336.55
+C001059,Standard Customer,Low Value,Medium Engagement,Medium,162.89
+C001060,Standard Customer,Mid Value,Medium Engagement,Low,505.15
+C001061,Standard Customer,Low Value,Low Engagement,Medium,340.16
+C001062,Loyal High Value,High Value,Medium Engagement,Medium,878.44
+C001063,Loyal High Value,High Value,High Engagement,Medium,869.19
+C001064,Loyal High Value,High Value,Low Engagement,Low,1808.22
+C001065,Loyal High Value,High Value,Medium Engagement,Medium,774.58
+C001066,At Risk Low Engagement,Mid Value,Low Engagement,High,446.86
+C001067,At Risk Low Engagement,Low Value,Low Engagement,High,332.78
+C001068,Loyal High Value,High Value,Medium Engagement,Low,2966.03
+C001069,At Risk Low Engagement,Mid Value,Low Engagement,High,587.79
+C001070,At Risk Low Engagement,Mid Value,Medium Engagement,High,389.5
+C001071,At Risk Low Engagement,Mid Value,Medium Engagement,High,481.23
+C001072,Standard Customer,Mid Value,Low Engagement,Medium,360.89
+C001073,Standard Customer,Mid Value,Low Engagement,Medium,458.1
+C001074,Loyal High Value,High Value,High Engagement,Low,992.82
+C001075,Standard Customer,Mid Value,Medium Engagement,Medium,380.89
+C001076,Standard Customer,Mid Value,Medium Engagement,Medium,615.37
+C001077,Loyal High Value,High Value,High Engagement,Low,3156.39
+C001078,Loyal High Value,High Value,Low Engagement,Low,1597.63
+C001079,Standard Customer,Low Value,Low Engagement,Medium,285.13
+C001080,Engaged Growth Customer,Mid Value,High Engagement,Medium,724.98
+C001081,At Risk Low Engagement,Low Value,High Engagement,High,170.5
+C001082,At Risk Low Engagement,Low Value,High Engagement,High,50.61
+C001083,At Risk Low Engagement,Mid Value,Medium Engagement,High,691.04
+C001084,At Risk Low Engagement,Low Value,Low Engagement,High,260.98
+C001085,Standard Customer,Mid Value,Medium Engagement,Medium,487.26
+C001086,At Risk Low Engagement,Low Value,Low Engagement,High,187.98
+C001087,At Risk Low Engagement,Low Value,Low Engagement,High,75.76
+C001088,Loyal High Value,High Value,High Engagement,Low,1167.44
+C001089,At Risk Low Engagement,Mid Value,High Engagement,High,637.82
+C001090,Loyal High Value,High Value,Medium Engagement,Low,910.24
+C001091,At Risk Low Engagement,Low Value,Medium Engagement,High,29.42
+C001092,Standard Customer,Low Value,Medium Engagement,Medium,40.91
+C001093,Loyal High Value,High Value,Medium Engagement,Low,1935.22
+C001094,At Risk Low Engagement,Low Value,Medium Engagement,High,161.64
+C001095,At Risk Low Engagement,Low Value,High Engagement,High,22.38
+C001096,Loyal High Value,High Value,Medium Engagement,Low,1967.29
+C001097,Engaged Growth Customer,Mid Value,High Engagement,Medium,420.05
+C001098,Standard Customer,Low Value,Low Engagement,Medium,280.2
+C001099,Loyal High Value,High Value,Medium Engagement,Low,1601.61
+C001100,Engaged Growth Customer,Low Value,High Engagement,Medium,271.16
+C001101,Engaged Growth Customer,Mid Value,High Engagement,Medium,472.91
+C001102,Loyal High Value,High Value,High Engagement,Low,4653.43
+C001103,At Risk Low Engagement,Low Value,Low Engagement,High,128.77
+C001104,Loyal High Value,High Value,Medium Engagement,Low,815.38
+C001105,Loyal High Value,High Value,Medium Engagement,Low,1837.14
+C001106,At Risk Low Engagement,Low Value,High Engagement,High,72.86
+C001107,Standard Customer,Low Value,Low Engagement,Medium,212.24
+C001108,Standard Customer,Mid Value,Low Engagement,Medium,500.45
+C001109,At Risk Low Engagement,Mid Value,Low Engagement,High,571.42
+C001110,At Risk Low Engagement,Low Value,Low Engagement,High,159.58
+C001111,Standard Customer,Mid Value,Medium Engagement,Medium,569.65
+C001112,Loyal High Value,High Value,High Engagement,Low,736.37
+C001113,At Risk Low Engagement,Low Value,Low Engagement,High,331.11
+C001114,At Risk Low Engagement,Low Value,Low Engagement,High,97.35
+C001115,Standard Customer,Mid Value,Medium Engagement,Medium,483.46
+C001116,Loyal High Value,High Value,High Engagement,Medium,1049.6
+C001117,Loyal High Value,High Value,Medium Engagement,Medium,860.08
+C001118,At Risk Low Engagement,Mid Value,Low Engagement,High,382.23
+C001119,Engaged Growth Customer,Low Value,High Engagement,Medium,113.23
+C001120,Engaged Growth Customer,Mid Value,High Engagement,Medium,660.8
+C001121,Standard Customer,Low Value,Medium Engagement,Medium,119.08
+C001122,Engaged Growth Customer,Low Value,High Engagement,Medium,205.07
+C001123,Standard Customer,Low Value,Medium Engagement,Medium,231.14
+C001124,Standard Customer,Mid Value,Medium Engagement,Low,728.01
+C001125,At Risk Low Engagement,Mid Value,Low Engagement,High,502.56
+C001126,Standard Customer,Mid Value,Medium Engagement,Medium,457.12
+C001127,Standard Customer,Mid Value,Low Engagement,Low,689.95
+C001128,Engaged Growth Customer,Low Value,High Engagement,Medium,205.67
+C001129,Standard Customer,Mid Value,Medium Engagement,Medium,431.44
+C001130,At Risk Low Engagement,Low Value,Low Engagement,High,133.38
+C001131,Standard Customer,Mid Value,Medium Engagement,Medium,625.52
+C001132,Standard Customer,Mid Value,Medium Engagement,Medium,634.24
+C001133,Loyal High Value,High Value,Low Engagement,Low,1927.53
+C001134,Loyal High Value,High Value,Medium Engagement,Medium,789.61
+C001135,At Risk Low Engagement,Low Value,High Engagement,High,100.72
+C001136,High Value At Risk,High Value,Medium Engagement,High,810.56
+C001137,Loyal High Value,High Value,Low Engagement,Medium,740.46
+C001138,Engaged Growth Customer,Mid Value,High Engagement,Medium,554.08
+C001139,Engaged Growth Customer,Low Value,High Engagement,Medium,222.2
+C001140,High Value At Risk,High Value,Low Engagement,High,796.46
+C001141,Loyal High Value,High Value,High Engagement,Low,1732.53
+C001142,At Risk Low Engagement,Mid Value,High Engagement,High,379.59
+C001143,At Risk Low Engagement,Low Value,Low Engagement,High,292.36
+C001144,Loyal High Value,High Value,High Engagement,Low,1359.19
+C001145,Loyal High Value,High Value,Low Engagement,Medium,1249.01
+C001146,At Risk Low Engagement,Mid Value,High Engagement,High,353.39
+C001147,Standard Customer,Mid Value,Medium Engagement,Medium,561.28
+C001148,At Risk Low Engagement,Low Value,Low Engagement,High,274.43
+C001149,Loyal High Value,High Value,Medium Engagement,Low,2754.16
+C001150,At Risk Low Engagement,Mid Value,High Engagement,High,507.21
+C001151,Standard Customer,Mid Value,Medium Engagement,Medium,396.09
+C001152,At Risk Low Engagement,Low Value,High Engagement,High,214.56
+C001153,Standard Customer,Mid Value,Medium Engagement,Low,597.32
+C001154,Engaged Growth Customer,Low Value,High Engagement,Medium,320.99
+C001155,Standard Customer,Mid Value,Medium Engagement,Medium,655.84
+C001156,Standard Customer,Low Value,Low Engagement,Medium,315.8
+C001157,Loyal High Value,High Value,Medium Engagement,Low,1505.26
+C001158,Engaged Growth Customer,Mid Value,High Engagement,Medium,386.14
+C001159,Loyal High Value,High Value,High Engagement,Low,1475.38
+C001160,Loyal High Value,High Value,High Engagement,Low,1093.88
+C001161,At Risk Low Engagement,Mid Value,Medium Engagement,High,479.39
+C001162,At Risk Low Engagement,Low Value,Low Engagement,High,40.34
+C001163,Loyal High Value,High Value,High Engagement,Low,1518.19
+C001164,Engaged Growth Customer,Mid Value,High Engagement,Medium,434.57
+C001165,At Risk Low Engagement,Low Value,High Engagement,High,214.35
+C001166,Engaged Growth Customer,Low Value,High Engagement,Low,335.34
+C001167,At Risk Low Engagement,Low Value,Medium Engagement,High,164.68
+C001168,Standard Customer,Mid Value,Low Engagement,Medium,383.24
+C001169,Standard Customer,Mid Value,Medium Engagement,Medium,467.47
+C001170,Loyal High Value,High Value,High Engagement,Low,838.62
+C001171,Loyal High Value,High Value,High Engagement,Low,745.84
+C001172,Loyal High Value,High Value,High Engagement,Low,4372.36
+C001173,Standard Customer,Low Value,Low Engagement,Medium,331.49
+C001174,Standard Customer,Mid Value,Medium Engagement,Medium,574.16
+C001175,Standard Customer,Low Value,Medium Engagement,Medium,183.81
+C001176,At Risk Low Engagement,Mid Value,Low Engagement,High,370.38
+C001177,Loyal High Value,High Value,High Engagement,Low,2486.88
+C001178,Loyal High Value,High Value,Medium Engagement,Low,811.82
+C001179,Standard Customer,Mid Value,Medium Engagement,Low,707.59
+C001180,Loyal High Value,High Value,High Engagement,Low,3985.14
+C001181,At Risk Low Engagement,Low Value,High Engagement,High,48.67
+C001182,Loyal High Value,High Value,High Engagement,Medium,1160.69
+C001183,At Risk Low Engagement,Low Value,Medium Engagement,High,269.8
+C001184,Loyal High Value,High Value,Low Engagement,Low,2085.01
+C001185,Standard Customer,Mid Value,Low Engagement,Low,579.94
+C001186,Standard Customer,Low Value,Low Engagement,Medium,285.6
+C001187,Loyal High Value,High Value,Low Engagement,Low,892.19
+C001188,Loyal High Value,High Value,Low Engagement,Low,842.12
+C001189,Standard Customer,Low Value,Low Engagement,Medium,70.18
+C001190,At Risk Low Engagement,Low Value,High Engagement,High,310.9
+C001191,At Risk Low Engagement,Mid Value,Medium Engagement,High,385.43
+C001192,At Risk Low Engagement,Low Value,High Engagement,High,263.45
+C001193,At Risk Low Engagement,Mid Value,Low Engagement,High,465.14
+C001194,At Risk Low Engagement,Low Value,Medium Engagement,High,133.77
+C001195,At Risk Low Engagement,Mid Value,Low Engagement,High,395.75
+C001196,At Risk Low Engagement,Mid Value,Low Engagement,High,400.1
+C001197,At Risk Low Engagement,Mid Value,High Engagement,High,379.97
+C001198,Standard Customer,Low Value,Medium Engagement,Medium,45.72
+C001199,Loyal High Value,High Value,Low Engagement,Medium,1082.3
+C001200,At Risk Low Engagement,Mid Value,High Engagement,High,377.86

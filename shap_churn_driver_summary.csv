@@ -1,0 +1,17 @@
+feature,importance
+days_since_last_order,0.5899985031171059
+clv_proxy,0.23949702339116627
+total_revenue,0.10713876188186655
+total_orders,0.032120134587805174
+days_since_last_session,0.029853770293345294
+support_tickets,0.0013918067287106894
+avg_order_value,0.0
+tenure_days,0.0
+total_sessions,0.0
+discount_rate,0.0
+avg_minutes_on_site,0.0
+avg_pages_viewed,0.0
+cart_events,0.0
+negative_tickets,0.0
+loyalty_member,0.0
+email_opt_in,0.0
